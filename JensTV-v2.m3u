@@ -51,6 +51,16 @@ https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8
 https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
 #EXTINF:-1 tvg-chno="26" tvg-name="SR Fernsehen HD" tvg-id="srfernsehen.de" group-title="Deutschland" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/srhd.png",SR Fernsehen HD
 https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
+#EXTINF:-1 tvg-chno="27" tvg-id="filmgold.de" tvg-name="FilmGold Germany (1080p)" group-title="Deutschland",FilmGold Germany (1080p)
+https://mainstreamfilmgold-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-chno="28" tvg-id="topscifi.de" tvg-name="Top Sci-Fi (1080p)" group-title="Deutschland",Top Sci-Fi (1080p)
+https://amg00609-amg00609c5-rakuten-uk-3764.playouts.now.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-chno="29" tvg-id="topserien.de" tvg-name="Top Serien (1080p)" group-title="Deutschland",Top Serien (1080p)
+https://amg00609-palatinmediafil-cractiontv-rakuten-dhjcp.amagi.tv/hls/amagi_hls_data_rakutenAA-cractiontv-rakuten/CDN/master.m3u8
+#EXTINF:-1 tvg-chno="30" tvg-id="n24doku.de" tvg-name="N24 Doku (1080p)" group-title="Deutschland",N24 Doku (1080p)
+https://n24-doku.personalstream.tv/v1/weltde/master.m3u8?ads.pf=n24doku
+#EXTINF:-1 tvg-chno="31" tvg-id="terramaterwild.de" tvg-name="Terra Mater WILD (1080p)" group-title="Deutschland",Terra Mater WILD (1080p)
+https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-chno="101" tvg-name="BBC One (720p)" tvg-id="bbconelondon.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="United Kingdom",BBC One (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-chno="102" tvg-name="BBC Two HD (720p)" tvg-id="bbctwo.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png" group-title="United Kingdom",BBC Two HD (720p)
