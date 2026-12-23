@@ -2,7 +2,8 @@ name: JensTV EPG aktualisieren
 
 on:
   schedule:
-    - cron: '17 4 * * *'
+    # FAST guides only cover a few hours: update every 3 hours (UTC).
+    - cron: '17 */3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -20,10 +21,26 @@ jobs:
       - name: Repository laden
         uses: actions/checkout@v4
 
-      - name: Aktuelle Programmdaten laden
+      - name: Programmdaten laden
+        shell: bash
         run: |
-          curl --fail --location --retry 2 --max-time 120 https://iptv-epg.org/files/epg-de.xml.gz -o /tmp/epg-de.xml.gz
-          curl --fail --location --retry 2 --max-time 120 https://iptv-epg.org/files/epg-gb.xml.gz -o /tmp/epg-gb.xml.gz
+          set -euo pipefail
+          mkdir -p /tmp/jenstv-epg
+          curl --fail --location --retry 2 --max-time 120 https://iptv-epg.org/files/epg-de.xml.gz -o /tmp/jenstv-epg/primary-de.gz
+          curl --fail --location --retry 2 --max-time 120 https://iptv-epg.org/files/epg-gb.xml.gz -o /tmp/jenstv-epg/primary-gb.gz
+          optional() {
+            if ! curl --fail --location --retry 1 --max-time 60 "$1" -o "$2.tmp"; then
+              rm -f "$2.tmp"
+              echo "::warning::Optionale EPG-Quelle nicht erreichbar: $1"
+            else
+              mv "$2.tmp" "$2"
+            fi
+          }
+          optional https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz /tmp/jenstv-epg/share-de.gz
+          optional https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz /tmp/jenstv-epg/share-rakuten1.gz
+          optional https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz /tmp/jenstv-epg/share-plex1.gz
+          optional https://i.mjh.nz/SamsungTVPlus/gb.xml.gz /tmp/jenstv-epg/samsung-gb.gz
+          optional https://i.mjh.nz/SamsungTVPlus/us.xml.gz /tmp/jenstv-epg/samsung-us.gz
 
       - name: EPG zusammenstellen und pruefen
         run: |
@@ -35,78 +52,164 @@ jobs:
           import re
           import xml.etree.ElementTree as ET
 
-          playlist = pathlib.Path("JensTV-v2.m3u")
-          target = pathlib.Path("JensTV-EPG-v2.xml")
+          playlist = pathlib.Path('JensTV-v2.m3u')
+          target = pathlib.Path('JensTV-EPG-v2.xml')
+          folder = pathlib.Path('/tmp/jenstv-epg')
           names = {}
-          for line in playlist.read_text(encoding="utf-8-sig").splitlines():
-              if not line.startswith("#EXTINF"):
+          for line in playlist.read_text(encoding='utf-8-sig').splitlines():
+              if not line.startswith('#EXTINF'):
                   continue
               channel = re.search(r'tvg-id="([^"]+)"', line)
               title = re.search(r'tvg-name="([^"]+)"', line)
               if channel:
                   cid = channel.group(1).strip()
-                  names[cid] = title.group(1).strip() if title else line.rsplit(",", 1)[-1].strip()
-          assert len(names) >= 10, "Playlist nicht korrekt geladen"
+                  assert cid not in names, f'Doppelte Senderkennung: {cid}'
+                  names[cid] = title.group(1).strip() if title else line.rsplit(',', 1)[-1].strip()
+          assert len(names) >= 10, 'Playlist nicht korrekt geladen'
           lookup = {cid.casefold(): cid for cid in names}
-          assert len(lookup) == len(names), "Doppelte Senderkennung"
-
+          assert len(lookup) == len(names), 'Doppelte Senderkennung'
           now = dt.datetime.now(dt.timezone.utc)
-          lower = now - dt.timedelta(hours=3)
-          upper = now + dt.timedelta(days=3)
-          def timestamp(s):
-              return dt.datetime.strptime(s, "%Y%m%d%H%M%S %z")
+          lower, upper = now - dt.timedelta(hours=3), now + dt.timedelta(days=3)
 
-          rows = collections.defaultdict(list)
-          dedup = set()
-          for country in ("de", "gb"):
-              with gzip.open(f"/tmp/epg-{country}.xml.gz", "rb") as file:
+          def timestamp(value):
+              return dt.datetime.strptime(value, '%Y%m%d%H%M%S %z')
+
+          def valid(entries):
+              return any(stop > now and start < now + dt.timedelta(hours=6) for start, stop, _ in entries)
+
+          def collect(path, mapping, compressed=True):
+              result = collections.defaultdict(list)
+              seen = set()
+              opener = gzip.open if compressed else open
+              with opener(path, 'rb') as file:
                   root = None
-                  for event, elem in ET.iterparse(file, events=("start", "end")):
+                  for event, elem in ET.iterparse(file, events=('start', 'end')):
                       if root is None:
                           root = elem
-                      if event != "end" or elem.tag not in ("channel", "programme"):
+                      if event != 'end' or elem.tag not in ('channel', 'programme'):
                           continue
-                      if elem.tag == "programme":
-                          cid = lookup.get(elem.get("channel", "").casefold())
-                          try:
-                              start = timestamp(elem.get("start", ""))
-                              stop = timestamp(elem.get("stop", ""))
-                          except ValueError:
-                              cid = None
-                          if cid and stop > lower and start < upper and stop > start:
-                              key = (cid, start, stop)
-                              if key not in dedup and elem.findtext("title"):
-                                  dedup.add(key)
-                                  p = ET.Element("programme", {"start": elem.get("start"), "stop": elem.get("stop"), "channel": cid})
-                                  for tag in ("title", "sub-title", "desc", "category"):
-                                      for item in elem.findall(tag):
-                                          ET.SubElement(p, tag, {k:v for k,v in item.attrib.items() if k=="lang"}).text = item.text
-                                  rows[cid].append((start, stop, p))
+                      if elem.tag == 'programme':
+                          cid = mapping.get(elem.get('channel', '').casefold())
+                          if cid in names:
+                              try:
+                                  start = timestamp(elem.get('start', ''))
+                                  stop = timestamp(elem.get('stop', ''))
+                              except ValueError:
+                                  cid = None
+                              if cid and stop > lower and start < upper and stop > start and elem.findtext('title'):
+                                  key = (cid, start, stop)
+                                  if key not in seen:
+                                      seen.add(key)
+                                      node = ET.Element('programme', {'start': elem.get('start'), 'stop': elem.get('stop'), 'channel': cid})
+                                      for tag in ('title', 'sub-title', 'desc', 'category'):
+                                          for item in elem.findall(tag):
+                                              # Cap very long descriptions so the TV guide stays small.
+                                              ET.SubElement(node, tag, {k:v for k,v in item.attrib.items() if k=='lang'}).text = (item.text or '')[:1200]
+                                      result[cid].append((start, stop, node))
                       root.remove(elem)
+              return result
 
-          active = {cid for cid, entries in rows.items() if any(stop > now and start < now + dt.timedelta(days=1) for start, stop, _ in entries)}
-          prior = {c.get("id") for c in ET.parse(target).getroot().findall("channel")} if target.exists() else set()
-          required = {"daserste.de", "zdf.de", "bbconelondon.uk", "bbctwo.uk", "itv1london.uk"}
-          # Do not publish an incomplete or stale guide if a feed fails.
-          assert required <= active, f"Hauptsender fehlen: {required-active}"
-          assert len(active) >= max(25, int(len(prior)*0.8)), f"Zu wenige Sender: {len(active)}"
+          rows = {}
+          origin = {}
+          # Existing exact channel IDs have priority. Never mix overlapping platforms.
+          for source in ('primary-de', 'primary-gb'):
+              for cid, entries in collect(folder / (source + '.gz'), lookup).items():
+                  if valid(entries) and cid not in rows:
+                      rows[cid], origin[cid] = entries, source
 
-          tv = ET.Element("tv", {"generator-info-name":"JensTV"})
-          for cid, name in names.items():
-              if cid in rows:
-                  ch = ET.SubElement(tv, "channel", {"id":cid})
-                  ET.SubElement(ch, "display-name").text = name
+          required = {'daserste.de', 'zdf.de', 'bbconelondon.uk', 'bbctwo.uk', 'itv1london.uk'}
+          assert required <= set(rows), f'Hauptsender fehlen: {required-set(rows)}'
+          assert len(rows) >= 25, f'Zu wenige Hauptquellen-Sender: {len(rows)}'
+          # Explicit ID mapping, no fuzzy matching. Platform-specific listings first.
+          # Where an identical platform is unavailable, the named channel scheduling
+          # may differ; provisional IDs are marked in log and should be checked on TV.
+          extras = [
+              ('share-de', {'ANIXE.de':'anixe.de'}),
+              ('share-rakuten1', {
+                  'UK:.History.Hit.be':'historyhit.uk',
+                  'UK:.Real.Wild.be':'realwild.uk',
+                  'UK:.Graham.Norton.be':'thegrahamnortonshow.uk',
+              }),
+              ('samsung-gb', {
+                  'GBBD1100009M9':'soreal.uk',
+                  'GB2700009R7':'modernmarvels.uk',
+                  'GBBB5000002PL':'wildplanet.uk',
+                  'GBBC300003UQ':'waterbear.ch',
+                  'GBBA33000557H':'moviesphere.uk',
+                  # Cross-platform or regional equivalents; verify actual programme.
+                  'GBBC900013K9':'homesunderthehammer.uk',
+                  'GB3200005SO':'autentichistory.de',
+                  'GBBC900015D3':'adventureearth.de',
+                  'GB3200006AZ':'autentictravel.de',
+              }),
+              ('share-plex1', {
+                  'plex.tv.Wonder.plex':'wonder.uk',
+                  'plex.tv.Get.Factual.plex':'getfactual.us',
+                  'plex.tv.Curiosity.NOW.plex':'curiositynow.uk',
+                  # Reserves if same-platform guide is temporarily unavailable.
+                  'plex.tv.History.Hit.plex':'historyhit.uk',
+                  'plex.tv.Modern.Marvels.by.History.plex':'modernmarvels.uk',
+                  'plex.tv.The.Graham.Norton.Show.plex':'thegrahamnortonshow.uk',
+              }),
+              ('samsung-us', {'USBC2400027NG':'topgear.uk'}),
+          ]
+          provisional = {'homesunderthehammer.uk','autentichistory.de','adventureearth.de','autentictravel.de', 'wonder.uk','getfactual.us','curiositynow.uk','topgear.uk'}
+          for source, mapping in extras:
+              path = folder / (source + '.gz')
+              if not path.exists():
+                  print(f'WARN: optionale Quelle fehlt: {source}')
+                  continue
+              try:
+                  supplemental = collect(path, {key.casefold():value for key,value in mapping.items()})
+              except (OSError, EOFError, ET.ParseError, ValueError) as exc:
+                  print(f'WARN: optionale Quelle ungueltig: {source}: {exc}')
+                  continue
+              for cid, entries in supplemental.items():
+                  if cid not in rows and valid(entries):
+                      rows[cid], origin[cid] = entries, source
+
+          # Retain still-current programmes from the previous guide if an optional
+          # source failed. Expired data never qualifies. Removed channels stay removed.
+          if target.exists():
+              old = collect(target, lookup, compressed=False)
+              for cid, entries in old.items():
+                  if cid not in rows and valid(entries):
+                      rows[cid], origin[cid] = entries, 'vorheriger EPG'
+
+          active = set(rows)
+          assert required <= active
+          # Keep the original guard against publishing a drastically reduced guide.
+          if target.exists():
+              old_channels = {c.get('id') for c in ET.parse(target).getroot().findall('channel')} & set(names)
+              assert len(active) >= max(25, int(len(old_channels)*0.8)), f'Zu wenige Sender: {len(active)}'
+
+          def write_guide(horizon):
+              tv = ET.Element('tv', {'generator-info-name':'JensTV'})
+              for cid, name in names.items():
+                  if cid in rows:
+                      ch = ET.SubElement(tv, 'channel', {'id':cid})
+                      ET.SubElement(ch, 'display-name').text = name
+              limit = now + horizon
+              for cid in names:
+                  for start, _, node in sorted(rows.get(cid, []), key=lambda x:x[0]):
+                      if start < limit:
+                          tv.append(node)
+              ET.indent(tv, space=' ')
+              path = target.with_suffix('.tmp')
+              ET.ElementTree(tv).write(path, encoding='utf-8', xml_declaration=True)
+              return path, len(tv.findall('programme'))
+
+          path, programme_count = write_guide(dt.timedelta(days=3))
+          if path.stat().st_size >= 5_000_000:
+              path, programme_count = write_guide(dt.timedelta(days=2))
+          assert path.stat().st_size < 5_000_000, 'EPG zu gross'
+          assert programme_count > 500, 'Zu wenige Sendungen'
+          ET.parse(path)
+          path.replace(target)
+          print(f'{len(active)}/{len(names)} Sender, {programme_count} Sendungen, {target.stat().st_size} Bytes')
           for cid in names:
-              for _, _, p in sorted(rows.get(cid, []), key=lambda item: item[0]):
-                  tv.append(p)
-          ET.indent(tv, space=" ")
-          tmp = target.with_suffix(".tmp")
-          ET.ElementTree(tv).write(tmp, encoding="utf-8", xml_declaration=True)
-          assert tmp.stat().st_size < 5_000_000, "EPG zu gross"
-          assert len(tv.findall("programme")) > 500, "Zu wenige Sendungen"
-          ET.parse(tmp)
-          tmp.replace(target)
-          print(f"{len(active)} Sender, {len(tv.findall('programme'))} Programme, {target.stat().st_size} Bytes")
+              status = origin.get(cid, 'KEIN EPG')
+              print(f'{names[cid]}: {status}' + (' (Sendezeiten am TV pruefen)' if cid in provisional and cid in active else ''))
           PY
 
       - name: EPG speichern
