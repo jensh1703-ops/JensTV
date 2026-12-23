@@ -678,6 +678,18 @@ Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaf
   <category lang="de">Unterhaltung</category>
   <category lang="de">Magazin</category>
  </programme>
+ <programme start="20261226173000 +0000" stop="20261226185700 +0000" channel="daserste.de">
+  <title lang="de">Hape Kerkeling - Total normal</title>
+  <desc lang="de">Zu seinem 60. Geburtstag wird in einem Rückblick auf Hape Kerkelings Karriere geschaut. Mit Beiträgen von Familie und Freunden wird sein Weg beleuchtet und gleichzeitig die Geschichte der Bundesrepublik Deutschland noch einmal nachverfolgt.</desc>
+  <category lang="de">Comedy</category>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261223140500 +0000" stop="20261223150000 +0000" channel="zdf.de">
+  <title lang="de">Bares für Rares</title>
+  <desc lang="de">E3025
+Von Omas Küchenschrank bis hin zum begehrten Sammlerstück wird jede Art von Trödel verkauft. Der Moderator Horst Lichter vermittelt zwischen den Anbietern und Händlern und stellt nicht nur die kuriosen Gegenstände, sondern auch deren Besitzer vor.</desc>
+  <category lang="de">Ratgeber</category>
+ </programme>
  <programme start="20261223150000 +0000" stop="20261223151000 +0000" channel="zdf.de">
   <title lang="de">heute - in Europa</title>
   <desc lang="de">Das Nachrichtenformat berichtet täglich über aktuelle Nachrichten mit Schwerpunkt auf Politik aus Europa. Des Weiteren wird auch über Aktuelles aus Wirtschaft, Sport und Kultur ebenfalls mit Schwerpunkt auf Europa berichtet.</desc>
@@ -1161,6 +1173,16 @@ Jung, engagiert und voller Elan arbeitet Maren an einer Karriere als Surflehreri
   <desc lang="de">S21 — Mörderische Gesellschaft
 Die winterliche Idylle in Oberbayern trügt. In einem See entdecken zwei Spaziergängerinnen eine Wasserleiche. Die Kommissare Stadler und Hansen nehmen die Ermittlungen auf. Der Tote ist der seit Monaten vermisste Sebastian Herrling.</desc>
   <category lang="de">Krimi</category>
+  <category lang="de">Comedy</category>
+ </programme>
+ <programme start="20261226171500 +0000" stop="20261226180000 +0000" channel="zdf.de">
+  <title lang="de">Jung und christlich: Glauben trotz allem?</title>
+  <desc lang="de">Deutschland 2026 Kirchenkrise, Austritte, verstaubte Tradition. Doch viele aus der GenY + Z glauben - bewusst und trotz aller Kritik. Reporter Frank Seibert fragt: Was finden sie im Glauben, was hält sie? Lisa will die katholische Kirche verändern, Joshua findet Halt in der Tradition. Frederick und Vanessa suchen Gemeinschaft in Taizé, Elias und Mimi leben Kirche neu - kreativ. Für alle ist ein Leben ohne Glauben unvorstellbar. Ihre Wege sind dabei sehr verschieden. HD-Produktion.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261223133000 +0000" stop="20261223145500 +0000" channel="3sat.de">
+  <title lang="de">Alle unter eine Tanne</title>
+  <desc lang="de">Als Paartherapeutin und Bestsellerautorin feiert die 65-jährige Elli Berger-Voigt Erfolge. Ihr Privatleben hat sie dagegen weniger gut im Griff: Die Ehe mit dem Arzt Robert Berger ist längst geschieden, mit dem 22 Jahre jüngeren Micha lebt sie nun ihre Abenteuerlust aus. Das sollen ihre Kinder allerdings nicht erfahren, weshalb Elli und Robert ihnen zum alljährlichen Familientreffen an Weihnachten ein routiniertes Heile-Welt-Szenario vorspielen.</desc>
   <category lang="de">Comedy</category>
  </programme>
  <programme start="20261223145500 +0000" stop="20261223163000 +0000" channel="3sat.de">
@@ -2124,6 +2146,11 @@ Gezeigt werden Orte, die sich durch ihr kulturelles oder landschaftliches Erbe a
   <desc lang="de">Grönland ist ein riesiges Gebiet aus Eis und Tundra. Die einheimische Tierwelt ist perfekt angepasst an die extremen Umweltbedingungen. Moschusochse und Eisbär verkörpern diese Widerstandsfähigkeit. Doch der Klimawandel bedroht das Leben in der Arktis.</desc>
   <category lang="de">Reisen</category>
  </programme>
+ <programme start="20261226173500 +0000" stop="20261226182000 +0000" channel="arte.de">
+  <title lang="de">Wiener Philharmoniker &amp; Augustin Hadelich</title>
+  <desc lang="de">Brahms bei den Salzburger Festspielen 2026: Die Wiener Philharmoniker spielen unter Christian Thielemann das Violinkonzert in D-Dur mit Augustin Hadelich und die Erste Symphonie. Die enge Beziehung zu Johannes Brahms prägt die Klangtradition des Orchesters bis heute; seine Symphonien und Konzerte gehören zum Kernrepertoire der Wiener Philharmoniker.</desc>
+  <category lang="de">Musik</category>
+ </programme>
  <programme start="20261223142500 +0000" stop="20261223152500 +0000" channel="df1.de">
   <title lang="de">Quizjagd Classics</title>
   <desc lang="de">Florian Lettner lädt ein zur spannenden Quizjagd! Zwei Gegner jagen sich gegenseitig über eine aus 50 Feldern bestehende Spirale. Wer als erstes das oberste Feld erreicht, gewinnt 5000 Euro und darf so lange gegen einen neuen Herausforderer antreten, bis er geschlagen wird. Das Duell kann jederzeit in jede Richtung kippen und sorgt für Spannung bis zur letzten Sekunde! Quizjagd Classics mit Florian Lettner: Zwei Kandidaten duellieren sich mit kniffligen Fragen um 5000 Euro. Spannung bis zur letzten Sekunde - auf DF1.</desc>
@@ -2534,6 +2561,11 @@ Vier Menschen mit faszinierenden Lebensgeschichten erzählen von Weihnachten, wi
   <title lang="de">Hansi Hinterseer: Tiroler Weihnachtszauber</title>
   <desc lang="de">Hansi Hinterseer begrüßt zu einer weihnachtlichen Reise durch sein Heimat-Bundesland Tirol. Zu Gast: Peter Weck, Willi Kröll, Mario Matt und viele Volksmusik-Stars.</desc>
   <category lang="de">Musik</category>
+ </programme>
+ <programme start="20261226172000 +0000" stop="20261226191500 +0000" channel="df1.de">
+  <title lang="de">Der Weihnachtsquilt</title>
+  <desc lang="de">Der Feuerwehrmann Liam tut sich mit der Quilt-Lehrerin Amy zusammen, um einen Weihnachtsquilt für die Hochzeit seiner Schwester anzufertigen. Schon bald müssen sich die beiden mit ihren Gefühlen füreinander auseinandersetzen.</desc>
+  <category lang="de">Romantik</category>
  </programme>
  <programme start="20261223143000 +0000" stop="20261223152000 +0000" channel="ard-alpha.de">
   <title lang="de">Geheimnisse der Jurassic-Saurier (1/2)</title>
@@ -3425,6 +3457,13 @@ Praktische Tipps und verständliche Erkenntnisse unterstützen eine gesunde Lebe
   <category lang="de">Ratgeber</category>
   <category lang="de">Wissen</category>
  </programme>
+ <programme start="20261226171500 +0000" stop="20261226180000 +0000" channel="ard-alpha.de">
+  <title lang="de">Wunderschön</title>
+  <desc lang="de">Auf dem Canal du Midi zum Mittelmeer
+Der Canal du Midi, der Kanal des Südens, ist der Klassiker für den Hausboot-Urlaub in Frankreich. Vor über 300 Jahren gebaut, verbindet er Toulouse mit dem Mittelmeer, streift unterwegs mittelalterliche Orte wie Carcassonne, führt mitten durch die Weinanbaugebiete des Minervois und des Corbières und durch charmante Städte wie Capestang und Colombiers. Tamina Kallert und ihre Freundin Franziska mieten sich ein Hausboot und genießen diese beschauliche Art zu reisen.</desc>
+  <category lang="de">Reisen</category>
+  <category lang="de">Unterhaltung</category>
+ </programme>
  <programme start="20261223142500 +0000" stop="20261223151500 +0000" channel="one.de">
   <title lang="de">Die Heiland - Wir sind Anwalt (S03/E11)</title>
   <desc lang="de">E23 — Rebellenkind
@@ -4004,6 +4043,13 @@ James beginnt, sich bei der Untersuchung von Tricki sehr untypisch zu verhalten,
 Weihnachten steht vor der Tür, als Mrs. Hall eine schlechte Nachricht erhält, die ihr Leben auf den Kopf stellt. Tristan hat einen besonderen Auftrag zur Taubenbekämpfung zu erfüllen. Alle bereiten sich auf die Feier von Jimmys Geburtstag vor.</desc>
   <category lang="de">Natur und Tiere</category>
   <category lang="de">Comedy</category>
+ </programme>
+ <programme start="20261223141500 +0000" stop="20261223150000 +0000" channel="zdf_neo.de">
+  <title lang="de">Die Schwarzwaldklinik</title>
+  <desc lang="de">S3 E4 — Hafturlaub
+Der alte Hinzig, ein ehemaliger Knastbruder, simuliert einen Kreislaufkollaps, damit sein wegen eines Einbruchs inhaftierter Sohn Toni Hafturlaub bekommt, um den kranken Vater besuchen zu können. Auf dem Weg in die Schwarzwaldklinik begeht Toni im Zug einen Raubüberfall.</desc>
+  <category lang="de">Drama</category>
+  <category lang="de">Wissen</category>
  </programme>
  <programme start="20261223150000 +0000" stop="20261223154000 +0000" channel="zdf_neo.de">
   <title lang="de">Die Schwarzwaldklinik</title>
@@ -4594,6 +4640,19 @@ Professor Brinkmann kümmert sich intensiv um Andrea, das Mädchen, das aus eine
 Treploff, Chefmanager der Ilvo-Pharmabetriebe, möchte Christa als Mitarbeiterin gewinnen. Ihre Fähigkeiten auf dem Gebiet der Biochemie sollen einer wichtigen Forschungsreihe zugutekommen. Zunächst lehnt Christa ab, doch als ihr Mann sein Einverständnis signalisiert, stimmt sie zu. In der Klinik Rodenweiler hat die Untersuchung von Herrn Pohl gezeigt, dass der Sturz etliche Verletzungen verursacht hat. Udo zieht für die Operation seinen Vater als Experten hinzu.</desc>
   <category lang="de">Drama</category>
   <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261226171000 +0000" stop="20261226175000 +0000" channel="zdf_neo.de">
+  <title lang="de">Die Schwarzwaldklinik</title>
+  <desc lang="de">S3 E22 — Nierenspende
+Professor Brinkmanns Neffen Jochen kann nur durch eine Nieren-Implantation geholfen werden. Jochen hat nun die Aussicht auf eine Spenderniere, weil der sterbende Herr Kirsch einen Organspendeausweis besitzt. Frau Kirsch weigert sich jedoch vehement, den Eingriff zu gestatten. Dr. Christa Brinkmanns Arbeit im Pharmabetrieb Ilvo macht nicht die gewünschten Fortschritte. Zudem befürchtet sie, dass das von ihr zu analysierende Medikament bei der Anwendung folgenschwere Nebenwirkungen haben könnte.</desc>
+  <category lang="de">Drama</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261223140500 +0000" stop="20261223145000 +0000" channel="zdfinfo.de">
+  <title lang="de">Deutsche im Knast</title>
+  <desc lang="de">Paraguay und die Korruption
+In den Gefängnissen in Paraguay herrscht schlechtes Essen und ein undurchsichtiges Justizsystem. Yves und Remy kämpfen täglich für die Verbesserung ihrer Lebensverhältnisse. Yves teilt sich eine Zelle mit vier Mann und Remy hat das System im Griff.</desc>
+  <category lang="de">Dokumentation</category>
  </programme>
  <programme start="20261223145000 +0000" stop="20261223153000 +0000" channel="zdfinfo.de">
   <title lang="de">Überleben hinter Gittern</title>
@@ -5278,6 +5337,17 @@ Nach der Katastrophe vor 66 Millionen Jahren entsteht eine neue Welt, beherrscht
   <category lang="de">Wissen</category>
   <category lang="de">Dokumentation</category>
  </programme>
+ <programme start="20261226170000 +0000" stop="20261226174500 +0000" channel="zdfinfo.de">
+  <title lang="de">Geheimnisvoller Amazonas - Das Rätsel der Urvölker</title>
+  <desc lang="de">Im Regenwald Kolumbiens geben Felsmalereien, die Jahrtausende alt sind, den Wissenschaftlern Rätsel auf. Welche Amazonasvölker haben diese Kunstwerke geschaffen? Und zu welchem Zweck? Ein einheimischer Archäologe wagt sich nach über 50 Jahren Bürgerkrieg in dem Land in den Dschungel, um die Herkunft der Malereien zu erforschen. Er ist überzeugt: Die Bilder stammen aus der frühesten Besiedlung Amerikas, viel früher als bisher angenommen.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="weltderwunder.de">
+  <title lang="de">Gesundheit &amp; Sport</title>
+  <desc lang="de">Das Magazin liefert alltagsnahe Informationen für ein gesteigertes Wohlbefinden. Im Fokus stehen fundierte Ratschläge zu einer ausgewogenen Ernährung sowie praktische Tipps für ausreichend Bewegung, die sich unkompliziert umsetzen lassen.</desc>
+  <category lang="de">Magazin</category>
+  <category lang="de">Ratgeber</category>
+ </programme>
  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="weltderwunder.de">
   <title lang="de">Zukunft &amp; Technik</title>
   <desc lang="de">Das Magazin beleuchtet die zunehmende Bedeutung von Digitalisierung und Nachhaltigkeit. Experten präsentieren zukunftsweisende Konzepte für Unternehmen und zeigen, wie innovative Franchise-Systeme den Weg in die Selbstständigkeit ebnen.</desc>
@@ -5671,6 +5741,19 @@ Die Dokumentation analysiert die Verhaltensweisen der Geschlechter und vergleich
   <title lang="de">Creator's Corner</title>
   <desc lang="de">Das Magazin bietet eine Plattform für innovative Medienschaffende aus dem Internet. Der Bericht stellt die Arbeit kreativer Persönlichkeiten aus unterschiedlichen Online-Bereichen vor und zeigt die Entstehung ihrer digitalen Werke.</desc>
   <category lang="de">Talkshow</category>
+ </programme>
+ <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="weltderwunder.de">
+  <title lang="de">Menschen - Länder - Schicksale</title>
+  <desc lang="de">Die Dokumentationsreihe zeigt bewegende Berichte aus weltweiten Einrichtungen für verwaiste Jugendliche. Zudem porträtiert der Beitrag engagierte Persönlichkeiten, die sich in außergewöhnlichen Situationen für Familien in Not einsetzen.</desc>
+  <category lang="de">Wissen</category>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261223140000 +0000" stop="20261223144500 +0000" channel="phoenix.de">
+  <title lang="de">Clever Reisen</title>
+  <desc lang="de">Die Welt für wenig Geld
+Ob Familienurlaub an tropischen Stränden, Abenteuer im afrikanischen Busch oder Eintauchen in den Alltag einer fremden Kultur: Wie sind Fernreisen auch mit kleinem Geldbeutel drin.</desc>
+  <category lang="de">Natur und Tiere</category>
+  <category lang="de">Gesellschaft</category>
  </programme>
  <programme start="20261223144500 +0000" stop="20261223153000 +0000" channel="phoenix.de">
   <title lang="de">Sebastian Ströbel - Meine Alpen</title>
@@ -6344,6 +6427,13 @@ Im Frühling beginnt für Tierfamilien ein neues Leben. Junge Tiere lernen, ihre
   <category lang="de">Dokumentation</category>
   <category lang="de">Natur und Tiere</category>
  </programme>
+ <programme start="20261226173000 +0000" stop="20261226181500 +0000" channel="phoenix.de">
+  <title lang="de">Die Rockies (2/2)</title>
+  <desc lang="de">S1 E2 — Lernen fürs Leben
+Wir folgen der jungen Generation unter den Bewohnern der Rockies. Während der Puma-Nachwuchs lernt, sich von Aas zu ernähren und junge Dickhornschafe um die Paarung ringen, trainiert ein junger Fuchs, im tiefen Schnee nach Mäusen zu jagen.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Natur und Tiere</category>
+ </programme>
  <programme start="20261223130000 +0000" stop="20261223180000 +0000" channel="tagesschau24.de">
   <title lang="de">Tagesschau-Nachrichten</title>
   <desc lang="de">Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzise News. Die Tagesschau-Ausgaben zur vollen Stunde werden teilweise mit Videotext-Untertiteln ausgestrahlt.</desc>
@@ -6462,6 +6552,18 @@ Zu einer Zeit, als das Fernsehen noch als unseriös galt, saßen sechs Journalis
  <programme start="20261226130000 +0000" stop="20261226190000 +0000" channel="tagesschau24.de">
   <title lang="de">Ausstrahlung von tagesschau24 endet</title>
   <desc lang="de">Im Zuge des Reformstaatsvertrags endet tagesschau24 zum Jahresende. Live-Angebote der tagesschau gibt es künftig auf tagesschau.de, in der tagesschau-App, in der ARD Mediathek, auf YouTube und bei phoenix. Mehr Infos: tagesschau.de/live.</desc>
+ </programme>
+ <programme start="20261223142500 +0000" stop="20261223145500 +0000" channel="welt.de">
+  <title lang="de">WELT-Spezial</title>
+  <desc lang="de">Zeitgeschehen
+Präsentiert werden verschiedene Informationen rund um aktuelle Geschehnisse auf der Welt.</desc>
+  <category lang="de">Nachrichten</category>
+  <category lang="de">Politik</category>
+ </programme>
+ <programme start="20261223145500 +0000" stop="20261223150000 +0000" channel="welt.de">
+  <title lang="de">Börsenflash</title>
+  <desc lang="de">Täglich gibt Dietmar Deffner bei Börsenflash einen kurzen Überblick über die Dax-Werte.</desc>
+  <category lang="de">Nachrichten</category>
  </programme>
  <programme start="20261223150000 +0000" stop="20261223152000 +0000" channel="welt.de">
   <title lang="de">WELT Newsroom</title>
@@ -7162,6 +7264,13 @@ Schweden gehört zu den weltweit größten Papier-Exporteuren. Rund 3.000 Tonnen
   <category lang="de">Dokumentation</category>
   <category lang="de">Reisen</category>
  </programme>
+ <programme start="20261226172500 +0000" stop="20261226182000 +0000" channel="welt.de">
+  <title lang="de">Traumzüge - Rocky Mountaineer</title>
+  <desc lang="de">S2 E1
+Kanadas Rocky Mountains sind mit mehr als neun Millionen Besuchern jährlich eine touristische Top-Attraktion. Seit 1990 bietet die Eisenbahngesellschaft "Rocky Mountaineer" Zugreisen durch die Gebirgsregion des Ahornstaats an.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Reisen</category>
+ </programme>
  <programme start="20261223052000 +0000" stop="20261223151500 +0000" channel="dokusat.de">
   <title lang="de">Teleshopping</title>
  </programme>
@@ -7402,6 +7511,20 @@ Nach 70 Tagen stürmischer Reise lief das stolze Schiff, die Fridtjof Nansen ali
   <title lang="de">Windstärke 8 – Windstärke 8 - E02 - Zuflucht</title>
   <desc lang="de">Folge 2
 Nach 70 Tagen stürmischer Reise lief das stolze Schiff, die Fridtjof Nansen alias „Bremen“, schließlich unter vollen Segeln an der Freiheitsstatue vorbei in die Bucht von Manhattan ein und machte vor der Skyline aus Glas und Stahl fest. Für Besatzung und Passagiere war das Filmprojekt eine große Herausforderung und ein Erlebnis, bei dem viele an ihre körperlichen und seelischen Grenzen gestoßen sind.</desc>
+ </programme>
+ <programme start="20261226171500 +0000" stop="20261226173000 +0000" channel="dokusat.de">
+  <title lang="de">Tiere vor der Kamera – Mit den Singschwänen nach Island</title>
+  <desc lang="de">Ernst Arendt und Hans Schweiger verfolgten die Singschwäne von Deutschland bis nach Island, wo sie im Frühling ihre Brutsaison verbringen. Die raue und urige Natur der Sageninsel bildet eine passende Kulisse für ihren eleganten Anblick. Während eines Sommers begleiteten die Tierfilmer die Schwäne an einem abgelegenen See in der Tundra, dokumentierten ihr Brüten und das Aufziehen der Jungen. Ihre Bilder zeugen von ästhetischer Schönheit.</desc>
+ </programme>
+ <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="dokusat.de">
+  <title lang="de">Münzengalerie Reppa</title>
+ </programme>
+ <programme start="20261223142500 +0000" stop="20261223145000 +0000" channel="kika.de">
+  <title lang="de">Der Wächter des Zauberwaldes</title>
+  <desc lang="de">S1 E24 — Das Winterwunder
+Das Winterwunder rückt näher, und Tala steht vor einer wichtigen Entscheidung. Auf dem Hof bereitet sich die Familie auf den Heiligabend vor, und Celine hilft Tala dabei, einen entscheidenden Brief zu verfassen. Gleichzeitig lässt das Winterwunder Valde etwas Wichtiges erkennen.</desc>
+  <category lang="de">Drama</category>
+  <category lang="de">Abenteuer</category>
  </programme>
  <programme start="20261223145000 +0000" stop="20261223151500 +0000" channel="kika.de">
   <title lang="de">Lassie</title>
@@ -8319,6 +8442,38 @@ Die Dorfbande macht sich mit dem Rad auf den Weg zu Bauer Nölle, um Kirschen zu
   <category lang="de">Animation</category>
   <category lang="de">Kinder</category>
  </programme>
+ <programme start="20261226170000 +0000" stop="20261226171000 +0000" channel="kika.de">
+  <title lang="de">Wir sind die Dorfbande</title>
+  <desc lang="de">S1 E4 — Falscher Hase
+Es ist der längste Tag des Jahres und die Sonne lacht. Aber Raphael hat Langeweile. Denn alle seine Freunde sind verreist. Ziellos radelt er umher und trifft im Dorf zufällig auf Hase. Die beiden beschließen, zusammen etwas zu unternehmen.</desc>
+  <category lang="de">Animation</category>
+  <category lang="de">Kinder</category>
+ </programme>
+ <programme start="20261226171000 +0000" stop="20261226172500 +0000" channel="kika.de">
+  <title lang="de">Der kleine Prinz und seine Freunde</title>
+  <desc lang="de">S1 E11 — Die tiefe Stimme
+Elias möchte nicht beim Singen in der Schule teilnehmen, da er Angst vor der Stimme des Musiklehrers hat. Mit seinen Freunden reist er zu den alten Himmelskörpern, die sich vor der lauten tiefen Stimme des schwarzen Lochs fürchten.</desc>
+  <category lang="de">Animation</category>
+  <category lang="de">Kinder</category>
+ </programme>
+ <programme start="20261226172500 +0000" stop="20261226173500 +0000" channel="kika.de">
+  <title lang="de">Der kleine Prinz und seine Freunde</title>
+  <desc lang="de">S1 E12 — Die Rose sieht rot
+Charlotte begibt sich mit Elias auf den Weg zum kleinen Prinzen, der gerade mit dem Fuchs das Astroschiff sauber macht. Als das Schiff von den Spaßvögel-Asteroiden beschmutzt wird, nehmen sie die davon verärgerte Rose nicht ernst.</desc>
+  <category lang="de">Animation</category>
+  <category lang="de">Kinder</category>
+ </programme>
+ <programme start="20261226173500 +0000" stop="20261226174700 +0000" channel="kika.de">
+  <title lang="de">Zogg</title>
+  <desc lang="de">S1 E21 — Rittergetue
+Gadabout vergisst, dass er Arzt ist, und kehrt zu seiner ritterlichen Lebensweise zurück.</desc>
+  <category lang="de">Animation</category>
+  <category lang="de">Abenteuer</category>
+ </programme>
+ <programme start="20261223141000 +0000" stop="20261223150000 +0000" channel="wdr.de">
+  <title lang="de">Watzmann ermittelt</title>
+  <category lang="de">Krimiserie</category>
+ </programme>
  <programme start="20261223150000 +0000" stop="20261223151500 +0000" channel="wdr.de">
   <title lang="de">WDR aktuell</title>
   <category lang="de">Nachrichten</category>
@@ -8652,6 +8807,11 @@ Schweine-Sauerbraten mit einer Soße, die an rheinischen Sauerbraten erinnert; M
  <programme start="20261226164500 +0000" stop="20261226174500 +0000" channel="wdr.de">
   <title lang="de">2026 – Das Jahr in NRW</title>
   <category lang="de">Jahresrückblick</category>
+ </programme>
+ <programme start="20261223133000 +0000" stop="20261223150000 +0000" channel="swrbw.de">
+  <title lang="de">Weil es dich gibt</title>
+  <desc lang="de">Als sich Jonathan und Sara in einem Kaufhaus begegnen, funkt es sofort. Sie verbringen einen romantischen Abend zusammen, doch beide sind fest liiert. Sarah will es dem Schicksal überlassen, ob sie sich wiedersehen. Deshalb hinterlässt sie ihre Adresse auf einem Fünfdollarschein, Jonathan seine in einem Buch und sie bringen beides in Umlauf. Zehn Jahre später haben sie sich nicht wiedergefunden und wollen andere Partner heiraten. Aber beide können die schicksalhafte Begegnung nicht vergessen.</desc>
+  <category lang="de">Komödie</category>
  </programme>
  <programme start="20261223150000 +0000" stop="20261223150400 +0000" channel="swrbw.de">
   <title lang="de">SWR Aktuell Baden-Württemberg</title>
@@ -9153,6 +9313,10 @@ Praktische Tipps und Rezepte zeigen, wie saisonale Lebensmittel haltbar gemacht 
  <programme start="20261226164500 +0000" stop="20261226174500 +0000" channel="swrbw.de">
   <title lang="de">Augenblicke 2026 - Der SWR Jahresrückblick</title>
   <desc lang="de">Die Sendung schaut zurück auf die Ereignisse, die den Südwesten in den vergangenen zwölf Monaten bewegt, überrascht und manchmal auch zum Schmunzeln gebracht haben. Im Blickpunkt stehen Politik und Gesellschaft, sportliche Höhepunkte und die skurrilen Momente, die das Jahr 2026 unvergesslich machen. Ein unterhaltsamer Rückblick voller Spannung und Information.</desc>
+ </programme>
+ <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="ndrfernsehenniedersachsen.de">
+  <title lang="de">Von der Küste bis zu den Gipfeln</title>
+  <desc lang="de">Von der Küste bis zu den Gipfeln gibt es in Deutschland viele berühmte Wahrzeichen. So viele, dass sie nicht alle in eine Sendung passen. Einige schauen sich Autorin Ariane Peters und Sprecher Mark Bremer an. Berühmte Wahrzeichen in Deutschland, darunter schnörkellose Klassiker, Rekordhalter und Überraschungsziele. Aber welches davon ist wohl das berühmteste? So viel sei gespoilert: die Elbphilharmonie in Hamburg ist es nicht.</desc>
  </programme>
  <programme start="20261223150000 +0000" stop="20261223151500 +0000" channel="ndrfernsehenniedersachsen.de">
   <title lang="de">NDR Info</title>
@@ -9678,6 +9842,16 @@ Heiligendamm, das älteste Seebad Deutschlands, ist keine wirkliche Stadt. Es be
   <title lang="de">Hanseblick Spezial - Mit dem Postschiff über die Ostsee</title>
   <desc lang="de">Die Reihe besucht interessante Orte innerhalb der Grenzen von Europa.</desc>
   <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261226170000 +0000" stop="20261226174500 +0000" channel="ndrfernsehenniedersachsen.de">
+  <title lang="de">Nordtour</title>
+  <desc lang="de">Das Reisemagazin stellt norddeutsche Landschaften, menschliche Originale, Spaß und Sport vor.</desc>
+  <category lang="de">Reisen</category>
+  <category lang="de">Unterhaltung</category>
+ </programme>
+ <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="radiobrementv.de">
+  <title lang="de">Von der Küste bis zu den Gipfeln</title>
+  <desc lang="de">Von der Küste bis zu den Gipfeln gibt es in Deutschland viele berühmte Wahrzeichen. So viele, dass sie nicht alle in eine Sendung passen. Einige schauen sich Autorin Ariane Peters und Sprecher Mark Bremer an. Berühmte Wahrzeichen in Deutschland, darunter schnörkellose Klassiker, Rekordhalter und Überraschungsziele. Aber welches davon ist wohl das berühmteste? So viel sei gespoilert: die Elbphilharmonie in Hamburg ist es nicht.</desc>
  </programme>
  <programme start="20261223150000 +0000" stop="20261223151500 +0000" channel="radiobrementv.de">
   <title lang="de">NDR Info</title>
@@ -10225,6 +10399,20 @@ Heiligendamm, das älteste Seebad Deutschlands, ist keine wirkliche Stadt. Es be
   <desc lang="de">Die Reihe besucht interessante Orte innerhalb der Grenzen von Europa.</desc>
   <category lang="de">Dokumentation</category>
  </programme>
+ <programme start="20261226170000 +0000" stop="20261226174500 +0000" channel="radiobrementv.de">
+  <title lang="de">Nordtour</title>
+  <desc lang="de">Das Reisemagazin stellt norddeutsche Landschaften, menschliche Originale, Spaß und Sport vor.</desc>
+  <category lang="de">Reisen</category>
+  <category lang="de">Unterhaltung</category>
+ </programme>
+ <programme start="20261223141000 +0000" stop="20261223145800 +0000" channel="br.de">
+  <title lang="de">Quizduell-Olymp</title>
+  <category lang="de">Quizshow</category>
+ </programme>
+ <programme start="20261223145800 +0000" stop="20261223150000 +0000" channel="br.de">
+  <title lang="de">Sternstunden-Adventskalender</title>
+  <category lang="de">Advent</category>
+ </programme>
  <programme start="20261223150000 +0000" stop="20261223151500 +0000" channel="br.de">
   <title lang="de">BR24</title>
   <category lang="de">Nachrichten</category>
@@ -10648,6 +10836,14 @@ Prävention Osteoporose (7\/8).</desc>
  <programme start="20261226164500 +0000" stop="20261226173000 +0000" channel="br.de">
   <title lang="de">Zwischen Spessart und Karwendel</title>
   <category lang="de">Heimatreport</category>
+ </programme>
+ <programme start="20261226173000 +0000" stop="20261226174000 +0000" channel="br.de">
+  <title lang="de">BR24</title>
+  <category lang="de">Nachrichten</category>
+ </programme>
+ <programme start="20261223141500 +0000" stop="20261223150000 +0000" channel="mdrsachsen.de">
+  <title lang="de">Seiffen - Generationswechsel im Weihnachtsdorf</title>
+  <desc lang="de">Seiffen - das ist das Dorf der Spielzeugmacher. Rund 140 Handwerksbetriebe schicken von hier ihre Qualitätsware in alle Welt. In den kommenden Jahren steht ein Generationswechsel an. Der Film zeigt, wie der Spielzeugmacher-Nachwuchs kreative Ideen ins Erzgebirgische Weihnachtsparadies bringt.</desc>
  </programme>
  <programme start="20261223150000 +0000" stop="20261223153000 +0000" channel="mdrsachsen.de">
   <title lang="de">MDR um 4</title>
@@ -11150,6 +11346,10 @@ Die Nachrichtensendung berichtet von den aktuellsten regionalen und internationa
   <desc lang="de">Aschenbrödel lebt bei ihrer Stiefmutter und ihren Stiefschwestern und wird wie ein Dienstmädchen behandelt. Eines Tages wird ihr ein Zweig mit drei Haselnüssen geschenkt, der ihr drei Wünsche gewähren soll. Bei einem großen Ball des Prinzen soll sie zu Hause bleiben. Daraufhin gelingt es ihr anhand der Nüsse auf den Ball zu kommen und das Herz des Prinzen zu gewinnen. Ihre Liebe wird jedoch durch die Boshaftigkeit ihrer Stiefschwestern bedroht.</desc>
   <category lang="de">Drama</category>
  </programme>
+ <programme start="20261223141500 +0000" stop="20261223150000 +0000" channel="hr.de">
+  <title lang="de">Tobis Städtetrip</title>
+  <category lang="de">Reisereportage</category>
+ </programme>
  <programme start="20261223150000 +0000" stop="20261223154500 +0000" channel="hr.de">
   <title lang="de">hallo hessen</title>
   <category lang="de">Magazin</category>
@@ -11525,6 +11725,16 @@ Die Nachrichtensendung berichtet von den aktuellsten regionalen und internationa
  <programme start="20261226161500 +0000" stop="20261226170000 +0000" channel="hr.de">
   <title lang="de">Tobis Urlaubstrip</title>
   <category lang="de">Reportagereihe</category>
+ </programme>
+ <programme start="20261226170000 +0000" stop="20261226174500 +0000" channel="hr.de">
+  <title lang="de">Skispringen in Willingen – vom Dorf zur Weltcup-Bühne</title>
+  <category lang="de">Sportdoku</category>
+ </programme>
+ <programme start="20261223133000 +0000" stop="20261223150000 +0000" channel="rbbberlin.de">
+  <title lang="de">Die Söhne der großen Bärin</title>
+  <desc lang="de">Der Kriegerhäuptling Tokei-ihto versucht, das Gebiet seiner Stämme gegen die weißen Eindringlinge zu schützen. Doch der Kampf scheint aussichtslos. Gepeinigt von unmenschlichen Lebensbedingungen entschließen sich die Indianer, nach Kanada zu fliehen.</desc>
+  <category lang="de">Action</category>
+  <category lang="de">Western</category>
  </programme>
  <programme start="20261223150000 +0000" stop="20261223151500 +0000" channel="rbbberlin.de">
   <title lang="de">rbb24</title>
@@ -12037,6 +12247,24 @@ Horst Krause liest auf der Landstraße ein Mädchen auf und bringt es zurück in
 In der heutigen Folge geht es eiskalt zu. Pittiplatsch hat eine große Eispfütze vor seiner Haustür.</desc>
   <category lang="de">Animation</category>
   <category lang="de">Kinder</category>
+ </programme>
+ <programme start="20261226170000 +0000" stop="20261226170300 +0000" channel="rbbberlin.de">
+  <title lang="de">rbb wetter</title>
+  <desc lang="de">Aktuelle Wetterdaten, Wetterkarte und die Aussichten für sieben Tage für Berlin und Brandenburg.</desc>
+  <category lang="de">Nachrichten</category>
+ </programme>
+ <programme start="20261226170300 +0000" stop="20261226173500 +0000" channel="rbbberlin.de">
+  <title lang="de">Ilka Bessin und das Rätsel Weihnachten</title>
+  <desc lang="de">Weihnachten - ein Grund zum Feiern? Ilka Bessin geht auf Spurensuche: Im Erzgebirge erlebt sie Bergmannstraditionen unter Tage, sie folgt der biblischen Weihnachtsgeschichte und in Kiel entdeckt sie Familienrituale. Zwischen Wunschzetteln und leuchtenden Traktoren lernt sie Menschen kennen, für die Weihnachten mehr ist als Geschenke.</desc>
+ </programme>
+ <programme start="20261226173500 +0000" stop="20261226180000 +0000" channel="rbbberlin.de">
+  <title lang="de">Faszination Kloster Neuzelle - Wie Mönche Menschen bewegen</title>
+  <desc lang="de">Was zieht Menschen nach Neuzelle: der Glaube der Zisterziensermönche oder die besondere Klosterkulisse? Die Reportage begleitet drei Paare bei Hochzeiten und Taufen und zeigt eine wachsende Ordensgemeinschaft, die sich auf den Bau eines neuen Klosters vorbereitet.</desc>
+ </programme>
+ <programme start="20261223133000 +0000" stop="20261223150000 +0000" channel="srfernsehen.de">
+  <title lang="de">Weil es dich gibt</title>
+  <desc lang="de">Als sich Jonathan und Sara in einem Kaufhaus begegnen, funkt es sofort. Sie verbringen einen romantischen Abend zusammen, doch beide sind fest liiert. Sarah will es dem Schicksal überlassen, ob sie sich wiedersehen. Deshalb hinterlässt sie ihre Adresse auf einem Fünfdollarschein, Jonathan seine in einem Buch und sie bringen beides in Umlauf. Zehn Jahre später haben sie sich nicht wiedergefunden und wollen andere Partner heiraten. Aber beide können die schicksalhafte Begegnung nicht vergessen.</desc>
+  <category lang="de">Komödie</category>
  </programme>
  <programme start="20261223150000 +0000" stop="20261223150500 +0000" channel="srfernsehen.de">
   <title lang="de">SR info</title>
@@ -12556,6 +12784,32 @@ Praktische Tipps und Rezepte zeigen, wie saisonale Lebensmittel haltbar gemacht 
  <programme start="20261226164500 +0000" stop="20261226170000 +0000" channel="srfernsehen.de">
   <title lang="de">Fürchtet euch nicht!</title>
   <desc lang="de">Als Heilige Drei Könige gekleidet ziehen drei junge Sternsinger von Tür zu Tür. Doch statt der erhofften Spenden ernten sie nur Spott und Ablehnung. Als ihnen zwei Rabauken die kärgliche Kollekte entwenden, wird der Zusammenhalt der Gruppe auf die Probe gestellt.</desc>
+ </programme>
+ <programme start="20261226170000 +0000" stop="20261226171000 +0000" channel="srfernsehen.de">
+  <title lang="de">SR info</title>
+  <desc lang="de">vom 26.12.2026, 18:00:00 Uhr
+Die Sendung berichtet über das Saarland und die Welt und zeigt dabei regionale und überregionale Information in einer Mischung aus internationaler Politik und den Ereignissen des Tages in der Region und in der gesamten Welt.</desc>
+  <category lang="de">Nachrichten</category>
+ </programme>
+ <programme start="20261226171000 +0000" stop="20261226171500 +0000" channel="srfernsehen.de">
+  <title lang="de">Christmas Classics</title>
+  <desc lang="de">S1 — White Christmas
+`Christmas-Classics'-Konzerte bringen mit ihrer wohltuenden Unterhaltung besinnliche Ruhe in die stressige Weihnachtszeit. Die Bigband unter der Leitung von Georg Fritz bietet eine wundervolle Weihnachtsshow mit traditionellen Weihnachtsliedern.</desc>
+  <category lang="de">Musik</category>
+  <category lang="de">Unterhaltung</category>
+ </programme>
+ <programme start="20261226171500 +0000" stop="20261226174500 +0000" channel="srfernsehen.de">
+  <title lang="de">Das Vermächtnis der Zisterzienser</title>
+  <desc lang="de">S1 E1 — Frankreich
+Im Jahr 1098 ließen sich Mönche in einem unwirtlichen Sumpfgebiet in Burgund nieder, um Gott nahe zu sein. Ausgehend von diesem Mutterkloster Cîteaux entstand ein europaweit tätiger christlicher Orden mit strengem Regelwerk.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Geschichte</category>
+ </programme>
+ <programme start="20261223140000 +0000" stop="20261223145500 +0000" channel="bbconelondon.uk">
+  <title lang="en">The Repair Shop at Christmas</title>
+  <desc lang="en">The craft experts spread a little Christmas joy, visited by special guests including Helen Mirren, who brings along a dilapidated cello belonging to a care home for people who have worked in the entertainment industry. Also popping in are children's author Julia Donaldson and Rob Brydon, who are seeking a repair to a toy farmhouse given to Julia by her granny. The experts also repair a life-size mechanical Rudolph belonging to Leicestershire Fire Service, a broken 80-year-old sledge for a Northern Ireland family and a tattered carol book that has played a central role as part of a local tradition in Sheffield.</desc>
+  <category lang="en">Lifestyle</category>
+  <category lang="en">Documentary</category>
  </programme>
  <programme start="20261223145500 +0000" stop="20261223162000 +0000" channel="bbconelondon.uk">
   <title lang="en">Kung Fu Panda 3</title>
@@ -13096,6 +13350,13 @@ A round-up of the latest headlines.</desc>
   <category lang="en">Family</category>
   <category lang="en">Romance</category>
  </programme>
+ <programme start="20261223134500 +0000" stop="20261223144500 +0000" channel="bbctwo.uk">
+  <title lang="en">The Polar Bear Family and Me</title>
+  <desc lang="en">S1 E3 — Autumn
+Gordon Buchanan and the team return to Svalbard in September on the trail of Lyra and her cub Miki. They have been away for six weeks and don't know if either bear is still alive.</desc>
+  <category lang="en">Documentary</category>
+  <category lang="en">Animals</category>
+ </programme>
  <programme start="20261223144500 +0000" stop="20261223152000 +0000" channel="bbctwo.uk">
   <title lang="en">Flog It!</title>
   <desc lang="en">S11 E31 — Coventry
@@ -13610,6 +13871,13 @@ A mother and son take on a mother and daughter in today's Bargain Hunt at the Ro
   <category lang="en">Sports</category>
   <category lang="en">Sports Talk</category>
  </programme>
+ <programme start="20261226172000 +0000" stop="20261226175000 +0000" channel="bbctwo.uk">
+  <title lang="en">Dad's Army</title>
+  <desc lang="en">S8 E8 — For The Love of Three Oranges
+The platoon decide to help the vicar with his bazaar to raise money for comforts for the troops. Three oranges are to be auctioned, and Captain Mainwaring is determined to get one for his wife.</desc>
+  <category lang="en">Sitcom</category>
+  <category lang="en">War</category>
+ </programme>
  <programme start="20261223135000 +0000" stop="20261223154500 +0000" channel="itv1london.uk">
   <title lang="en">Uncle Buck</title>
   <desc lang="en">A bungling bachelor becomes a last-minute babysitter. Buck's brother's three children are foisted on him when the parents are called away from home indefinitely. Although he seems to be an unsuitable guardian, Buck turns out to have an unexpected knack for parenting, but he must work hard to prove himself, especially when he needs to save his eldest niece from her unsavoury boyfriend.</desc>
@@ -13992,6 +14260,12 @@ Ed Chamberlin presents live racing from Kempton, Aintree and Wetherby. Today's f
   <desc lang="en">The second instalment of boy wizard Harry Potter's adventures at Hogwarts School of Witchcraft and Wizardry, based on the novel by J. K. Rowling. A mysterious elf tells Harry to expect trouble during his second year at Hogwarts, but nothing can prepare him for trees that fight back, flying cars, spiders that talk and deadly warnings written in blood on the walls of the school.</desc>
   <category lang="en">Children's</category>
   <category lang="en">Film</category>
+ </programme>
+ <programme start="20261223141000 +0000" stop="20261223150000 +0000" channel="channel4.uk">
+  <title lang="en">Countdown</title>
+  <desc lang="en">E253 — Episode 253
+Colin Murray, Rachel Riley and Susie Dent host, with Mark Chapman in Dictionary Corner, as contestants race against the clock to pit their wits against vowels, consonants and numbers.</desc>
+  <category lang="en">Gameshow</category>
  </programme>
  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="channel4.uk">
   <title lang="en">A Place in the Sun</title>
@@ -14766,6 +15040,18 @@ Peter Powell presents the pop chart programme, first broadcast on Christmas Day 
   <desc lang="en">BBC FOUR is the BBC channel for people who want more. More depth, more range, more to stimulate the mind.</desc>
   <category lang="en">Event</category>
  </programme>
+ <programme start="20261223135500 +0000" stop="20261223145500 +0000" channel="itv2.uk">
+  <title lang="en">Night at the Museum: Battle of the Smithsonian</title>
+  <desc lang="en">E1 — Episode 1
+When his museum friends claim that four of history's greatest villains have come to life, the former night guard returns to save the world.</desc>
+  <category lang="en">Children's</category>
+  <category lang="en">Film</category>
+ </programme>
+ <programme start="20261223145500 +0000" stop="20261223150000 +0000" channel="itv2.uk">
+  <title lang="en">FYI Daily</title>
+  <desc lang="en">News from the world of entertainment.</desc>
+  <category lang="en">News</category>
+ </programme>
  <programme start="20261223150000 +0000" stop="20261223160500 +0000" channel="itv2.uk">
   <title lang="en">Night at the Museum: Battle of the Smithsonian</title>
   <desc lang="en">E2 — Episode 2
@@ -15421,6 +15707,25 @@ A ten-year-old boy befriends and shelters a gentle alien creature who has been s
 In 1979, young Donna falls in love and falls pregnant after university. In the present day, her daughter Sophie gets to know her mother's old friends and ex-partners as she renovates Donna's villa on the Greek island of Kalokairi.</desc>
   <category lang="en">Film</category>
   <category lang="en">Comedy</category>
+ </programme>
+ <programme start="20261226171000 +0000" stop="20261226171500 +0000" channel="itv2.uk">
+  <title lang="en">FYI Daily</title>
+  <desc lang="en">News from the world of entertainment.</desc>
+  <category lang="en">News</category>
+ </programme>
+ <programme start="20261226171500 +0000" stop="20261226182500 +0000" channel="itv2.uk">
+  <title lang="en">Mamma Mia! Here We Go Again</title>
+  <desc lang="en">E2 — Episode 2
+In 1979, young Donna falls in love and falls pregnant after university. In the present day, her daughter Sophie gets to know her mother's old friends and ex-partners as she renovates Donna's villa on the Greek island of Kalokairi.</desc>
+  <category lang="en">Film</category>
+  <category lang="en">Comedy</category>
+ </programme>
+ <programme start="20261223123000 +0000" stop="20261223144000 +0000" channel="itv3.uk">
+  <title lang="en">Agatha Christie's Poirot</title>
+  <desc lang="en">S10 E4 — Taken at the Flood
+When a stranger is found murdered at Warmsley Vale, the Cloade family ask for Poirot's help to find out if the dead man was Rosaleen Cloade's first husband. The Cloades have been suffering financially since Rosaleen married their uncle Gordon, and if they could prove the marriage was bigamous then they could inherit Gordon's fortune.</desc>
+  <category lang="en">Mystery</category>
+  <category lang="en">Crime Drama</category>
  </programme>
  <programme start="20261223144000 +0000" stop="20261223155500 +0000" channel="itv3.uk">
   <title lang="en">The Darling Buds of May</title>
@@ -16256,6 +16561,28 @@ The powerful tycoon Auric Goldfinger has initiated Operation Grand Slam, a catac
   <category lang="en">Film</category>
   <category lang="en">Action</category>
  </programme>
+ <programme start="20261226170000 +0000" stop="20261226170500 +0000" channel="itv4.uk">
+  <title lang="en">FYI Daily</title>
+  <desc lang="en">News from the world of entertainment.</desc>
+  <category lang="en">News</category>
+ </programme>
+ <programme start="20261226170500 +0000" stop="20261226181500 +0000" channel="itv4.uk">
+  <title lang="en">Goldfinger</title>
+  <desc lang="en">E2 — Episode 2
+The powerful tycoon Auric Goldfinger has initiated Operation Grand Slam, a cataclysmic scheme to raid Fort Knox and obliterate the world economy. James Bond, armed with his specially equipped Aston Martin, must stop the plan by overcoming several outrageous adversaries.</desc>
+  <category lang="en">Film</category>
+  <category lang="en">Action</category>
+ </programme>
+ <programme start="20261223143000 +0000" stop="20261223144500 +0000" channel="bbcnewschannel.uk">
+  <title lang="en">Business Today - NYSE Opening Bell</title>
+  <desc lang="en">The opening bell ceremony for the New York Stock Exchange.</desc>
+  <category lang="en">News</category>
+ </programme>
+ <programme start="20261223144500 +0000" stop="20261223150000 +0000" channel="bbcnewschannel.uk">
+  <title lang="en">BBC News Now</title>
+  <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
+  <category lang="en">News</category>
+ </programme>
  <programme start="20261223150000 +0000" stop="20261223153000 +0000" channel="bbcnewschannel.uk">
   <title lang="en">Verified Live</title>
   <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
@@ -17080,6 +17407,16 @@ Talking Movies looks back at the year's cinematic trends and assesses how the in
   <category lang="en">Entertainment</category>
   <category lang="en">Chat Shows</category>
  </programme>
+ <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="bbcnewschannel.uk">
+  <title lang="en">BBC News</title>
+  <desc lang="en">A comprehensive compilation of the latest and the most important news stories, updates and developments from the UK and different parts of the world.</desc>
+  <category lang="en">News</category>
+ </programme>
+ <programme start="20261223120000 +0000" stop="20261223150000 +0000" channel="gbnews.uk">
+  <title lang="en">Merry Christmas Britain</title>
+  <desc lang="en">Festive chat on the big day.</desc>
+  <category lang="en">News</category>
+ </programme>
  <programme start="20261223150000 +0000" stop="20261223180000 +0000" channel="gbnews.uk">
   <title lang="en">Martin Daubney</title>
   <desc lang="en">Join Martin Daubney for an up-to-the-minute take on the day's events delivered in his own unique and lively style.</desc>
@@ -17287,6 +17624,13 @@ Talking Movies looks back at the year's cinematic trends and assesses how the in
   <desc lang="en">Join Nana Akua for a fun and feisty romp through the news. She'll be getting the inside scoop on the stories that matter to you, and she'll be taking on the big debates of the day.</desc>
   <category lang="en">News</category>
   <category lang="en">Politics</category>
+ </programme>
+ <programme start="20261223140000 +0000" stop="20261223145500 +0000" channel="pbsamerica.uk">
+  <title lang="en">Conquistadors: The Rise and Fall</title>
+  <desc lang="en">S1 E2 — The Caribbean Conquest
+Columbus's return voyage to the Americas begins with bloodshed when he discovers that the Spanish left behind at Hispaniola have been killed by the indigenous Taíno. A chain of brutal colonisation throughout the Caribbean begins.</desc>
+  <category lang="en">Documentary</category>
+  <category lang="en">History</category>
  </programme>
  <programme start="20261223145500 +0000" stop="20261223160000 +0000" channel="pbsamerica.uk">
   <title lang="en">Conquistadors: The Rise and Fall</title>
@@ -17654,6 +17998,13 @@ After centuries of percolating in the American South, what was first called hill
   <desc lang="en">S1 E2 — Hard Times (1933-1945)
 During the Great Depression and World War Two, country music thrived and reached bigger audiences. Bob Wills adapted jazz's big band sound to create Texas Swing and Grand Ole Opry singer Roy Acuff became a national star. Despite a divorce between two of its members, the Carter Family carried on, turning out songs that went on to be classics. Nashville slowly became Music City and the centre of the growing country music industry.</desc>
   <category lang="en">Documentary</category>
+ </programme>
+ <programme start="20261223143000 +0000" stop="20261223150000 +0000" channel="truecrime.uk">
+  <title lang="en">Judge Judy</title>
+  <desc lang="en">S19 E88 — Abandoned or Stolen Property?; Delinquent Roommate?
+A teen houseguest sues a woman for disposing of his belongings, which she says he abandoned; former roommates sue for unpaid rent and bills and damaged and stolen property.</desc>
+  <category lang="en">Reality</category>
+  <category lang="en">Law</category>
  </programme>
  <programme start="20261223150000 +0000" stop="20261223153000 +0000" channel="truecrime.uk">
   <title lang="en">Judge Judy</title>
@@ -18401,6 +18752,25 @@ A daughter is angry that her mother called authorities to perform a welfare chec
   <category lang="en">Reality</category>
   <category lang="en">Law</category>
  </programme>
+ <programme start="20261226171000 +0000" stop="20261226173500 +0000" channel="truecrime.uk">
+  <title lang="en">Judge Judy</title>
+  <desc lang="en">S24 E21 — Beware of Narcissistic Fools!
+A scorned woman warns her ex's new girlfriend not to date him for a multitude of reasons. He accuses her of trespassing and harassment.</desc>
+  <category lang="en">Reality</category>
+  <category lang="en">Law</category>
+ </programme>
+ <programme start="20261226173500 +0000" stop="20261226180000 +0000" channel="truecrime.uk">
+  <title lang="en">Judge Judy</title>
+  <desc lang="en">S24 E22 — Judge Kicks Man Out of His Own Home!; Tree Huggin' Father/Daughter Duo?!
+Before coming to court, a man receives a ruling that bars him entry to his own home, and he accuses his ex-lover of lying and stealing. A family set out to secure their home from encroaching wildlife, but a hostile neighbour refuses to cooperate.</desc>
+  <category lang="en">Reality</category>
+  <category lang="en">Law</category>
+ </programme>
+ <programme start="20261223130000 +0000" stop="20261223150000 +0000" channel="nowrock.uk">
+  <title lang="en">Carol's Carols! A Rockin Good Xmas</title>
+  <desc lang="en">T'Pau's Carols Decker with 50 years of rockin' seasonal classics - a festive selection box that will leave you wishing it really WAS Christmas every day!</desc>
+  <category lang="en">Music</category>
+ </programme>
  <programme start="20261223150000 +0000" stop="20261223170000 +0000" channel="nowrock.uk">
   <title lang="en">Claire Sturgess Christmas Carnage!</title>
   <desc lang="en">Forget the forced festive fun, Claire has 25 chaotic tracks to feed your festive madness! Expect a riotous party, full rebellion against Christmas No.1 &amp; a full-on Santa meltdown!</desc>
@@ -18618,6 +18988,13 @@ A daughter is angry that her mother called authorities to perform a welfare chec
   <title lang="en">50 Years of Rock Number 1s!</title>
   <desc lang="en">Nicky Horne's journey through 50 years of rock history &amp; stopping off at the biggest no.1 songs. Featuring classics from Elvis &amp; The Stones to Queen, The Verve &amp; Kings of Leon.</desc>
   <category lang="en">Music</category>
+ </programme>
+ <programme start="20261223140500 +0000" stop="20261223150000 +0000" channel="great!romance.uk">
+  <title lang="en">Christmas in Vienna</title>
+  <desc lang="en">Romantic drama starring Sarah Drew and Brennan Elliott. Concert violinist Jess travels to Europe, where she rediscovers her love for music, and meets a potential new love.</desc>
+  <category lang="en">Romance</category>
+  <category lang="en">Drama</category>
+  <category lang="en">Family</category>
  </programme>
  <programme start="20261223150000 +0000" stop="20261223150500 +0000" channel="great!romance.uk">
   <title lang="en">Good News on GREAT!</title>
@@ -19242,5 +19619,11 @@ A daughter is angry that her mother called authorities to perform a welfare chec
  <programme start="20261226165500 +0000" stop="20261226170000 +0000" channel="great!romance.uk">
   <title lang="en">Good News on GREAT!</title>
   <desc lang="en">An uplifting round-up of good news stories from the UK and around the world.</desc>
+ </programme>
+ <programme start="20261226170000 +0000" stop="20261226175000 +0000" channel="great!romance.uk">
+  <title lang="en">Fixing Up Christmas</title>
+  <desc lang="en">Romantic comedy starring Natalie Dreyfuss and Marshall Williams. Corporate party planner Joy is hired to help a young CEO with his festive jamboree. As they get to know each other, she finds she can "fix up" other areas of his life, too.</desc>
+  <category lang="en">Comedy</category>
+  <category lang="en">Romance</category>
  </programme>
 </tv>
