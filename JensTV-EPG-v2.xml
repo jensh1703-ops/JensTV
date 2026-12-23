@@ -75,6 +75,21 @@
  <channel id="srfernsehen.de">
   <display-name>SR Fernsehen HD</display-name>
  </channel>
+ <channel id="filmgold.de">
+  <display-name>FilmGold Germany (1080p)</display-name>
+ </channel>
+ <channel id="topscifi.de">
+  <display-name>Top Sci-Fi (1080p)</display-name>
+ </channel>
+ <channel id="topserien.de">
+  <display-name>Top Serien (1080p)</display-name>
+ </channel>
+ <channel id="n24doku.de">
+  <display-name>N24 Doku (1080p)</display-name>
+ </channel>
+ <channel id="terramaterwild.de">
+  <display-name>Terra Mater WILD (1080p)</display-name>
+ </channel>
  <channel id="bbconelondon.uk">
   <display-name>BBC One (720p)</display-name>
  </channel>
@@ -168,11 +183,6 @@
  <channel id="cnbc.uk">
   <display-name>CNBC UK (1080p)</display-name>
  </channel>
- <programme start="20261223185000 +0000" stop="20261223185500 +0000" channel="daserste.de">
-  <title lang="de">Wetter vor acht</title>
-  <desc lang="de">Im Mittelpunkt steht die Wetterlage und es wird eine Prognose für die nächsten Tage gegeben.</desc>
-  <category lang="de">Nachrichten</category>
- </programme>
  <programme start="20261223185500 +0000" stop="20261223190000 +0000" channel="daserste.de">
   <title lang="de">Wirtschaft vor acht</title>
   <desc lang="de">Im Fokus stehen Aktuelles von der Frankfurter Börse und die Tops und Flops des Tages.</desc>
@@ -9190,12 +9200,6 @@ Schweine-Sauerbraten mit einer Soße, die an rheinischen Sauerbraten erinnert; M
   <title lang="de">Immer lustig – Von Anke Engelke bis Hape Kerkeling</title>
   <category lang="de">Show</category>
  </programme>
- <programme start="20261223183000 +0000" stop="20261223185700 +0000" channel="swrbw.de">
-  <title lang="de">SWR Aktuell Baden-Württemberg</title>
-  <desc lang="de">vom 23.12.2026, 19:30:00 Uhr
-Diese Sendung berichtet über aktuelle Neuigkeiten aus Baden-Württemberg und Rheinland-Pfalz.</desc>
-  <category lang="de">Nachrichten</category>
- </programme>
  <programme start="20261223185700 +0000" stop="20261223190000 +0000" channel="swrbw.de">
   <title lang="de">Baden-Württemberg Wetter</title>
   <desc lang="de">Wetter ist ein unglaublich spannendes Thema. Die aktuellsten Informationen zum Wetter und zum Klima, sowohl regional als auch deutschlandweit, werden ihnen von unseren Experten präsentiert.</desc>
@@ -12534,12 +12538,6 @@ Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaf
 Ein Mordfall führt Brunetti in ein Pflegeheim mit zweifelhaftem Ruf. Der Commissario ermittelt diskret, um das finanziell angeschlagene Heim vor unnötigen Schwierigkeiten zu schützen. Weniger Fingerspitzengefühl hat der neue Staatsanwalt.</desc>
   <category lang="de">Krimi</category>
  </programme>
- <programme start="20261223182000 +0000" stop="20261223185700 +0000" channel="srfernsehen.de">
-  <title lang="de">aktueller bericht</title>
-  <desc lang="de">Aktuelle Reporterberichte, Nachrichtenfilme, Meldungen, Kommentare und die Meinung der Zuschauer werden präsentiert. Diese können sich täglich mit ihren Fragen und Diskussionsbeiträgen direkt via Telefon an Experten im Studio wenden.</desc>
-  <category lang="de">Nachrichten</category>
-  <category lang="de">Magazin</category>
- </programme>
  <programme start="20261223185700 +0000" stop="20261223190000 +0000" channel="srfernsehen.de">
   <title lang="de">das saarlandwetter</title>
   <desc lang="de">Regen oder Sonnenschein? Das SR Fernsehen informiert ausführlich über das Wetter der nächsten Tage. Zusätzlich gibt es viele Tipps passend zur Jahreszeit.</desc>
@@ -13066,6 +13064,1777 @@ Wenn die Tage wieder kürzer sind und der Schnee vor dem Rathausfenster fällt, 
 Albin wird als vornehmer Ministerialbeamter von der Wirtin umgarnt, vom Stammtisch neugierig beäugt.</desc>
   <category lang="de">Unterhaltung</category>
   <category lang="de">Comedy</category>
+ </programme>
+ <programme start="20261223131548 -0400" stop="20261223150414 -0400" channel="filmgold.de">
+  <title lang="de">Das Paradies am Ende der Berge</title>
+  <desc lang="de">Ein psychopathischer Wilderer wird gesucht. Leni, die zwischen zwei Männern steht, bekommt immer mehr Probleme - vor allem, als ihrer Kinder dem Wilderer auf die Spur kommen.</desc>
+ </programme>
+ <programme start="20261223150415 -0400" stop="20261223164802 -0400" channel="filmgold.de">
+  <title lang="de">Agathe kann's nicht lassen - Alles oder nichts</title>
+  <desc lang="de">Agathe gewinnt einen Wellness-Urlaub in Tirol und nimmt Stingermann als Begleitung mit. Kaum im Tioler Fünf-Sterne-Hotel angekommen, ist sie einem Kapitalverbrechen auf der Spur: Mord.</desc>
+ </programme>
+ <programme start="20261223164803 -0400" stop="20261223184032 -0400" channel="filmgold.de">
+  <title lang="de">Randale</title>
+  <desc lang="de">Es ist ein Erziehungsheim wie tausend andere, in dem die 15 Mädchen leben. Äußerlich ein friedlicher Ort, alles ist geregelt. Man hat Verständnis, die Ordnung ist geprägt von Vernunft. Doch unter der glatten Oberfläche brodelt es.</desc>
+ </programme>
+ <programme start="20261223184033 -0400" stop="20261223202933 -0400" channel="filmgold.de">
+  <title lang="de">Die Rückkehr des Tanzlehrers - Teil 1</title>
+  <desc lang="de">Wer fordert einen toten Mann zum Tango auf? Stefan Lindmann steht vor einem Rätsel: Sein ehemaliger Kollege Herbert Molin ist ermordet worden und am Tatort werden blutige Fußspuren gefunden, die wie Tangoschritte aussehen.</desc>
+ </programme>
+ <programme start="20261223202934 -0400" stop="20261223203407 -0400" channel="filmgold.de">
+  <title lang="de">Ich will dich</title>
+  <desc lang="de">Ich will dich - Nockis.</desc>
+ </programme>
+ <programme start="20261223203408 -0400" stop="20261223221920 -0400" channel="filmgold.de">
+  <title lang="de">Flamenco der Liebe</title>
+  <desc lang="de">Info not available.</desc>
+ </programme>
+ <programme start="20261223221921 -0400" stop="20261224000055 -0400" channel="filmgold.de">
+  <title lang="de">Der Schrei der schwarzen Wölfe</title>
+  <desc lang="de">Alaska 1903: Jack Harper ist auf der Suche nach dem vermeintlichen Mörder Bill Robins. Als ihm Bill im Eis Alaskas aber gleich zweimal das Leben rettet, kämpfen sie gemeinsam gegen Tornado-Kid.</desc>
+ </programme>
+ <programme start="20261224000056 -0400" stop="20261224014937 -0400" channel="filmgold.de">
+  <title lang="de">Das Paradies am Ende der Berge</title>
+  <desc lang="de">Ein psychopathischer Wilderer wird gesucht. Leni, die zwischen zwei Männern steht, bekommt immer mehr Probleme - vor allem, als ihrer Kinder dem Wilderer auf die Spur kommen.</desc>
+ </programme>
+ <programme start="20261224014938 -0400" stop="20261224033340 -0400" channel="filmgold.de">
+  <title lang="de">Agathe kann's nicht lassen - Alles oder nichts</title>
+  <desc lang="de">Agathe gewinnt einen Wellness-Urlaub in Tirol und nimmt Stingermann als Begleitung mit. Kaum im Tioler Fünf-Sterne-Hotel angekommen, ist sie einem Kapitalverbrechen auf der Spur: Mord.</desc>
+ </programme>
+ <programme start="20261224033341 -0400" stop="20261224051429 -0400" channel="filmgold.de">
+  <title lang="de">Wenn jeder Tag ein Sonntag wär</title>
+  <desc lang="de">Dr. Karl Maria Wegner ist Besitzer von Reisebüros. Nach 20 Jahren will er mal wieder Urlaub machen - und zugleich eine detektivmäßig geplante heimliche Inspektion seines Schlosshotels am Wörthersee.</desc>
+ </programme>
+ <programme start="20261224051430 -0400" stop="20261224070113 -0400" channel="filmgold.de">
+  <title lang="de">Hochwürden drückt ein Auge zu</title>
+  <desc lang="de">Thomas Wächter, Besitzer eines Fuhr- und Transportunternehmens, erhält die Lizenz für eine Buslinie rund um den Wörthersee. Nun will er die Konkurrenz - das Schiff "Antonia" - für immer ausschalten.</desc>
+ </programme>
+ <programme start="20261224070114 -0400" stop="20261224084339 -0400" channel="filmgold.de">
+  <title lang="de">Immer Ärger mit Hochwürden</title>
+  <desc lang="de">Hochwürden möchte auf der kleinen Insel mitten im See, die Gemeindeeigentum ist, ein Heim für Waisenkinder errichten lassen, während Touristikunternehmer Springer ein großes Ferienzentrum plant.</desc>
+ </programme>
+ <programme start="20261224084340 -0400" stop="20261224103238 -0400" channel="filmgold.de">
+  <title lang="de">Unsere Pauker gehen in die Luft</title>
+  <desc lang="de">Dem Herrn Studiendirektor bleibt nichts erspart. Die kessen Gymnasiasten treiben's einfach zu bunt. Als sich auch noch die hübsche Petra als "Flieger Thorsten" ausgibt, ist das Tohuwabohu perfekt.</desc>
+ </programme>
+ <programme start="20261224103239 -0400" stop="20261224110059 -0400" channel="filmgold.de">
+  <title lang="de">Sieben kleine Australier - Das kleine Haus am FluSS</title>
+  <desc lang="de">Info not available.</desc>
+ </programme>
+ <programme start="20261224110100 -0400" stop="20261224112925 -0400" channel="filmgold.de">
+  <title lang="de">Sieben kleine Australier - Das groSSe Geheimnis</title>
+  <desc lang="de">Info not available.</desc>
+ </programme>
+ <programme start="20261224112926 -0400" stop="20261224131547 -0400" channel="filmgold.de">
+  <title lang="de">Crazy, total verrückt</title>
+  <desc lang="de">Robert Wagner hat von seinem reichen Onkel Bill aus Südamerika regelmäßig Geld erhalten - angeblich fürs Studium, für eine eigene Klinik und seine Hochzeit. Doch alles ist ein einziger Schwindel.</desc>
+ </programme>
+ <programme start="20261224131548 -0400" stop="20261224144638 -0400" channel="filmgold.de">
+  <title lang="de">Die Glocke ruft</title>
+  <desc lang="de">Pfarrer Franz Stadler, verwendet heimlich das Geld aus dem Orgel-Fonds, um es anonym an die Bedürftigen des Ortes zu verteilen. So verbreitet sich bald die Mär von einer "wundertätigen Madonna".</desc>
+ </programme>
+ <programme start="20261224144639 -0400" stop="20261224163055 -0400" channel="filmgold.de">
+  <title lang="de">Agathe kann's nicht lassen - Das Mörderspiel</title>
+  <desc lang="de">Gutsherr Max von Hohenfels lädt Verwandte und Bekannte zu einem Krimi-Abend, einem Mörderspiel, ein. Doch aus Spiel wird Ernst: Plötzlich sitzt der Gutsherr tot in seinem Rollstuhl.</desc>
+ </programme>
+ <programme start="20261224163056 -0400" stop="20261224181805 -0400" channel="filmgold.de">
+  <title lang="de">Der blaue Diamant</title>
+  <desc lang="de">Die Freunde Pierre, Hans, Axel und Joe sind in Thailand auf der Suche nach dem blauen Diamanten. Kaum haben sie den Stein gefunden, müssen sie ihn auf der Flucht vor der Polizei wieder verstecken. 7 Jahre später wird Barbara entführt und der blaue Diamant gefordert.</desc>
+ </programme>
+ <programme start="20261224181806 -0400" stop="20261224200833 -0400" channel="filmgold.de">
+  <title lang="de">Die Rückkehr des Tanzlehrers - Teil 2</title>
+  <desc lang="de">Wer fordert einen toten Mann zum Tango auf? Stefan Lindmann steht vor einem Rätsel. Doch kaum hat der erfahrene Polizist erste Anhaltspunkte, geschieht ein zweiter Mord. Und er bringt Dinge ans Licht, von denen er lieber nichts gewusst hätte..</desc>
+ </programme>
+ <programme start="20261224200834 -0400" stop="20261224201404 -0400" channel="filmgold.de">
+  <title lang="de">Einfach Hello</title>
+  <desc lang="de">Einfach Hello - Maite Kelly.</desc>
+ </programme>
+ <programme start="20261224201405 -0400" stop="20261224204240 -0400" channel="filmgold.de">
+  <title lang="de">Sieben kleine Australier - Das kleine Haus am FluSS</title>
+  <desc lang="de">Info not available.</desc>
+ </programme>
+ <programme start="20261224204241 -0400" stop="20261224222923 -0400" channel="filmgold.de">
+  <title lang="de">Hochwürden drückt ein Auge zu</title>
+  <desc lang="de">Thomas Wächter, Besitzer eines Fuhr- und Transportunternehmens, erhält die Lizenz für eine Buslinie rund um den Wörthersee. Nun will er die Konkurrenz - das Schiff "Antonia" - für immer ausschalten.</desc>
+ </programme>
+ <programme start="20261224222924 -0400" stop="20261225001601 -0400" channel="filmgold.de">
+  <title lang="de">Crazy, total verrückt</title>
+  <desc lang="de">Robert Wagner hat von seinem reichen Onkel Bill aus Südamerika regelmäßig Geld erhalten - angeblich fürs Studium, für eine eigene Klinik und seine Hochzeit. Doch alles ist ein einziger Schwindel.</desc>
+ </programme>
+ <programme start="20261225001602 -0400" stop="20261225014707 -0400" channel="filmgold.de">
+  <title lang="de">Die Glocke ruft</title>
+  <desc lang="de">Pfarrer Franz Stadler, verwendet heimlich das Geld aus dem Orgel-Fonds, um es anonym an die Bedürftigen des Ortes zu verteilen. So verbreitet sich bald die Mär von einer "wundertätigen Madonna".</desc>
+ </programme>
+ <programme start="20261225014708 -0400" stop="20261225033138 -0400" channel="filmgold.de">
+  <title lang="de">Agathe kann's nicht lassen - Das Mörderspiel</title>
+  <desc lang="de">Gutsherr Max von Hohenfels lädt Verwandte und Bekannte zu einem Krimi-Abend, einem Mörderspiel, ein. Doch aus Spiel wird Ernst: Plötzlich sitzt der Gutsherr tot in seinem Rollstuhl.</desc>
+ </programme>
+ <programme start="20261225033139 -0400" stop="20261225050830 -0400" channel="filmgold.de">
+  <title lang="de">Hilfe, ich liebe Zwillinge</title>
+  <desc lang="de">Der junge Fotograf Andy soll heimlich Bilder von dem Model Hanna Peters machen und reist ihr an den Wörthersee, wo sie bei ihrem Großvater Urlaub machen wollte, nach.</desc>
+ </programme>
+ <programme start="20261225050831 -0400" stop="20261225064335 -0400" channel="filmgold.de">
+  <title lang="de">Wenn mein Schätzchen auf die Pauke haut</title>
+  <desc lang="de">Kristian organisiert für seinen Vater, einen Industriemulti, uranhaltige Gesteinsproben. Zwei \tdämliche Ganoven wollen ihm die Steine abluchsen und folgen ihm dabei in ein idyllisches Internat.</desc>
+ </programme>
+ <programme start="20261225064336 -0400" stop="20261225081314 -0400" channel="filmgold.de">
+  <title lang="de">Immer Ärger mit den Paukern</title>
+  <desc lang="de">Nachdem er schon zweimal beim Abitur durchgefallen ist, soll Hans Werner ins Internat gesteckt werden. Da er viel lieber Fotoreporter werden will, braucht er dort einen geheimen "Stellvertreter".</desc>
+ </programme>
+ <programme start="20261225081315 -0400" stop="20261225100408 -0400" channel="filmgold.de">
+  <title lang="de">Das große Glück</title>
+  <desc lang="de">Die Hochzeit von Marika bedeutet das Ende der Karriere des Eislauftraumpaares Kilius-Bäumler. Hans-Jürgen versucht alles, um zu beweisen, dass er mehr als nur Eislaufen kann.</desc>
+ </programme>
+ <programme start="20261225100409 -0400" stop="20261225103323 -0400" channel="filmgold.de">
+  <title lang="de">Sieben kleine Australier - Yarrahappini</title>
+  <desc lang="de">Info not available.</desc>
+ </programme>
+ <programme start="20261225103324 -0400" stop="20261225110248 -0400" channel="filmgold.de">
+  <title lang="de">Sieben kleine Australier - Das Picknick</title>
+  <desc lang="de">Info not available.</desc>
+ </programme>
+ <programme start="20261225110249 -0400" stop="20261225113122 -0400" channel="filmgold.de">
+  <title lang="de">Sieben kleine Australier - Abschied</title>
+  <desc lang="de">Info not available.</desc>
+ </programme>
+ <programme start="20261225113123 -0400" stop="20261225131547 -0400" channel="filmgold.de">
+  <title lang="de">August der Glückliche</title>
+  <desc lang="de">Busfahrer August hat nicht mehr lange zu leben. Er will seine Erben ärgern und sein Geld im Casino verspielen. Doch statt wie geplant sein Geld zu verlieren, gewinnt er eine Million Euro.</desc>
+ </programme>
+ <programme start="20261225131548 -0400" stop="20261225150115 -0400" channel="filmgold.de">
+  <title lang="de">Ein Schloss am Wörthersee - Sommerkapriolen</title>
+  <desc lang="de">Elke Berger hat die Wiedereröffnung des Schlosshotels auf das kommende Jahr verschoben - sehr zum Leidwesen ihrer Hausdiener Josip und Malec. Die zwei strotzen zwar nicht vor Arbeitswillen, verzichten aber nur ungern auf ihr Einkommen. Um sich diese Geldquelle zu erschließen, nehmen sie den Betrieb auf eigene Faust auf. Während die Neo-Hoteliers mit der Tücken ihres Berufs kämpfen, macht sich Komponist Axel auf den Weg nach Velden. Beim Pokern hat er 50 Prozent des Schlosshotels gewonnen.</desc>
+ </programme>
+ <programme start="20261225150116 -0400" stop="20261225164513 -0400" channel="filmgold.de">
+  <title lang="de">Der Bestseller - Mord auf Italienisch</title>
+  <desc lang="de">Leo Leitner, der gewichtige bayerische Krimiautor, hat schon lange keinen Bestseller mehr \tgeschrieben. Auf Anweisung seiner Verlegerin fährt er nach Italien, um einen Reiseführer zu schreiben.</desc>
+ </programme>
+ <programme start="20261225164514 -0400" stop="20261225183658 -0400" channel="filmgold.de">
+  <title lang="de">Bel Ami 2000</title>
+  <desc lang="de">Die Erotik-Zeitschrift "Bel ami" ermittelt jedes Jahr den perfekten Bel Ami! Als diesmal ein Computer den Buchhalter Peter Knolle zum "Bel Ami 2000" macht, entstehen ziemlich starke Turbulenzen.</desc>
+ </programme>
+ <programme start="20261225183659 -0400" stop="20261225202515 -0400" channel="filmgold.de">
+  <title lang="de">Alle Kätzchen naschen gern</title>
+  <desc lang="de">Ein Graf und ein Oberst erheben Besitzansprüche auf das Schloss Portillon, was zu ständigem Streit und Prozessen führt. Des Weiteren besteht ihre Tätigkeit in ständigen Versuchen, Babette und Monique von ihrer Jungfräulichkeit zu befreien.</desc>
+ </programme>
+ <programme start="20261225202516 -0400" stop="20261225204009 -0400" channel="filmgold.de">
+  <title lang="de">Mato der Indianer - Episode 17</title>
+  <desc lang="de">Info not available.</desc>
+ </programme>
+ <programme start="20261225204010 -0400" stop="20261225221240 -0400" channel="filmgold.de">
+  <title lang="de">Hundert Fäuste und ein Vaterunser</title>
+  <desc lang="de">Mortale und Salto, zwei Halunken wie sie im Buche stehen, kommen verkleidet als würdige Kirchenmänner in einem texanischen Ort an, der hilflos den Gangstern ausgeliefert ist.</desc>
+ </programme>
+ <programme start="20261225221241 -0400" stop="20261225235720 -0400" channel="filmgold.de">
+  <title lang="de">August der Glückliche</title>
+  <desc lang="de">Busfahrer August hat nicht mehr lange zu leben. Er will seine Erben ärgern und sein Geld im Casino verspielen. Doch statt wie geplant sein Geld zu verlieren, gewinnt er eine Million Euro.</desc>
+ </programme>
+ <programme start="20261225235721 -0400" stop="20261226014303 -0400" channel="filmgold.de">
+  <title lang="de">Ein Schloss am Wörthersee - Sommerkapriolen</title>
+  <desc lang="de">Elke Berger hat die Wiedereröffnung des Schlosshotels auf das kommende Jahr verschoben - sehr zum Leidwesen ihrer Hausdiener Josip und Malec. Die zwei strotzen zwar nicht vor Arbeitswillen, verzichten aber nur ungern auf ihr Einkommen. Um sich diese Geldquelle zu erschließen, nehmen sie den Betrieb auf eigene Faust auf. Während die Neo-Hoteliers mit der Tücken ihres Berufs kämpfen, macht sich Komponist Axel auf den Weg nach Velden. Beim Pokern hat er 50 Prozent des Schlosshotels gewonnen.</desc>
+ </programme>
+ <programme start="20261223141125 -0400" stop="20261223150052 -0400" channel="topscifi.de">
+  <title lang="de">The Ark</title>
+  <sub-title lang="de">One Step Forward, Two Steps Back</sub-title>
+  <desc lang="de">Ein Strahlungsleck führt auf der "Ark One" zu mehreren Todesfällen. Kann die Crew die Angelegenheit rechtzeitig unter Kontrolle bekommen? Unterdessen nehmen die Mordermittlungen von Felix eine seltsame Wendung.</desc>
+ </programme>
+ <programme start="20261223150053 -0400" stop="20261223155102 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">Generationenkonflikt</sub-title>
+  <desc lang="de">Liber8 mit neuer Unterstützung und demselbem Plan, nämlich Kiera loszuwerden und jedes Mittel ist recht.</desc>
+ </programme>
+ <programme start="20261223155103 -0400" stop="20261223164007 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">Lösegeld</sub-title>
+  <desc lang="de">Der neue bei Liber8, Kagame, zettelt einiges an. Für Kiera und Carlos beginnt ein Wettlauf mit der Zeit.</desc>
+ </programme>
+ <programme start="20261223164008 -0400" stop="20261223173225 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Das Z-Chromosom</sub-title>
+  <desc lang="de">Die zehnjährige Aggie Travis hat telekinetische Fähigkeiten. Deshalb wird sie von der Schule verwiesen. Ihre Eltern sind zunächst völlig ratlos. Sie engagieren das Kindermädchen Karen, die sich als wahre Zauberin erweist: Aggie ist unter ihrer Aufsicht wie ausgewechselt. Was die glücklichen Eltern nicht wissen: Karen wurde ihnen geschickt.</desc>
+ </programme>
+ <programme start="20261223173226 -0400" stop="20261223182444 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Blick in die Zukunft</sub-title>
+  <desc lang="de">Informatik-Student Jack stößt zufällig auf eine Möglichkeit, in die Zukunft zu sehen. Bill Trenon (David Warner), Inhaber eines riesigen Computer-Imperiums bietet dem jungen Mann daraufhin sofort einen Job an. Ohne zu zögern nimmt Jack dessen verlockendes Angebot an. Doch mit der Zeit wird er skeptisch. Er findet heraus, dass Trenon in die Politik will. Koste es was es wolle.</desc>
+ </programme>
+ <programme start="20261223182445 -0400" stop="20261223191706 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Durch die Augen des Mörders</sub-title>
+  <desc lang="de">Ben Kohler wird bei einem Überfall lebensgefährlich verletzt. Im Krankenhaus versucht ihn die Ärztin Dr. Jennifer Martinez zu retten und setzt ihm einen Chip ins Gehirn. Ben überlebt die Operation und erholt sich schnell. Doch immer wieder wird er von Halluzinationen geplagt, in denen junge Frauen auf brutale Art und Weise ermordet werden.</desc>
+ </programme>
+ <programme start="20261223191707 -0400" stop="20261223200441 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">Lösegeld</sub-title>
+  <desc lang="de">Der neue bei Liber8, Kagame, zettelt einiges an. Für Kiera und Carlos beginnt ein Wettlauf mit der Zeit.</desc>
+ </programme>
+ <programme start="20261223200442 -0400" stop="20261223205016 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">In eigener Sache</sub-title>
+  <desc lang="de">Korrupte Wahlen und Intrigen. Kiera und Carlos sehen es aus erster Hand.</desc>
+ </programme>
+ <programme start="20261223205017 -0400" stop="20261223213447 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">Fremdgesteuert</sub-title>
+  <desc lang="de">Zwei Morde am selben Tag. Kiera und Carlos haben eine Verbindung - eine Videospiel Firma.</desc>
+ </programme>
+ <programme start="20261223213448 -0400" stop="20261223221707 -0400" channel="topscifi.de">
+  <title lang="de">The Librarians: Das Geheimnis des Nordpols</title>
+  <sub-title lang="de">Das Geheimnis des Nordpols</sub-title>
+  <desc lang="de">Auf die "Librarians" wartet ein neuer Auftrag. Der Weihnachtsmann ist spurlos verschwunden.</desc>
+ </programme>
+ <programme start="20261223221708 -0400" stop="20261223230000 -0400" channel="topscifi.de">
+  <title lang="de">The Librarians: Der Zorn des Drachen</title>
+  <sub-title lang="de">Der Zorn des Drachen</sub-title>
+  <desc lang="de">Zwei Gruppen verfeindeter schlafender Drachen drohen aufzuwachen, was zu einem zerstörerischen Krieg führen würde.</desc>
+ </programme>
+ <programme start="20261223230001 -0400" stop="20261223235306 -0400" channel="topscifi.de">
+  <title lang="de">Farscape - Verschollen im All</title>
+  <sub-title lang="de">Gehemnisvolle Moya</sub-title>
+  <desc lang="de">Die Crew der Moya findet Sabotage-Module der Peacekeeper an Bord. D’Argo ist das erste Opfer. Außerdem häufen sich technische Probleme. John glaubt zunächst, dass Moya ein Virus befallen hat. Schließlich entdeckt er den wahren Grund: Das Raumschiff ist schwanger.</desc>
+ </programme>
+ <programme start="20261223235307 -0400" stop="20261224004912 -0400" channel="topscifi.de">
+  <title lang="de">Farscape - Verschollen im All</title>
+  <sub-title lang="de">Das Wurmloch ist an allem schuld</sub-title>
+  <desc lang="de">John führt mit einem Shuttle ein Experiment an einem instabilen Wurmloch durch und kann es tatsächlich für eine kurze Zeit öffnen. Doch seine Fähre wird dabei beschädigt und John ist gezwungen, auf einem Wüstenplaneten zu landen. Kopfgeldjäger sind dort auf der Suche nach der Crew von Moya.</desc>
+ </programme>
+ <programme start="20261224004913 -0400" stop="20261224014518 -0400" channel="topscifi.de">
+  <title lang="de">Farscape - Verschollen im All</title>
+  <sub-title lang="de">Ein Phänomen, genannt Flax</sub-title>
+  <desc lang="de">John und Aeryn geraten in das sogenannte Flax, ein Netz, das von Weltraumpiraten geschaffen wurde, um andere Schiffe auszurauben. John kann gerade noch eine Notrufboje an Moya abschießen. Mit Hilfe des Ex-Piraten Staanz will die Moya-Crew die beiden befreien.</desc>
+ </programme>
+ <programme start="20261224014519 -0400" stop="20261224021549 -0400" channel="topscifi.de">
+  <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
+  <sub-title lang="de">Ebony ist verschwunden</sub-title>
+  <desc lang="de">Amber erwacht mitten in der Nacht und findet Lex im Käfig eingeschlossen. Sie alarmiert sofort die Tribe – Ebony ist geflohen und es findet sich keine Spur von ihr in der Mall. Zandra verlangt eine Erklärung von Lex, welche diesem sichtlich schwer fällt. Deshalb vertröstet er Zandra, schließlich hat er eine wichtige Sicherheitsoperation vorzubereiten! Trudy hat ganz andere Sorgen, sie kann sich ein Leben ohne Bray einfach nicht vorstellen.</desc>
+ </programme>
+ <programme start="20261224021550 -0400" stop="20261224024619 -0400" channel="topscifi.de">
+  <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
+  <sub-title lang="de">Trudy gibt auf</sub-title>
+  <desc lang="de">Der Stamm erwartet voller Angst den Angriff der Locos. Unbemerkt von den anderen verlässt Bray die Mall und trifft sich mit Ebony. Er erzählt ihr von dem tragischen Unfall und bietet ihr einen Handel an. Er verspricht ihr Zoots Talismann, durch den sie ihre Macht über die Locos sichern kann. Im Gegenzug soll sie sich verpflichten, die Mallratten in Ruhe zu lassen. In der Mall geht plötzlich die Alarmanlage los .Trudy bleibt von all dem unberührt und sieht nur noch einen Ausweg.</desc>
+ </programme>
+ <programme start="20261224024620 -0400" stop="20261224031650 -0400" channel="topscifi.de">
+  <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
+  <sub-title lang="de">Angst um Trudy</sub-title>
+  <desc lang="de">Trudy hat Schlaftabletten geschluckt. Geweckt von dem weinenden Baby, findet Salene die Schlafende. Sie sieht auch das leere Tablettenglas, doch unternimmt nichts, um Hilfe zu holen. Bray ist es schließlich, der Trudy findet und Alarm schlägt. Gemeinsam mit Dal, Amber und der schuldbewussten Salene gelingt es ihm, Trudy zu retten. Jack ist total entnervt, denn nun kümmert sich Dal ausschließlich um Trudy und nicht mehr um ihr gemeinsames Projekt, die Windmühle.</desc>
+ </programme>
+ <programme start="20261224031651 -0400" stop="20261224034721 -0400" channel="topscifi.de">
+  <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
+  <sub-title lang="de">Dal und Trudy</sub-title>
+  <desc lang="de">Trudy ist nur noch unausstehlich. Sie gibt Amber deutlich zu verstehen, dass sie sich gefälligst um ihre eigenen Sachen kümmern soll. Amber ist entsetzt über Trudy und Bray, welchen sie für Trudys Zustand verantwortlich macht. Lex zeigt nach wie vor mehr Interesse an Tai-San als an Zandra, was diese auf die Plame bringt. Zudem wundert sich Zandra, warum Salene nichts von Trudys Zustand bemerkt hat, als sie das Baby aus ihrem Zimmer geholt hat.</desc>
+ </programme>
+ <programme start="20261224034722 -0400" stop="20261224041752 -0400" channel="topscifi.de">
+  <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
+  <sub-title lang="de">Ein neuer Anfang</sub-title>
+  <desc lang="de">Dal und Trudy sind unterwegs aufs Land. Gemeinsam wollen sie ihre Vergangenheit vergessen und nie mehr zum Stamm zurückkehren. Sie erreichen ein Camp der Nomaden, die sie herzlich aufnehmen. Die beiden sind davon überzeugt, die richtige Entscheidung getroffen zu haben. In der Zwischenzeit offenbart Lex Ryan, dass er sich von Zandra getrennt hat und die Hochzeit nicht stattfinden wird. Davon hält Zandra allerdings ganz und gar nichts. Sie weiht Ryan, der seinerseits unsterblich in Zandra verliebt ist, in ihre Pläne ein.</desc>
+ </programme>
+ <programme start="20261224041753 -0400" stop="20261224044823 -0400" channel="topscifi.de">
+  <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
+  <sub-title lang="de">Falsches Spiel</sub-title>
+  <desc lang="de">Trudy und Dal werden von den Nomaden merkwürdig herzlich behandelt. Doch die beiden bemerken nichts, zu sehr sind sie mit ihren eigenen Problemen beschäftigt. Dal träumt von einer gemeinsamen Zukunft mit Trudy, aber diese merkt immer deutlicher, dass sie zurück zu ihrer Tochter muss. Susannah erzählt unterdessen von dem bevorstehenden Stammestreffen, auf dem die Stämme friedlich miteinander ins Gespräch kommen und untereinander Handel treiben wollen. Warum lassen die Locos eigentlich die Nomaden in Ruhe, was haben diese zu bieten.</desc>
+ </programme>
+ <programme start="20261224044824 -0400" stop="20261224053728 -0400" channel="topscifi.de">
+  <title lang="de">The Librarians: Die Märchen der Verdamnis</title>
+  <sub-title lang="de">Die Märchen der Verdammnis</sub-title>
+  <desc lang="de">Die "Librarians" reisen in eine Kleinstadt im US-Staat Washington, in der offensichtlich ein Troll einen Unfall verursacht hat.</desc>
+ </programme>
+ <programme start="20261224053729 -0400" stop="20261224062824 -0400" channel="topscifi.de">
+  <title lang="de">The Librarians: Der magische Wettbewerb</title>
+  <sub-title lang="de">Der magische Wettbewerb</sub-title>
+  <desc lang="de">Die "Librarians" sind in der Nähe von Chicago auf einem Wissenschaftskongress, auf dem sich merkwürdige magische Dinge ereignen.</desc>
+ </programme>
+ <programme start="20261224062825 -0400" stop="20261224071822 -0400" channel="topscifi.de">
+  <title lang="de">The Librarians: Das verwunschene Haus</title>
+  <sub-title lang="de">Das verwunschene Haus</sub-title>
+  <desc lang="de">In der Slowakei stoßen die "Librarians" auf die Amerikanerin Katie. Die junge Frau blutet stark und berichtet von drei Freunden, die in einem nahegelegenen Haus in Gefahr seien.</desc>
+ </programme>
+ <programme start="20261224071823 -0400" stop="20261224080639 -0400" channel="topscifi.de">
+  <title lang="de">The Librarians: Die Stadt der Lichter</title>
+  <sub-title lang="de">Die Stadt der Licher</sub-title>
+  <desc lang="de">Ihr neuester Fall führt die "Librarians" in eine Kleinstadt im Bundesstaat New York, wo ein Ufo-Forscher verschwunden ist.</desc>
+ </programme>
+ <programme start="20261224080640 -0400" stop="20261224085856 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Der Roboter</sub-title>
+  <desc lang="de">Der hochintelligente, fast menschliche Super-Roboter „Adam“ gerät während eines Experiments außer Kontrolle. Dabei tötet er seinen Schöpfer, den genialen Wissenschaftler Dr. Link. Links Tochter möchte Adam vor Gericht stellen.</desc>
+ </programme>
+ <programme start="20261224085857 -0400" stop="20261224095113 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Haus des Schreckens</sub-title>
+  <desc lang="de">Lynda glaubt an übersinnliche Phänomene. In einem verlassenen Haus hat sie die Stimme ihres verschwundenen Sohnes Derek gehört. Sie ist überzeugt, dass der Geist des Jungen in diesem Haus gefangen ist.</desc>
+ </programme>
+ <programme start="20261224095114 -0400" stop="20261224104330 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Wer bin ich?</sub-title>
+  <desc lang="de">Senator Richard Adams leidet nach einem Autounfall unter Amnesie. Eine Ärztin stellt fest, dass sich in Adams Körper fremdartige Organe befinden. Bald darauf wird er entführt.</desc>
+ </programme>
+ <programme start="20261224104331 -0400" stop="20261224113547 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Ständige Bedrohung</sub-title>
+  <desc lang="de">Der Wissenschaftler Strong glaubt, dass die Regierungen der Welt bereits von feindlichen Aliens unterwandert sind. Vor einem geheimen Komitee der US-Regierung soll er seine These beweisen. Der Vorsitzende Thornwell will Strong jedoch nicht glauben.</desc>
+ </programme>
+ <programme start="20261224113548 -0400" stop="20261224122757 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Die Zeitmaschine</sub-title>
+  <desc lang="de">FBI-Agentin Jamie Pratt und ihr Kollege Corey stehen vor einem Rätsel: Ein Mord, der bereits in den 50er-Jahren geschah, wurde mit einer Waffe verübt, die erst Jahre später entwickelt wurde. Durch eine Akte des Geheimdienstes NSA finden sie schließlich eine heiße Spur.</desc>
+ </programme>
+ <programme start="20261224122758 -0400" stop="20261224132009 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Die Androiden</sub-title>
+  <desc lang="de">Dr. Smith findet eine rätselhafte Maschine. Er spielt solange daran herum, bis er das Gerät so programmiert hat, dass es ihm einen weiblichen Androiden namens Verda konstruiert. Verda ist darauf eingestellt, ihrem Schöpfer in jeder Situation zu dienen.</desc>
+ </programme>
+ <programme start="20261224132010 -0400" stop="20261224140938 -0400" channel="topscifi.de">
+  <title lang="de">The Ark</title>
+  <sub-title lang="de">Two by Two</sub-title>
+  <desc lang="de">Die Crew der "Ark One" entdeckt einen Planeten, der über den dringend benötigten Raumschifftreibstoff verfügt. Ein frisch gelüftetes Geheimnis belastet währenddessen Lane.</desc>
+ </programme>
+ <programme start="20261224140939 -0400" stop="20261224145907 -0400" channel="topscifi.de">
+  <title lang="de">The Ark</title>
+  <sub-title lang="de">A Slow Death Is Worse</sub-title>
+  <desc lang="de">Die ziellos im All umhertreibende "Ark Three" stellt die Crew vor ein Rätsel. Finden sich Besatzungsmitglieder oder zumindest Hinweise an Bord und woher kommt dieses Raumschiff überhaupt.</desc>
+ </programme>
+ <programme start="20261224145908 -0400" stop="20261224154912 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">In eigener Sache</sub-title>
+  <desc lang="de">Korrupte Wahlen und Intrigen. Kiera und Carlos sehen es aus erster Hand.</desc>
+ </programme>
+ <programme start="20261224154913 -0400" stop="20261224163917 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">Fremdgesteuert</sub-title>
+  <desc lang="de">Zwei Morde am selben Tag. Kiera und Carlos haben eine Verbindung - eine Videospiel Firma.</desc>
+ </programme>
+ <programme start="20261224163918 -0400" stop="20261224173134 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Die Dämonen</sub-title>
+  <desc lang="de">Pater Jonascu beobachtet während eines Polizeieinsatzes, wie sich ein Cop in eine Art Dämon verwandelt. Er schiebt diese Vision auf seine Übermüdung. Doch schon bald kommt er einem gigantischen Komplott auf die Spur.</desc>
+ </programme>
+ <programme start="20261224173135 -0400" stop="20261224182351 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Nachts unterm Bett</sub-title>
+  <desc lang="de">Der kleine Andrew ist spurlos verschwunden. Die einzige Augenzeugin, seine kleine Schwester Jillian, ist völlig verstört. Sie erzählt von einem „schwarzen Mann“. Polizistin Caitlin und Psychologe Jon kommen einem unheimlichen Phänomen auf die Spur.</desc>
+ </programme>
+ <programme start="20261224182352 -0400" stop="20261224191608 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Das Geisterschiff</sub-title>
+  <desc lang="de">Die Raumfähre „Nestor“ wird auf ihrer Reise durch das Weltall in ein schwarzes Loch gezogen. Die Besatzung muss sich mit den gespenstischen Auswirkungen der Antimaterie auseinandersetzen. In dem geheimnisvollen Strudel entdecken die Raumfahrer ein führerloses Raumschiff.</desc>
+ </programme>
+ <programme start="20261224191609 -0400" stop="20261224200148 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">Fremdgesteuert</sub-title>
+  <desc lang="de">Zwei Morde am selben Tag. Kiera und Carlos haben eine Verbindung - eine Videospiel Firma.</desc>
+ </programme>
+ <programme start="20261224200149 -0400" stop="20261224204724 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">Revolution!</sub-title>
+  <desc lang="de">Eine Farm, Bombenbau und Kiera und Carlos mitten drin.</desc>
+ </programme>
+ <programme start="20261224204725 -0400" stop="20261224213300 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">Der Anschlag</sub-title>
+  <desc lang="de">Kiera versucht einen Bombenanschlag auf ein Gebäude zu verhindern. Alec wird von Liber8 gefangen genommen, als er erkennt, dass Julian unter ihrem Bann steht.</desc>
+ </programme>
+ <programme start="20261224213301 -0400" stop="20261224221631 -0400" channel="topscifi.de">
+  <title lang="de">The Librarians: Die Märchen der Verdamnis</title>
+  <sub-title lang="de">Die Märchen der Verdammnis</sub-title>
+  <desc lang="de">Die "Librarians" reisen in eine Kleinstadt im US-Staat Washington, in der offensichtlich ein Troll einen Unfall verursacht hat.</desc>
+ </programme>
+ <programme start="20261224221632 -0400" stop="20261224230000 -0400" channel="topscifi.de">
+  <title lang="de">The Librarians: Der magische Wettbewerb</title>
+  <sub-title lang="de">Der magische Wettbewerb</sub-title>
+  <desc lang="de">Die "Librarians" sind in der Nähe von Chicago auf einem Wissenschaftskongress, auf dem sich merkwürdige magische Dinge ereignen.</desc>
+ </programme>
+ <programme start="20261224230001 -0400" stop="20261224235606 -0400" channel="topscifi.de">
+  <title lang="de">Farscape - Verschollen im All</title>
+  <sub-title lang="de">Ein Phänomen, genannt Flax</sub-title>
+  <desc lang="de">John und Aeryn geraten in das sogenannte Flax, ein Netz, das von Weltraumpiraten geschaffen wurde, um andere Schiffe auszurauben. John kann gerade noch eine Notrufboje an Moya abschießen. Mit Hilfe des Ex-Piraten Staanz will die Moya-Crew die beiden befreien.</desc>
+ </programme>
+ <programme start="20261224235607 -0400" stop="20261225005142 -0400" channel="topscifi.de">
+  <title lang="de">Farscape - Verschollen im All</title>
+  <sub-title lang="de">Die dunklen Impulse</sub-title>
+  <desc lang="de">Die delvianische Priesterin Tahleen lockt Zhaan und die Moya-Crew in einen Hinterhalt. Sie will sich durch Seelenverschmelzung Zhaans dunkler Impulse bemächtigen und so ihre Macht vergrößern.</desc>
+ </programme>
+ <programme start="20261225005143 -0400" stop="20261225014748 -0400" channel="topscifi.de">
+  <title lang="de">Farscape - Verschollen im All</title>
+  <sub-title lang="de">Das Wunder von Acquara</sub-title>
+  <desc lang="de">John wird durch einen Unfall von Moya getrennt und landet auf dem Planeten Acquara. Lishala, die Tochter des Herrschers von Acqara, verliebt sich in ihn. Dadurch macht sich John den hinterhältigen Rokon, einen abgewiesenen Verehrer Lishalas, zum Feind.</desc>
+ </programme>
+ <programme start="20261225014749 -0400" stop="20261225021819 -0400" channel="topscifi.de">
+  <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
+  <sub-title lang="de">Die Rückkehr</sub-title>
+  <desc lang="de">Lex versucht, Tai-San sein neuentdecktes spirituelles Interesse vorzuspielen. Die lässt sich allerdings nicht so leicht täuschen. Sasha, ein stets gutgelaunter Lebenskünstler, gesellt sich zu den Nomaden. Trudy ist in die Mall zurückgekehrt, dort wird ihr allerdings kein besonders herzlicher Empfang bereitet. Besonders Amber ist alles andere als begeistert, denn sie vermisst Dal sehr. Aber Trudy übernimmt das erste Mal in ihrem Leben Verantwortung und ist nun dazu bereit, sich wirklich auf die Gemeinschaft einzulassen.</desc>
+ </programme>
+ <programme start="20261225021820 -0400" stop="20261225024850 -0400" channel="topscifi.de">
+  <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
+  <sub-title lang="de">In der Falle</sub-title>
+  <desc lang="de">Dal weiß nun, was die Nomaden vor den Locos schützt: Sie sind Sklavenhändler, die die Locos mit menschlichem Nachschub versorgen. Er und Sasha sollen von ihnen beim Stammestreffen verkauft werden. Die beiden versuchen fieberhaft, ihren Wächtern zu entkommen. Doch werden sie es schaffen? In der Mall versucht Lex, Zandra wieder für sich zu gewinnen. Wird sie sich erneut auf ihn einlassen.</desc>
+ </programme>
+ <programme start="20261225024851 -0400" stop="20261225031921 -0400" channel="topscifi.de">
+  <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
+  <sub-title lang="de">Gefährliches Vertrauen</sub-title>
+  <desc lang="de">Lex soll seine Liebe für Zandra beweisen, indem er Trauringe für die Hochzeit besorgt. Doch nirgendwo gibt es welche, auch Ryan findet keine. Vielleicht will er auch bewusst keine finden. Zandra besteht aber auf den Ringen, deshalb beginnt Lex bei Jack in der Werkstatt zu suchen – das hat fatale Folgen. Bray ist davon überzeugt, dass sie am Stammestreffen teilnehmen sollten. Er vertraut Ebony und glaubt an die friedlichen Ziele dieser Zusammenkunft. Schließlich überzeugt er die anderen von dieser Idee.</desc>
+ </programme>
+ <programme start="20261225031922 -0400" stop="20261225034951 -0400" channel="topscifi.de">
+  <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
+  <sub-title lang="de">Tauschgeschäfte</sub-title>
+  <desc lang="de">Während Salene, Trudy, Patsy und die kleine Brady in der Mall bleiben, machen sich die anderen mit der Turbine zum Treffen auf. Laut Jacks Aussage, funktioniert sie und so könnten die Mallratten Energie als Tauschobjekt anbieten. Das Treffen mit Ebony verläuft jedoch ganz anders, als Bray es sich vorgestellt hat. Doch es kommt noch zu anderen Überraschungen. Sie treffen auf Dal, der von Ebony zusammen mit Sasha von den Nomaden gekauft wurde. Amber versucht verzweifelt, ihren Freund zu befreien. Doch alle Versuche scheitern! Und bei dieser Gelegenheit holt Lex seine Vergangenheit ein.</desc>
+ </programme>
+ <programme start="20261225034952 -0400" stop="20261225042022 -0400" channel="topscifi.de">
+  <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
+  <sub-title lang="de">Das Stammestreffen</sub-title>
+  <desc lang="de">Alles läuft schief, der Tanzwettbewerb wird von Ebony manipuliert, sodass Tai-San verliert. Dadurch verliert auch Amber ihre Wette mit Ebony. Außerdem bekommt Jack das Problem mit der Turbine nicht in den Griff, denn jemand hat das entscheidende Stück Kupferdraht aus der Spule gestohlen. Zu spät entdeckt er das fehlende Stück, denn nun ist der Stamm in großer Gefahr.</desc>
+ </programme>
+ <programme start="20261225042023 -0400" stop="20261225045053 -0400" channel="topscifi.de">
+  <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
+  <sub-title lang="de">Der Rattenfänger</sub-title>
+  <desc lang="de">Sasha ist gemeinsam mit Dal aus den Händen der Locos befreit worden. Er versucht auf seine ganz eigene Art, sich beim Stamm zu bedanken. Fast alle mögen ihn – bis auf Bray, Lex und Amber. Doch plötzlich verschwinden Lebensmittel aus den Vorräten der Tribe. Wer ist der Dieb? Trudy weiß es, aber will niemandem schaden. Denn der Dieb wird mit Sicherheit aus der Gemeinschaft ausgeschlossen.</desc>
+ </programme>
+ <programme start="20261225045054 -0400" stop="20261225054051 -0400" channel="topscifi.de">
+  <title lang="de">The Librarians: Das verwunschene Haus</title>
+  <sub-title lang="de">Das verwunschene Haus</sub-title>
+  <desc lang="de">In der Slowakei stoßen die "Librarians" auf die Amerikanerin Katie. Die junge Frau blutet stark und berichtet von drei Freunden, die in einem nahegelegenen Haus in Gefahr seien.</desc>
+ </programme>
+ <programme start="20261225054052 -0400" stop="20261225062908 -0400" channel="topscifi.de">
+  <title lang="de">The Librarians: Die Stadt der Lichter</title>
+  <sub-title lang="de">Die Stadt der Licher</sub-title>
+  <desc lang="de">Ihr neuester Fall führt die "Librarians" in eine Kleinstadt im Bundesstaat New York, wo ein Ufo-Forscher verschwunden ist.</desc>
+ </programme>
+ <programme start="20261225062909 -0400" stop="20261225071948 -0400" channel="topscifi.de">
+  <title lang="de">The Librarians: Der Webstuhl des Schicksals</title>
+  <sub-title lang="de">Der Webstuhl des Schicksals</sub-title>
+  <desc lang="de">Flynn will unbedingt die Hauptbibliothek wiederherstellen und benutzt dazu Artefakte aus früheren Missionen der "Librarians".</desc>
+ </programme>
+ <programme start="20261225071949 -0400" stop="20261225080817 -0400" channel="topscifi.de">
+  <title lang="de">The Librarians: Das versunkene Buch</title>
+  <sub-title lang="de">Das versunkene Buch</sub-title>
+  <desc lang="de">Nachdem die Librarians für lange Zeit getrennt waren, werden sie wieder zusammengerufen, um das Rätsel um einen mysteriösen Sturm zu lösen, der sich über Manhattan zusammengebraut hat.</desc>
+ </programme>
+ <programme start="20261225080818 -0400" stop="20261225090028 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Unnatürliche Auslese</sub-title>
+  <desc lang="de">Ein neues gentechnisches Verfahren ermöglicht es, die DNS von Kindern zu manipulieren. Auch Howard und seine Frau Joanne wollen ihr Kind genetisch verändern lassen. Das Verfahren hat jedoch einen Fehler: Einige der Kinder entwickeln sich zu aggressiven Monstern.</desc>
+ </programme>
+ <programme start="20261225090029 -0400" stop="20261225095240 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Der Mann mit den seltsamen Augen</sub-title>
+  <desc lang="de">Die Journalistin Carter Jones untersucht eine Reihe von rätselhaften Ereignissen, bei denen Menschen spurlos verschwunden sind. Sie stößt auf einen mysteriösen Mann mit seltsam gefärbten Augen. Der Fremde scheint mit den Fällen irgendwie in Zusammenhang zu stehen.</desc>
+ </programme>
+ <programme start="20261225095241 -0400" stop="20261225104451 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Geist und Materie</sub-title>
+  <desc lang="de">Der Wissenschaftler Sam Stein hat ein Verfahren entwickelt, das die Gedanken von Menschen im Cyberspace sichtbar macht. Als seine Kollegin und heimliche Liebe Rachel nach einem Unfall ins Koma fällt, beginnt er durch das System mit ihr zu kommunizieren.</desc>
+ </programme>
+ <programme start="20261225104452 -0400" stop="20261225113702 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Jenseits der Schwelle</sub-title>
+  <desc lang="de">Eddie Wexler glaubt, dass er von Aliens entführt und gefoltert wurde. Er sucht in der Klinik des Psychiaters Dr. Sherrick Hilfe. Als Dr. Sherricks seltsame Therapie keinen Erfolg zeigt, keimt in Eddie ein schrecklicher Verdacht.</desc>
+ </programme>
+ <programme start="20261225113703 -0400" stop="20261225122914 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Der Geruch des Todes</sub-title>
+  <desc lang="de">Der Finanzberater Norman heiratet die schöne Ady. Nach einem glücklichen Jahr mit seiner Ehefrau geschehen plötzlich seltsame Dinge: Norman nimmt in Adys Nähe auf einmal einen abscheulichen Geruch wahr. Kurz darauf verschwindet Normans Freund Dennis spurlos.</desc>
+ </programme>
+ <programme start="20261225122915 -0400" stop="20261225132125 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Akademie des Grauens</sub-title>
+  <desc lang="de">Der junge Rusty wird von seiner vielbeschäftigten Mutter auf ein Elite-Internat geschickt. Dort geschehen bald merkwürdige Dinge. Zudem kommen Rusty die Mitschüler wie willenlose Zombies vor. Rusty will dem Geheimnis des Internats auf den Grund gehen.</desc>
+ </programme>
+ <programme start="20261225132126 -0400" stop="20261225141055 -0400" channel="topscifi.de">
+  <title lang="de">The Ark</title>
+  <sub-title lang="de">A Slow Death Is Worse</sub-title>
+  <desc lang="de">Die ziellos im All umhertreibende "Ark Three" stellt die Crew vor ein Rätsel. Finden sich Besatzungsmitglieder oder zumindest Hinweise an Bord und woher kommt dieses Raumschiff überhaupt.</desc>
+ </programme>
+ <programme start="20261225141056 -0400" stop="20261225150028 -0400" channel="topscifi.de">
+  <title lang="de">The Ark</title>
+  <sub-title lang="de">Every Single Person Matters</sub-title>
+  <desc lang="de">Ein neues Mitglied an Bord der "Ark One" sorgt unter der Besatzung für Spannungen. Ein ungünstiger Zeitpunkt für Konflikte, denn der Crew machen technische Probleme am Raumschiff zu schaffen.</desc>
+ </programme>
+ <programme start="20261225150029 -0400" stop="20261225155033 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">Revolution!</sub-title>
+  <desc lang="de">Eine Farm, Bombenbau und Kiera und Carlos mitten drin.</desc>
+ </programme>
+ <programme start="20261225155034 -0400" stop="20261225164040 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">Der Anschlag</sub-title>
+  <desc lang="de">Kiera versucht einen Bombenanschlag auf ein Gebäude zu verhindern. Alec wird von Liber8 gefangen genommen, als er erkennt, dass Julian unter ihrem Bann steht.</desc>
+ </programme>
+ <programme start="20261225164041 -0400" stop="20261225173257 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Die zweite Chance</sub-title>
+  <desc lang="de">Der vorbestrafte Henry erschießt seinen Ex-Boss Evans und zwei weitere Menschen. Auf der Flucht vor der Polizei kommt er in ein Restaurant. Dort trifft er auf den merkwürdigen Lucas. Lucas scheint die Zukunft zu kennen. Bald geschehen merkwürdige Dinge.</desc>
+ </programme>
+ <programme start="20261225173258 -0400" stop="20261225182513 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Krieg der Planeten</sub-title>
+  <desc lang="de">Bei einem interstellaren Krieg gerät Major Skokes auf einem feindlichen Alien-Planeten in Gefangenschaft. In seiner Zelle trifft er auf die junge Soldatin Bree. Die Aliens nehmen an ihr eine grausame Verwandlung vor.</desc>
+ </programme>
+ <programme start="20261225182514 -0400" stop="20261225191730 -0400" channel="topscifi.de">
+  <title lang="de">Outer Limits</title>
+  <sub-title lang="de">Das Experiment</sub-title>
+  <desc lang="de">Wissenschaftler Ledbetter hat sogenannte „Nanobots“ entwickelt. Die winzigen Teilchen sollen kranke Zellen im Körper regenerieren. Ledbetters krebskranker Freund Andy injiziert sich die Nanobots heimlich. Kurze Zeit später verändert sich sein Körper auf dramatische Weise.</desc>
+ </programme>
+ <programme start="20261225191731 -0400" stop="20261225200311 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">Der Anschlag</sub-title>
+  <desc lang="de">Kiera versucht einen Bombenanschlag auf ein Gebäude zu verhindern. Alec wird von Liber8 gefangen genommen, als er erkennt, dass Julian unter ihrem Bann steht.</desc>
+ </programme>
+ <programme start="20261225200312 -0400" stop="20261225204913 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">Auftrag aus der Zukunft</sub-title>
+  <desc lang="de">Kiera erholt sich von dem Anschlag, der auf sie verübt wurde. Sie versucht, Alec zu erreichen, der sich sehr verändert hat, seitdem er alles über sich selbst in der Zukunft gelesen hat.</desc>
+ </programme>
+ <programme start="20261225204914 -0400" stop="20261225213405 -0400" channel="topscifi.de">
+  <title lang="de">Continuum</title>
+  <sub-title lang="de">Sekundenbruchteil</sub-title>
+  <desc lang="de">Alec tritt seinen neuen Job im Computerladen an, aber sein Chef ist unzufrieden mit ihm. Matthew bietet ihm einen anderen Job an. Als Sonya erfährt, dass Travis noch lebt, heckt sie einen Plan aus: Sie will ihn in ein anderes Gefängnis versetzen lassen, um ihn da zu töten. Kiera glaubt, dass Liber8 hinter dem Transfer steckt und versucht sie, zu ködern. Aber Liber8 kommt ihr auf die Schliche.</desc>
+ </programme>
+ <programme start="20261225213406 -0400" stop="20261225221829 -0400" channel="topscifi.de">
+  <title lang="de">The Librarians: Das verwunschene Haus</title>
+  <sub-title lang="de">Das verwunschene Haus</sub-title>
+  <desc lang="de">In der Slowakei stoßen die "Librarians" auf die Amerikanerin Katie. Die junge Frau blutet stark und berichtet von drei Freunden, die in einem nahegelegenen Haus in Gefahr seien.</desc>
+ </programme>
+ <programme start="20261225221830 -0400" stop="20261225230100 -0400" channel="topscifi.de">
+  <title lang="de">The Librarians: Die Stadt der Lichter</title>
+  <sub-title lang="de">Die Stadt der Licher</sub-title>
+  <desc lang="de">Ihr neuester Fall führt die "Librarians" in eine Kleinstadt im Bundesstaat New York, wo ein Ufo-Forscher verschwunden ist.</desc>
+ </programme>
+ <programme start="20261225230101 -0400" stop="20261225235736 -0400" channel="topscifi.de">
+  <title lang="de">Farscape - Verschollen im All</title>
+  <sub-title lang="de">Das Wunder von Acquara</sub-title>
+  <desc lang="de">John wird durch einen Unfall von Moya getrennt und landet auf dem Planeten Acquara. Lishala, die Tochter des Herrschers von Acqara, verliebt sich in ihn. Dadurch macht sich John den hinterhältigen Rokon, einen abgewiesenen Verehrer Lishalas, zum Feind.</desc>
+ </programme>
+ <programme start="20261225235737 -0400" stop="20261226005413 -0400" channel="topscifi.de">
+  <title lang="de">Farscape - Verschollen im All</title>
+  <sub-title lang="de">Durka, der Schreckliche</sub-title>
+  <desc lang="de">Moya kollidiert mit einer Raumfähre. An Bord befinden sich die Nebari Salis und Chiana, sowie Rygels ehemaliger Kerkermeister Durka. Die Nebari haben Durka einer Läuterung unterzogen und alles Böse aus seiner Seele getilgt. Aber Rygel traut Durka noch immer nicht und will sich an ihm rächen.</desc>
+ </programme>
+ <programme start="20261223140809 -0400" stop="20261223150100 -0400" channel="topserien.de">
+  <title lang="de">Pacific Blue - Die Strandpolizei</title>
+  <sub-title lang="de">Die Sprache der Fäuste</sub-title>
+  <desc lang="de">Die Boxerin Doll Gibson bricht bei einem Wohltätigkeitsboxkampf tot zusammen. Cory beginnt zu ermitteln, doch der neue Staatsanwalt hat seine Zweifel, ob Cory die Richtige für den Job ist. Also involviert er T. C., worüber Cory alles andere als erfreut ist. Die Ermittlungen ergeben, dass sich in Doll Gibsons Wasserflasche Gift befand … v.</desc>
+ </programme>
+ <programme start="20261223150101 -0400" stop="20261223155154 -0400" channel="topserien.de">
+  <title lang="de">19 - 2</title>
+  <sub-title lang="de">Konsequenzen</sub-title>
+  <desc lang="de">Amélie trennt sich von ihrem Freund und zieht vorübergehend zu Ben. Audrey geht mit einer Zufallsbekanntschaft (Joe) ins Bett und bekommt einen Heulkrampf. Ein junges Mädchen (Renée) will sich das Leben nehmen, weil peinliche Fotos von ihr auf Facebook kursieren. Ausgerechnet Theo hat sie verbreitet. Da er den Fotografen deckt, versucht es Isabelle auf die harte Tour und zeigt ihn an.</desc>
+ </programme>
+ <programme start="20261223155155 -0400" stop="20261223164241 -0400" channel="topserien.de">
+  <title lang="de">19 - 2</title>
+  <sub-title lang="de">Alte Bekannte</sub-title>
+  <desc lang="de">Malloy und Girard bitten Nick kurz vor einer Razzia zum Gespräch. Der fühlt Ben auf den Zahn und erfährt schließlich, dass die Provinzpolizei ihn auf sich angesetzt hat. Die Aktion sickert trotzdem durch. Damit scheidet Nick als der gesuchte Maulwurf aus. Er erkennt bei der Beobachtung von Dealern Tremblay wieder. Mit Hilfe eines Tricks können Ben und er den Mann festnehmen.</desc>
+ </programme>
+ <programme start="20261223164242 -0400" stop="20261223173348 -0400" channel="topserien.de">
+  <title lang="de">Robocop- Die Serie</title>
+  <sub-title lang="de">Der Magier</sub-title>
+  <desc lang="de">Gangsterboss Reggie Braga ist in illegale Waffengeschäfte verwickelt. Robocop, Madigan und Parks beschatten ihn. Dabei erfahren sie, dass Braga einen Mordanschlag plant: Er hat einen Magier engagiert, der mit Hilfe seiner Zauberkünste den Mord ausführen soll.</desc>
+ </programme>
+ <programme start="20261223173349 -0400" stop="20261223182443 -0400" channel="topserien.de">
+  <title lang="de">Robocop- Die Serie</title>
+  <sub-title lang="de">Der Einzelkämpfer</sub-title>
+  <desc lang="de">Zwei Gangsterbosse kämpfen um die Vorherrschaft beim illegalen Glücksspiel. Um die Verbrecher zu fassen, entwickelt Trenton, Vizepräsident des OCP, einen Plan: Er verwandelt einen Expolizisten in einen Cyborg. Der soll noch härter als Robocop gegen die Gangster vorgehen.</desc>
+ </programme>
+ <programme start="20261223182444 -0400" stop="20261223191640 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">Der Vergewaltiger von McCleary</sub-title>
+  <desc lang="de">Ein brutaler Vergewaltiger konnte nach fast 20 Jahren überführt werden.</desc>
+ </programme>
+ <programme start="20261223191641 -0400" stop="20261223200837 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">Verschwundene Familie</sub-title>
+  <desc lang="de">2020 konnte die Ermordung eines Kleinkinds im Jahr 1982 aufgeklärt werden.</desc>
+ </programme>
+ <programme start="20261223200838 -0400" stop="20261223210034 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">Der Pfefferminz-Mord</sub-title>
+  <desc lang="de">Die genetische Genealogie konnte den Mord an einer Neunjährigen nach 60 Jahren aufklären.</desc>
+ </programme>
+ <programme start="20261223210035 -0400" stop="20261223214954 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">Dumpfe Schreie</sub-title>
+  <desc lang="de">Der Mord an Michelle Wyatt konnte nach 41 Jahren aufgeklärt werden.</desc>
+ </programme>
+ <programme start="20261223214955 -0400" stop="20261223223642 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">Albtraum am Straßenrand</sub-title>
+  <desc lang="de">Der Mord an Carol Sue Klaber bleibt jahrzehntelang ungeklärt.</desc>
+ </programme>
+ <programme start="20261223223643 -0400" stop="20261223230000 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Emeralds Jubiläum</sub-title>
+  <desc lang="de">Chris Vater Nelson kauft zum Hochzeitstag bei einem Juwelier einen teuren Ring für Mama Lindsay. Anschließend lädt er Sonic, Tails, Amy, Cream und Cheese zu einer Party ein, bei der er seiner Frau den Ring überreichen will. Er ahnt nicht, dass es sich bei dem Stein in dem Ring um einen Chaos Emerald handelt.</desc>
+ </programme>
+ <programme start="20261223230001 -0400" stop="20261223232137 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Wie fängt man einen Igel?</sub-title>
+  <desc lang="de">Bei einem Kampf mit Eggman gerät eine Art Computerchip versehentlich in Sonics Ohr, ohne dass er es merkt. Er spürt nur ein unangenehmes Gefühl und kratzt sich daraufhin ständig im Ohr, was Amy wütend macht, denn sie hält es einfach für schlechtes Benehmen. Doch dann merkt sie, dass etwas anderes dahintersteckt.</desc>
+ </programme>
+ <programme start="20261223232138 -0400" stop="20261223234825 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Ein folgenschwerer Plan</sub-title>
+  <desc lang="de">Sechs Chaos Emeralds wurden mittlerweile gefunden. Einer davon ist noch im Besitz des finsteren Eggman, der außerdem plant, einen weiteren von seinem Roboter E-77 suchen zu lassen. Unterdessen sucht auch Knuckles nach dem letzten Chaos Emerald. Er glaubt, dass die einzige Möglichkeit, ihn zu erlangen, eine Partnerschaft mit Eggman ist – ein fataler Fehler.</desc>
+ </programme>
+ <programme start="20261223234826 -0400" stop="20261224001523 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Auf die Plätze, fertig, Chaos</sub-title>
+  <desc lang="de">Nachdem Dr. Eggman ihm eine Falle gestellt hat, ist Chris der Gefangene des fiesen Forschers. Sonic versucht unterdessen alles, um seinen Freund zu befreien – doch er wird im Kampf schwer getroffen. Chris kann den Anblick seines besiegten Freundes nicht ertragen und mobilisiert noch einmal all seine Kräfte, um sich zu befreien.</desc>
+ </programme>
+ <programme start="20261224001524 -0400" stop="20261224004208 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Gespenster</sub-title>
+  <desc lang="de">Chris Mutter Lindsey ist bei Dreharbeiten auf einem alten Schloß. Chris darf sie zusammen mit seinen Freunden besuchen. In der Nacht wird Lindsey von seltsamen Wesen entführt. In den finsteren Gängen des alten Gemäuers spukt es tatsächlich. Mit List gelingt es den Gespenstern, Ella, Cream, Cheese, Tails und sogar Sonic zu fangen. Amy und Chris müssen ein Rätsel lösen, um den Spuk zu beenden.</desc>
+ </programme>
+ <programme start="20261224004209 -0400" stop="20261224010818 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Urlaub mit Hindernissen</sub-title>
+  <desc lang="de">Um auszuspannen schippern die Freunde mit einer Yacht über den Ozean. Sonic wird sehr bald seekrank. Chris läßt mit seinem Hubschrauber von Tanaka einen Haufen alter Leute auf das Boot bringen, weil Nelson meint, dass ältere Menschen einem am besten vermitteln, wie man sich erholt. Eggman ist sauer, weil er keinen Urlaub hat und greift aus Rache an.</desc>
+ </programme>
+ <programme start="20261224010819 -0400" stop="20261224013300 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Wer ist der schnellste im ganzen Land</sub-title>
+  <desc lang="de">Chris’ Onkel Sam steht mit einem Wahnsinns-Rennwagen vor der Tür. Es soll ein Wettrennen veranstaltet werden: Sam gegen Sonic. Sonic nimmt aber die Herausforderung nicht an. Sam bittet den Berater des Präsidenten um Hilfe, welcher mit diesem Presseereignis die Wiederwahlchancen seines Chefs erhöhen wollte. Der wiederum sucht Hilfe bei Dr. Eggman. Dieser schmiedet einen perfiden Plan.</desc>
+ </programme>
+ <programme start="20261224013301 -0400" stop="20261224015713 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Wo ist Cheese?</sub-title>
+  <desc lang="de">Chris macht mit seinen Schulfreunden einen Ausflug in das Land, aus dem Mr. Tanaka stammt. Sonic ist vorgelaufen. Mr. Stewart ist als Aufpasser mitgekommen. Cheese wird von der Strömung des Flusses abgetrieben. Eine Suchaktion wird gestartet. Dr. Eggman macht ebenfalls einen Ausflug in die gleiche Gegend und verfolgt sie. Sie finden Cheese in Mitten einer Chaos-Kolonie. Eggman’s Riesenroboter verursacht eine Schlammlawine in Richtung Chaos-Kolonie. Sofort machen sich unsere Freunde auf den Weg, um die Chaos zu retten.</desc>
+ </programme>
+ <programme start="20261224015714 -0400" stop="20261224022126 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Emeralds Jubiläum</sub-title>
+  <desc lang="de">Chris Vater Nelson kauft zum Hochzeitstag bei einem Juwelier einen teuren Ring für Mama Lindsay. Anschließend lädt er Sonic, Tails, Amy, Cream und Cheese zu einer Party ein, bei der er seiner Frau den Ring überreichen will. Er ahnt nicht, dass es sich bei dem Stein in dem Ring um einen Chaos Emerald handelt.</desc>
+ </programme>
+ <programme start="20261224022127 -0400" stop="20261224024540 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Wie fängt man einen Igel?</sub-title>
+  <desc lang="de">Bei einem Kampf mit Eggman gerät eine Art Computerchip versehentlich in Sonics Ohr, ohne dass er es merkt. Er spürt nur ein unangenehmes Gefühl und kratzt sich daraufhin ständig im Ohr, was Amy wütend macht, denn sie hält es einfach für schlechtes Benehmen. Doch dann merkt sie, dass etwas anderes dahintersteckt.</desc>
+ </programme>
+ <programme start="20261224024541 -0400" stop="20261224030957 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Ein folgenschwerer Plan</sub-title>
+  <desc lang="de">Sechs Chaos Emeralds wurden mittlerweile gefunden. Einer davon ist noch im Besitz des finsteren Eggman, der außerdem plant, einen weiteren von seinem Roboter E-77 suchen zu lassen. Unterdessen sucht auch Knuckles nach dem letzten Chaos Emerald. Er glaubt, dass die einzige Möglichkeit, ihn zu erlangen, eine Partnerschaft mit Eggman ist – ein fataler Fehler.</desc>
+ </programme>
+ <programme start="20261224030958 -0400" stop="20261224033815 -0400" channel="topserien.de">
+  <title lang="de">The Next Step</title>
+  <sub-title lang="de">Schwierige neue Welt</sub-title>
+  <desc lang="de">The Next Step bekommt eine furchteinflößende neue Studioleiterin und auch in der A-Truppe gibt es ein paar neue Gesichter. Das Team hat mit Miss Angelas strenger Führung zu kämpfen. Währenddessen versuchen Michelle und Emily, wieder einen Platz im Studio zu bekommen.</desc>
+ </programme>
+ <programme start="20261224033816 -0400" stop="20261224040635 -0400" channel="topserien.de">
+  <title lang="de">The Next Step</title>
+  <sub-title lang="de">Gebrochene Versprechen</sub-title>
+  <desc lang="de">Summer rät Noah, mit Miss Angelas Lieblingstänzerin Lily zu verhandeln, um Piper zu helfen. Aber dafür muss Noah einen hohen Preis zahlen. Die neuen Tänzer lernen die A-Truppe besser kennen.</desc>
+ </programme>
+ <programme start="20261224040636 -0400" stop="20261224043452 -0400" channel="topserien.de">
+  <title lang="de">The Next Step</title>
+  <sub-title lang="de">Dance-zilla</sub-title>
+  <desc lang="de">Die A-Truppe ist schockiert, als Richelle Miss Angelas schlechten Einfluss zunächst nicht erkennen will. Als der neue Mädchenschwarm Finn Interesse an Richelle zeigt, funkt Ozzy dazwischen.</desc>
+ </programme>
+ <programme start="20261224043453 -0400" stop="20261224050311 -0400" channel="topserien.de">
+  <title lang="de">The Next Step</title>
+  <sub-title lang="de">Tortenschlacht</sub-title>
+  <desc lang="de">Mit Informationen bewaffnet, die Lily aus Versehen preisgegeben hat, führt Richelle einen Aufstand an, damit Miss Angela gefeuert wird. Piper erhält von Michelle und Emily einen Ratschlag.</desc>
+ </programme>
+ <programme start="20261224050312 -0400" stop="20261224053131 -0400" channel="topserien.de">
+  <title lang="de">The Next Step</title>
+  <sub-title lang="de">Alle Augen auf Summer</sub-title>
+  <desc lang="de">Nachdem Emily und Michelle wieder als Studioleiterinnen eingesetzt wurden, steht zuerst die Aufstellung für die Regionals-Choreo an. Summer bekommt den zentralen Platz in der ersten Reihe, sehr zum Ärger von Richelle, Jacquie und Amy. Auch Piper ist zur A-Truppe zurückgekehrt, bekommt jedoch den Platz in der letzten Reihe.</desc>
+ </programme>
+ <programme start="20261224053132 -0400" stop="20261224055950 -0400" channel="topserien.de">
+  <title lang="de">The Next Step</title>
+  <sub-title lang="de">Kriege der Krönchen</sub-title>
+  <desc lang="de">Als ein neues Tanzteam das Studio Eins mietet, schmieden Jacquie und Richelle einen Plan, um Summer loszuwerden. Michelle und Emily bemühen sich, die anstehende Convention bei The Next Step ihren Versprechungen gerecht werden zulassen.</desc>
+ </programme>
+ <programme start="20261224055951 -0400" stop="20261224062808 -0400" channel="topserien.de">
+  <title lang="de">The Next Step</title>
+  <sub-title lang="de">Solo, bitte!</sub-title>
+  <desc lang="de">Ein Solo-Wettbewerb stachelt Summer, Jacquie und Richelle erneut gegeneinander auf. Kingston macht sich Sorgen, für das Solo überhaupt nicht in Betracht gezogen worden zu sein. Als ein ehemaliger A-Truppler zurückkehrt, um den Jungs mit ihren Moves zu helfen, wird Kingstons und Ozzys Freundschaft auf die Probe gestellt.</desc>
+ </programme>
+ <programme start="20261224062809 -0400" stop="20261224072114 -0400" channel="topserien.de">
+  <title lang="de">Pacific Blue - Die Strandpolizei</title>
+  <sub-title lang="de">Im College ist die Hölle los</sub-title>
+  <desc lang="de">Im College veranstalten die Mitglieder der „Omega“-Studentenverbindung ein riesiges Treffen. Von den sogenannten Neulingen werden kriminelle Mutproben verlangt. Immer häufiger kommt es dabei zu Zwischenfällen. T.C. Callaway versucht mit Hilfe seines Biker-Kollegen Russ Granger dem Treiben ein Ende zu setzen.</desc>
+ </programme>
+ <programme start="20261224072115 -0400" stop="20261224081424 -0400" channel="topserien.de">
+  <title lang="de">Pacific Blue - Die Strandpolizei</title>
+  <sub-title lang="de">Ein tödlicher Sponsor</sub-title>
+  <desc lang="de">Der Gangster Cutter, Inhaber einer Surfboardfirma, versucht mit allen Mitteln, den Titel des Surfweltmeisters zu bekommen. Dafür will er den Titelanwärter Kenny von der Konkurrenz abwerben. Er soll sich von ihm sponsern lassen, ansonsten werde er unangenehme Details aus seiner Vergangenheit publik machen. Als der Sportler schwer verletzt wird, schreiten die Biker Cops ein.</desc>
+ </programme>
+ <programme start="20261224081425 -0400" stop="20261224090400 -0400" channel="topserien.de">
+  <title lang="de">Republic of Doyle</title>
+  <sub-title lang="de">Mord ohne Leiche</sub-title>
+  <desc lang="de">Endlich ist es geschafft: Tinny wird als Polizistin angelobt! Glücklich wohnen alle dem feierlichen Ereignis bei, nur Jake glänzt durch Abwesenheit. Drei maskierte Männer halten ihn in einer Lagerhalle fest, mit dem Auftrag, Jake ein feuriges Ende zu bereiten. Nur mit viel Glück kann er dem Tod in letzter Sekunde entrinnen. Wieder in Freiheit, verliert Jake keine Zeit, die Angreifer aufzuspüren. Kaum hat er einen von ihnen identifiziert, wird dieser von einer Autobombe dahingerafft und Jake selbst gerät unter Tatverdacht.</desc>
+ </programme>
+ <programme start="20261224090401 -0400" stop="20261224095405 -0400" channel="topserien.de">
+  <title lang="de">Republic of Doyle</title>
+  <sub-title lang="de">Alte Freunde</sub-title>
+  <desc lang="de">Mals alter Freund Phonse bittet die Doyles um Hilfe. Wegen seiner Spielleidenschaft hat er bei einer skrupellosen Poolhallenbesitzerin einen Berg voll Schulden angehäuft. Noch jemand scheint es allerdings auf Phonse abgesehen zu haben. Als Jake während der Ermittlungen verletzungsbedingt ausfällt, liegt es allein an Mal, seinem Kumpel aus der Patsche zu helfen.</desc>
+ </programme>
+ <programme start="20261224095406 -0400" stop="20261224104413 -0400" channel="topserien.de">
+  <title lang="de">Pensacola</title>
+  <sub-title lang="de">Dem Himmel zu nah</sub-title>
+  <desc lang="de">Burners Flugzeug wird bei einem Qualifikationsflug von einem Blitz getroffen. Spoon und Ice kommen sich näher.</desc>
+ </programme>
+ <programme start="20261224104414 -0400" stop="20261224113351 -0400" channel="topserien.de">
+  <title lang="de">Pensacola</title>
+  <sub-title lang="de">Die Kehrseite der Medaille</sub-title>
+  <desc lang="de">Burner denkt über den Sinn des Lebens nach und trifft daraufhin eine wichtige Entscheidung. Spoon ist eifersüchtig, als sich Ice von Dr. Brandon behandeln lassen muss.</desc>
+ </programme>
+ <programme start="20261224113352 -0400" stop="20261224122443 -0400" channel="topserien.de">
+  <title lang="de">Republic of Doyle</title>
+  <sub-title lang="de">Der Mann für alle Fälle</sub-title>
+  <desc lang="de">Die Immobilienmaklerin Tonya St. Croix engagiert die Doyles wegen einer Reihe seltsamer Vorfälle auf der Baustelle ihres umstrittenen Wohnbau-Projekts. Jake (Allan Hawco) und Mal (Seán McGinley) sollen herausfinden, wer es darauf anlegt potentielle Kunden zu verschrecken. Die Ermittlungen führen Jake geradewegs zu Bürgermeister Clarke und könnten die Karriere des Politikers gefährden. Leslie (Krystin Pellerin) zweifelt schon länger an Clarke und muss nun selbst gegen ihn ermitteln. Allison (Michelle Nolden) plant unterdessen ihre Beziehung zu Jake zu vertiefen.</desc>
+ </programme>
+ <programme start="20261224122444 -0400" stop="20261224131536 -0400" channel="topserien.de">
+  <title lang="de">Republic of Doyle</title>
+  <sub-title lang="de">Der Anfang vom Ende</sub-title>
+  <desc lang="de">Tinny (Marthe Bernard) und Des (Mark O’Brien) werden am helllichten Tage entführt. Um sie zu befreien, muss Jake (Allan Hawco) sich einem gefährlichen Mann aus seiner Vergangenheit stellen, Gesetze brechen, und seine Freunde hintergehen. Jakes Handeln hat auch unvorhergesehene Konsequenzen für sein Privatleben.</desc>
+ </programme>
+ <programme start="20261224131537 -0400" stop="20261224140648 -0400" channel="topserien.de">
+  <title lang="de">Pacific Blue - Die Strandpolizei</title>
+  <sub-title lang="de">Urlaub ade!</sub-title>
+  <desc lang="de">Die Soul-Sängerin Dana Brown gerät vor einem Club in Streit mit ihrem ehemaligen Plattenproduzenten Raymond Ross. Jamie greift ein und bewahrt Dana davor, von einem Auto angefahren zu werden. Allerdings wehrt sich die Sängerin gegen Danas Hilfe und schnappt sich zu allem Überfluss auch noch ihre Pistole. Jamies geplanter Urlaub ist damit gelaufen.</desc>
+ </programme>
+ <programme start="20261224140649 -0400" stop="20261224150007 -0400" channel="topserien.de">
+  <title lang="de">Pacific Blue - Die Strandpolizei</title>
+  <sub-title lang="de">Der Callboy-Ring</sub-title>
+  <desc lang="de">Russ kann im letzten Moment eine Frau vor dem Selbstmord bewahren. Er handelt sich um Ann Fairchild, einer offenbar reichen Frau, die von einem männlichen Begleitservice erpresst wird. Russ und Bobby beginnen, verdeckt zu ermitteln.</desc>
+ </programme>
+ <programme start="20261224150008 -0400" stop="20261224155055 -0400" channel="topserien.de">
+  <title lang="de">19 - 2</title>
+  <sub-title lang="de">Zwangsräumung</sub-title>
+  <desc lang="de">Der Maulwurf im 19. Revier hat Trembleys Waffe in der Asservatenkammer vertauscht. Die Videoüberwachung bringt keinen Aufschluss. Auf Drängen von Ben geht Nick mit ihm zu Malloy und Girard, die beide wenig von der Geschichte halten. Daraufhin bricht Nick mit Kaz in Trembleys Haus ein.</desc>
+ </programme>
+ <programme start="20261224155056 -0400" stop="20261224164219 -0400" channel="topserien.de">
+  <title lang="de">19 - 2</title>
+  <sub-title lang="de">Finsternis</sub-title>
+  <desc lang="de">Nick hat Gendron in Verdacht, der Maulwurf zu sein. Er vermutet, dass dieser seine Tochter missbraucht hat und pädophil ist. Hausbesetzer protestieren gegen die „Ermordung“ Valerie Favereaus und die Wohnungsnot. Ein Kommando rückt an, um das besetzte Haus zu räumen.</desc>
+ </programme>
+ <programme start="20261224164220 -0400" stop="20261224173336 -0400" channel="topserien.de">
+  <title lang="de">Robocop- Die Serie</title>
+  <sub-title lang="de">Alle Macht den Frauen</sub-title>
+  <desc lang="de">Feministinnen verdächtigen den OCP-Konzern chauvinistischer Geschäftspraktiken. Hammersmith, Präsident des Konkurrenzunternehmens, nutzt die Situation schamlos aus: Mit unlauteren Mitteln versucht er die OCP zu übernehmen. Ein Fall für Robocop.</desc>
+ </programme>
+ <programme start="20261224173337 -0400" stop="20261224182429 -0400" channel="topserien.de">
+  <title lang="de">Robocop- Die Serie</title>
+  <sub-title lang="de">Heimliche Liebe</sub-title>
+  <desc lang="de">Brock und Jessup brechen in ihre ehemalige Firma ein. Robocop überrascht die beiden, als sie eine neue Superwaffe stehlen wollen. Trotzdem hat Robocop schlechte Karten: Ein Vorgesetzter der OCP steckt mit den Dieben unter einer Decke. Robocops Identität wird entlarvt.</desc>
+ </programme>
+ <programme start="20261224182430 -0400" stop="20261224191911 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">Albtraum am Straßenrand</sub-title>
+  <desc lang="de">Der Mord an Carol Sue Klaber bleibt jahrzehntelang ungeklärt.</desc>
+ </programme>
+ <programme start="20261224191912 -0400" stop="20261224201350 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">52 Jahre Hoffnung</sub-title>
+  <desc lang="de">Nancy Bennallacks Mörders blieb bis zum Aufkommen der genetischen Genealogie unbekannt.</desc>
+ </programme>
+ <programme start="20261224201351 -0400" stop="20261224210842 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">Der Vergewaltiger von Nordkalifornien</sub-title>
+  <desc lang="de">Jahrzehnte nach einer Reihe von Vergewaltigungen kann der Täter identifiziert werden.</desc>
+ </programme>
+ <programme start="20261224210843 -0400" stop="20261224220330 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">Erstochen in Sacramento</sub-title>
+  <desc lang="de">Der Mörder von Robin Brooks wurde erst nach 40 Jahren identifiziert.</desc>
+ </programme>
+ <programme start="20261224220331 -0400" stop="20261224230000 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">Mord in der Elm Street</sub-title>
+  <desc lang="de">Der Mord an Donna Sue Hyatt bleibt trotz DNA-Beweisen jahrzehntelang ungeklärt.</desc>
+ </programme>
+ <programme start="20261224230001 -0400" stop="20261224232142 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Ein folgenschwerer Plan</sub-title>
+  <desc lang="de">Sechs Chaos Emeralds wurden mittlerweile gefunden. Einer davon ist noch im Besitz des finsteren Eggman, der außerdem plant, einen weiteren von seinem Roboter E-77 suchen zu lassen. Unterdessen sucht auch Knuckles nach dem letzten Chaos Emerald. Er glaubt, dass die einzige Möglichkeit, ihn zu erlangen, eine Partnerschaft mit Eggman ist – ein fataler Fehler.</desc>
+ </programme>
+ <programme start="20261224232143 -0400" stop="20261224234846 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Auf die Plätze, fertig, Chaos</sub-title>
+  <desc lang="de">Nachdem Dr. Eggman ihm eine Falle gestellt hat, ist Chris der Gefangene des fiesen Forschers. Sonic versucht unterdessen alles, um seinen Freund zu befreien – doch er wird im Kampf schwer getroffen. Chris kann den Anblick seines besiegten Freundes nicht ertragen und mobilisiert noch einmal all seine Kräfte, um sich zu befreien.</desc>
+ </programme>
+ <programme start="20261224234847 -0400" stop="20261225001531 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Gespenster</sub-title>
+  <desc lang="de">Chris Mutter Lindsey ist bei Dreharbeiten auf einem alten Schloß. Chris darf sie zusammen mit seinen Freunden besuchen. In der Nacht wird Lindsey von seltsamen Wesen entführt. In den finsteren Gängen des alten Gemäuers spukt es tatsächlich. Mit List gelingt es den Gespenstern, Ella, Cream, Cheese, Tails und sogar Sonic zu fangen. Amy und Chris müssen ein Rätsel lösen, um den Spuk zu beenden.</desc>
+ </programme>
+ <programme start="20261225001532 -0400" stop="20261225004041 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Urlaub mit Hindernissen</sub-title>
+  <desc lang="de">Um auszuspannen schippern die Freunde mit einer Yacht über den Ozean. Sonic wird sehr bald seekrank. Chris läßt mit seinem Hubschrauber von Tanaka einen Haufen alter Leute auf das Boot bringen, weil Nelson meint, dass ältere Menschen einem am besten vermitteln, wie man sich erholt. Eggman ist sauer, weil er keinen Urlaub hat und greift aus Rache an.</desc>
+ </programme>
+ <programme start="20261225004042 -0400" stop="20261225010723 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Wer ist der schnellste im ganzen Land</sub-title>
+  <desc lang="de">Chris’ Onkel Sam steht mit einem Wahnsinns-Rennwagen vor der Tür. Es soll ein Wettrennen veranstaltet werden: Sam gegen Sonic. Sonic nimmt aber die Herausforderung nicht an. Sam bittet den Berater des Präsidenten um Hilfe, welcher mit diesem Presseereignis die Wiederwahlchancen seines Chefs erhöhen wollte. Der wiederum sucht Hilfe bei Dr. Eggman. Dieser schmiedet einen perfiden Plan.</desc>
+ </programme>
+ <programme start="20261225010724 -0400" stop="20261225013406 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Wo ist Cheese?</sub-title>
+  <desc lang="de">Chris macht mit seinen Schulfreunden einen Ausflug in das Land, aus dem Mr. Tanaka stammt. Sonic ist vorgelaufen. Mr. Stewart ist als Aufpasser mitgekommen. Cheese wird von der Strömung des Flusses abgetrieben. Eine Suchaktion wird gestartet. Dr. Eggman macht ebenfalls einen Ausflug in die gleiche Gegend und verfolgt sie. Sie finden Cheese in Mitten einer Chaos-Kolonie. Eggman’s Riesenroboter verursacht eine Schlammlawine in Richtung Chaos-Kolonie. Sofort machen sich unsere Freunde auf den Weg, um die Chaos zu retten.</desc>
+ </programme>
+ <programme start="20261225013407 -0400" stop="20261225015819 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Emeralds Jubiläum</sub-title>
+  <desc lang="de">Chris Vater Nelson kauft zum Hochzeitstag bei einem Juwelier einen teuren Ring für Mama Lindsay. Anschließend lädt er Sonic, Tails, Amy, Cream und Cheese zu einer Party ein, bei der er seiner Frau den Ring überreichen will. Er ahnt nicht, dass es sich bei dem Stein in dem Ring um einen Chaos Emerald handelt.</desc>
+ </programme>
+ <programme start="20261225015820 -0400" stop="20261225022232 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Wie fängt man einen Igel?</sub-title>
+  <desc lang="de">Bei einem Kampf mit Eggman gerät eine Art Computerchip versehentlich in Sonics Ohr, ohne dass er es merkt. Er spürt nur ein unangenehmes Gefühl und kratzt sich daraufhin ständig im Ohr, was Amy wütend macht, denn sie hält es einfach für schlechtes Benehmen. Doch dann merkt sie, dass etwas anderes dahintersteckt.</desc>
+ </programme>
+ <programme start="20261225022233 -0400" stop="20261225024650 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Ein folgenschwerer Plan</sub-title>
+  <desc lang="de">Sechs Chaos Emeralds wurden mittlerweile gefunden. Einer davon ist noch im Besitz des finsteren Eggman, der außerdem plant, einen weiteren von seinem Roboter E-77 suchen zu lassen. Unterdessen sucht auch Knuckles nach dem letzten Chaos Emerald. Er glaubt, dass die einzige Möglichkeit, ihn zu erlangen, eine Partnerschaft mit Eggman ist – ein fataler Fehler.</desc>
+ </programme>
+ <programme start="20261225024651 -0400" stop="20261225031119 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Auf die Plätze, fertig, Chaos</sub-title>
+  <desc lang="de">Nachdem Dr. Eggman ihm eine Falle gestellt hat, ist Chris der Gefangene des fiesen Forschers. Sonic versucht unterdessen alles, um seinen Freund zu befreien – doch er wird im Kampf schwer getroffen. Chris kann den Anblick seines besiegten Freundes nicht ertragen und mobilisiert noch einmal all seine Kräfte, um sich zu befreien.</desc>
+ </programme>
+ <programme start="20261225031120 -0400" stop="20261225033937 -0400" channel="topserien.de">
+  <title lang="de">The Next Step</title>
+  <sub-title lang="de">Solo, bitte!</sub-title>
+  <desc lang="de">Ein Solo-Wettbewerb stachelt Summer, Jacquie und Richelle erneut gegeneinander auf. Kingston macht sich Sorgen, für das Solo überhaupt nicht in Betracht gezogen worden zu sein. Als ein ehemaliger A-Truppler zurückkehrt, um den Jungs mit ihren Moves zu helfen, wird Kingstons und Ozzys Freundschaft auf die Probe gestellt.</desc>
+ </programme>
+ <programme start="20261225033938 -0400" stop="20261225040755 -0400" channel="topserien.de">
+  <title lang="de">The Next Step</title>
+  <sub-title lang="de">Mix &amp; Match</sub-title>
+  <desc lang="de">Die A-Truppe findet sich in Paaren zusammen, um die Assistenten für Leon Blackwood bei der Convention im Wettstreit zu entscheiden. Piper freut sich darauf, sich wieder mit den anderen messen zu können, bis Finn ihr klarmacht, was auf dem Spiel steht. Auch Henrys und Amys Probe hält Herausforderungen bereit.</desc>
+ </programme>
+ <programme start="20261225040756 -0400" stop="20261225043614 -0400" channel="topserien.de">
+  <title lang="de">The Next Step</title>
+  <sub-title lang="de">Der (fast) perfekte Ball</sub-title>
+  <desc lang="de">Nachdem Amy ankündigt für Henry einen Ball bei The Next Step abzuhalten, sind die Tänzer Feuer und Flamme, besondere Einladungen für ohre erhofften Dates vorzubereiten. Richelle und Jacquie geraten aneinander, als sie herausfinden, dass sie denselben Kleidergeschmack haben.</desc>
+ </programme>
+ <programme start="20261225043615 -0400" stop="20261225050435 -0400" channel="topserien.de">
+  <title lang="de">The Next Step</title>
+  <sub-title lang="de">Tippelfüßchen</sub-title>
+  <desc lang="de">Es wird kompliziert auf dem Ball von The Next Step, als Amy und Henry mit ihren jeweiligen Dates auftauchen. Jacquie und Richelle müssen beschämt feststellen, dass keine von beiden ihr Versprechen gehalten hat. Ein Überraschungsgast kommt als DJ und wirft ein Auge auf Finn.</desc>
+ </programme>
+ <programme start="20261225050436 -0400" stop="20261225053254 -0400" channel="topserien.de">
+  <title lang="de">The Next Step</title>
+  <sub-title lang="de">(Noch) Nicht genommen</sub-title>
+  <desc lang="de">Während der Probe für die Convention-Choreo springt Amy für Richelle ein, in der Hoffnung einen Platz in der Choreo zu ergattern. Ozzy fordert Elliot heraus, weil er dessen Spott nicht mehr ertragen kann. Noah muss sich mit einer chaotischen Seite von Jacquie auseinandersetzen.</desc>
+ </programme>
+ <programme start="20261225053255 -0400" stop="20261225060112 -0400" channel="topserien.de">
+  <title lang="de">The Next Step</title>
+  <sub-title lang="de">Convention Couontdown</sub-title>
+  <desc lang="de">Amy ist begeistert, als Thalia sie in der Wild Card Choreo von AcroNation in die erste Reihe stellt. Doch das damit einhergehende harte Training treibt einen Keil zwischen sie und Henry. Noah ist enttäuscht, dass Jacquie anscheinend seinen Geburtstag in all dem Trubel um die Convention vergessen hat. Michelle und Emily stoßen auf ein Problem, das ihre Chancen bei den Regionals zunichte machen könnte.</desc>
+ </programme>
+ <programme start="20261225060113 -0400" stop="20261225062931 -0400" channel="topserien.de">
+  <title lang="de">The Next Step</title>
+  <sub-title lang="de">Solo-Wettbewerb und Workshop</sub-title>
+  <desc lang="de">Summer gibt alles im Wettbewerb gegen die anderen beiden Wild-Stylz-Solistinnen. Jacquie ist entsetzt, als Emily eine mysteriöse Tänzerin für die A-Truppe rekrutieren will. Leon Blackwood hält einen interessanten Workshop in Studio A, der alle um einen Platz in seiner Choreo wetteifern lässt. Michelle und Emily stehen vor einem Dilemma, als sie von einem Geheimnis erfahren.</desc>
+ </programme>
+ <programme start="20261225062932 -0400" stop="20261225072241 -0400" channel="topserien.de">
+  <title lang="de">Pacific Blue - Die Strandpolizei</title>
+  <sub-title lang="de">Zerbrochene Träume</sub-title>
+  <desc lang="de">Die Polizistinnen Cory McNamara und Monica Harper geraten in die handfesten Auseinandersetzungen einer Bande von hausierenden Gehörlosen. Darüber hinaus kommt es noch zu Rangeleien zwischen den Biker Cops und der berittenen Polizei unter Lieutenant Laura Russell.</desc>
+ </programme>
+ <programme start="20261225072242 -0400" stop="20261225081550 -0400" channel="topserien.de">
+  <title lang="de">Pacific Blue - Die Strandpolizei</title>
+  <sub-title lang="de">Tod im Frauengefängnis</sub-title>
+  <desc lang="de">Um die Hintergründe eines Mordes im Frauengefängnis aufzuklären, lassen sich Chris Kelly und Bobby Cruz auf eine gefährliche Undercover-Aktion ein. Doch als die Biker-Cops den Tätern schließlich auf die Schliche kommen, werden sie entlarvt und geraten in Lebensgefahr.</desc>
+ </programme>
+ <programme start="20261225081551 -0400" stop="20261225090526 -0400" channel="topserien.de">
+  <title lang="de">Republic of Doyle</title>
+  <sub-title lang="de">Den Teufel im Leib</sub-title>
+  <desc lang="de">Aufgeschreckt durch das seltsame Verhalten von Leslie und Tinny, taucht Jake unangekündigt bei der Polizeistation auf. Sein Instinkt hat ihn nicht getäuscht: Ein bewaffneter Mann mit einer Bombe um seinen Leib bedroht die Beamten und Zivilisten am Revier. Angeblich will er in der Asservatenkammer nach entlastenden Beweisen für seinen inhaftierten Bruder Ausschau halten. Wie Jake bemerkt, handelt der Geiselnehmer jedoch gar nicht in eigener Regie, sondern scheint von jemandem Befehle zu erhalten.</desc>
+ </programme>
+ <programme start="20261225090527 -0400" stop="20261225095531 -0400" channel="topserien.de">
+  <title lang="de">Republic of Doyle</title>
+  <sub-title lang="de">Tag der Abrechung</sub-title>
+  <desc lang="de">Durch eine Bombe an der Außenmauer des Gefängnisses kommt es zu einem Massenausbruch. Hunderte Gefangene gelangen mit einem Schlag auf freien Fuß, darunter auch Jakes Erzfeind Maurice Becker. Während die Polizei von St. John’s vollends mit der Ergreifung der Entflohenen beschäftigt ist, sieht Becker die Gelegenheit gekommen, seine lang geplante Rache an Jake auszuführen. Dazu benötigt er allerdings die Hilfe von Tinnys Vater und Jakes ehemaligem Partner Kevin Crocker.</desc>
+ </programme>
+ <programme start="20261225095532 -0400" stop="20261225104539 -0400" channel="topserien.de">
+  <title lang="de">Pensacola</title>
+  <sub-title lang="de">Außer Kontrolle</sub-title>
+  <desc lang="de">Die Piloten müssen sich einem Überlebenstraining unterziehen.</desc>
+ </programme>
+ <programme start="20261225104540 -0400" stop="20261225113517 -0400" channel="topserien.de">
+  <title lang="de">Pensacola</title>
+  <sub-title lang="de">Schuld und Sühne</sub-title>
+  <desc lang="de">Als entdeckt wird, dass mehrere Raketen fehlen, gerät eine lokale Gruppe von Neo-Nazis unter Verdacht. Eine undichte Treibstoffleitung löst einen Brand aus. Kann Ice aus dem brennenden Flugzeug gerettet werden.</desc>
+ </programme>
+ <programme start="20261225113518 -0400" stop="20261225122550 -0400" channel="topserien.de">
+  <title lang="de">Republic of Doyle</title>
+  <sub-title lang="de">Eine Frau sieht rot</sub-title>
+  <desc lang="de">Jake (Allan Hawco) jagt endlich Verbrecher mit Polizeimarke. Doch sein neuer Job hat einen Haken: Es war vorher Leslies (Krystin Pellerin), die nun zur Verkehrspolizistin degradiert worden ist. Nach sechs Monaten im Amt bekommt Sergeant Doyle einen scheinbar einfachen Auftrag: Er soll einen Mafia-Informanten beschützen. Doch kaum hat er seinen Schützling kennengelernt, wird der von einer Gruppe mysteriöser Männer erschossen und Jake steht als Mörder auf der Fahndungsliste seiner Kollegen. Mal (Seán McGinley) muss seinen Dauerurlaub beenden, um seinem Sohn zu helfen.</desc>
+ </programme>
+ <programme start="20261225122551 -0400" stop="20261225131622 -0400" channel="topserien.de">
+  <title lang="de">Republic of Doyle</title>
+  <sub-title lang="de">Hals über Kopf</sub-title>
+  <desc lang="de">Jake (Allan Hawco) und Mal (Seán McGinley) ermitteln im Fall eines Unfalls mit Fahrerflucht und treffen auf ein gerissenes Gangster-Pärchen. Rose (Lynda Boyd) muss sich mit Geistern aus ihrer Vergangenheit auseinandersetzen, während Des (Mark O’Brien) herausfindet, dass Tinnys (Marthe Bernard) Reise nach London nicht wie erwartet verlief.</desc>
+ </programme>
+ <programme start="20261225131623 -0400" stop="20261225140903 -0400" channel="topserien.de">
+  <title lang="de">Pacific Blue - Die Strandpolizei</title>
+  <sub-title lang="de">Die Sekte</sub-title>
+  <desc lang="de">Russ wird auf eine dubiose Sekte aufmerksam. Jamie ermittelt undercover, um Solomon, dem Anführer der Sekte, das Handwerk zu legen. Solomon hat etwa zwanzig junge Frauen um sich geschart und lässt diese als Prostituierte arbeiten. Von dem Geld versorgt die Sekte Notleidende mit Essen. Cory will den Laden hochgehen lassen.</desc>
+ </programme>
+ <programme start="20261225140904 -0400" stop="20261225150145 -0400" channel="topserien.de">
+  <title lang="de">Pacific Blue - Die Strandpolizei</title>
+  <sub-title lang="de">Ein brisanter Fall</sub-title>
+  <desc lang="de">Staranwalt Jerry Collier strebt immer wieder Prozesse bei Polizei-Übergriffen gegen Schwarze an. Im Fall des verstorbenen Angel Jackson droht Collier mit einem Augenzeugen, den er aber noch versteckt hält. Die beschuldigten Polizisten wurden zwar freigesprochen, aber an ihre Unschuld glaubt niemand. Nach einer Pressekonferenz wird Collier ermordet.</desc>
+ </programme>
+ <programme start="20261225150146 -0400" stop="20261225155239 -0400" channel="topserien.de">
+  <title lang="de">19 - 2</title>
+  <sub-title lang="de">Mädchen</sub-title>
+  <desc lang="de">Nicks Verdacht, dass Gendron Sandrine missbraucht hat, bestätigt sich nicht. Da Audrey beurlaubt ist, bekommt J.M. einen neuen Kollegen zugewiesen. Er fleht Houle an, ihn solo fahren zu lassen. Der Sergeant gibt nach. In einem Fußgängertunnel trifft J.M. auf die gesuchte Stephanie Cedar, kann die resolute Frau aber nicht festnehmen.</desc>
+ </programme>
+ <programme start="20261225155240 -0400" stop="20261225164346 -0400" channel="topserien.de">
+  <title lang="de">19 - 2</title>
+  <sub-title lang="de">Maulwurf</sub-title>
+  <desc lang="de">Houle ist untergetaucht und die Polizei sucht nach ihm. Dramatische Situation für Nick und Ben.</desc>
+ </programme>
+ <programme start="20261225164347 -0400" stop="20261225173445 -0400" channel="topserien.de">
+  <title lang="de">Robocop- Die Serie</title>
+  <sub-title lang="de">Muttertag</sub-title>
+  <desc lang="de">Sergeant Parks gelingt es, Mafia-Boss Molotow festzunehmen. Der engagiert jedoch die Ganoven Shorty und Leo, die die Adoptivtochter des Cops entführen sollen. Durch einen Trick kommen sie an das Mädchen heran und bringen es in ein Versteck. Robocop sucht die Vermisste.</desc>
+ </programme>
+ <programme start="20261225173446 -0400" stop="20261225182534 -0400" channel="topserien.de">
+  <title lang="de">Robocop- Die Serie</title>
+  <sub-title lang="de">Mikro-Roboter</sub-title>
+  <desc lang="de">Bei dem Versuch, einen führerlosen Bus zu stoppen, verunglückt Madigan schwer. Mit einer irreparablen Verletzung an der Wirbelsäule wird sie ins Krankenhaus eingeliefert. Es stellt sich heraus, dass ihr Unfall in Zusammenhang mit einer mysteriösen Diebstahlserie steht.</desc>
+ </programme>
+ <programme start="20261225182535 -0400" stop="20261225192022 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">Erstochen in Sacramento</sub-title>
+  <desc lang="de">Der Mörder von Robin Brooks wurde erst nach 40 Jahren identifiziert.</desc>
+ </programme>
+ <programme start="20261225192023 -0400" stop="20261225201514 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">Mord in der Elm Street</sub-title>
+  <desc lang="de">Der Mord an Donna Sue Hyatt bleibt trotz DNA-Beweisen jahrzehntelang ungeklärt.</desc>
+ </programme>
+ <programme start="20261225201515 -0400" stop="20261225210926 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">Die Leiche von Mammoth Lakes</sub-title>
+  <desc lang="de">Die Identität einer Frau und ihres Mörders ist jahrelang ein Rätsel.</desc>
+ </programme>
+ <programme start="20261225210927 -0400" stop="20261225220350 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">Interstate in den Tod</sub-title>
+  <desc lang="de">Eine Unbekannte, die am Straßenrand der I-59 gefunden wurde, bleibt jahrelang unidentifiziert.</desc>
+ </programme>
+ <programme start="20261225220351 -0400" stop="20261225230000 -0400" channel="topserien.de">
+  <title lang="de">Bloodline Detectives - Die DNA der Täter</title>
+  <sub-title lang="de">Der Killer von Lake Tahoe</sub-title>
+  <desc lang="de">Zwei Morde aus den 1970er Jahren konnten erst 2017 aufgeklärt werden.</desc>
+ </programme>
+ <programme start="20261225230001 -0400" stop="20261225232158 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Die Chaos-Kreatur</sub-title>
+  <desc lang="de">Sonics Heimatplanet, eine fliegende Insel, schwebt über dem Meer. Es sind noch zwei Gestalten mit auf die Erde gekommen, Big und Froggy. Amy ist ausgezogen und will mit ihrem Kummer allein sein. Ausserdem ist Sonic verschwunden. Chris’ Mutter hat ein ganz besonderes Geschenk, einen Emerald! Draußen treffen sie Big. Der hat sich auf die Suche nach seinem verschwundenen Freund gemacht. Eggman verfüttert den Emerald an eine Glibbergestalt, die daraufhin immens wächst und alles zerstört.</desc>
+ </programme>
+ <programme start="20261225232159 -0400" stop="20261225234609 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Ein chaotischer Tag</sub-title>
+  <desc lang="de">Knuckles erzählt, dass die Glibbergestalt wohl den Master Emerald zerstört hat. Big erzählt, dass Froggy verschwunden ist. Sonic und Tails begeben sich wieder auf Emeraldsuche. Doch Eggman stellt sie mit seiner Chaos-Kreatur. Beim Gefecht fällt ein kleiner Vogel mit einem Amulett um den Hals auf Amys Kopf. Sie tauft ihn Lilly. Als sie auf dem Heimweg sind, werden sie von einem der Eggmanroboter gestellt. Der vermißt nämlich seinen kleinen Vogel. Kurzerhand entführt der Roboter Amy.</desc>
+ </programme>
+ <programme start="20261225234610 -0400" stop="20261226001252 -0400" channel="topserien.de">
+  <title lang="de">Sonic X</title>
+  <sub-title lang="de">Aufstand des Roboters</sub-title>
+  <desc lang="de">Sonic und Tails wollen versuchen auf Eggmans Schiff zu gelangen. Chris will Big helfen, Froggy zu suchen. Eggman hat nun endlich seine neue Generation Roboter fertig gestellt. Sie sollen runter auf die Erde und Froggy suchen. Chris und Big können heimlich mit auf das Schiff gelangen. Während die anderen Roboter verschrottet werden sollen, soll E-102 Amy und den Vogel herbringen. Als er niedergeschlagen bei Amy ankommt, verwickelt sie ihn auch noch in ein Gespräch. Seine Gedanken kreisen um seine Kameraden und das kleine Mädchen mit dem Vogel. Dann lässt er Amy frei.</desc>
+ </programme>
+ <programme start="20261223185000 +0000" stop="20261223191600 +0000" channel="n24doku.de">
+  <title lang="de">Border Patrol Neuseeland: Besondere Spielsachen</title>
+  <desc lang="de">S9 E1
+Ein Angler aus der Ukraine und eine junge Frau aus Brasilien geraten ins Visier der Zollbeamten. An den Flughäfen Auckland und Queenstown machen Beamte Funde, die die Biosicherheit des Kontinents und Landes gefährden können.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Krimi</category>
+ </programme>
+ <programme start="20261223191600 +0000" stop="20261223201300 +0000" channel="n24doku.de">
+  <title lang="de">Der Sarkophag - Die neue Schutzhülle für Tschernobyl</title>
+  <desc lang="de">Das Reaktorunglück in der Ukraine im Jahre 1986 verwandelte Tschernobyl in einen der gefährlichsten Orte der Welt. Aufgrund der radioaktiven Strahlung wurde das Gelände in einen riesigen Beton-Sarkophag gelegt, um die Außenwelt zu schützen. Doch nun bröckelt die Fassade. Ein Team von Ingenieuren versucht in Rekordgeschwindigkeit einen noch größeren Schutzmantel zu errichten, der - so groß wie die Freiheitsstatue - als bewegliche Konstruktion die Ruine für weitere Jahrzehnte abdichten soll.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261223201300 +0000" stop="20261223210700 +0000" channel="n24doku.de">
+  <title lang="de">East Harbour Heroes: Eiskalt erwischt</title>
+  <desc lang="de">S1 E7
+Eine historische Kältewelle hält Neufundland fest im Griff. Während Kapitän Paul Dalton einen Öltanker durch vereiste Gewässer zu einem Kraftwerk begleitet, bangen Fischer um einen rechtzeitigen Start der Krabbensaison.</desc>
+  <category lang="de">Reality</category>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261223210700 +0000" stop="20261223220400 +0000" channel="n24doku.de">
+  <title lang="de">East Harbour Heroes: Ran an die Krabben!</title>
+  <desc lang="de">S1 E8
+In Neufundlands Häfen ist Präzision gefragt: Ein fast zwölf Tonnen schwerer Kranausleger muss millimetergenau zurück auf das Such- und Rettungsschiff Ann Harvey.</desc>
+  <category lang="de">Reality</category>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261223220400 +0000" stop="20261223230700 +0000" channel="n24doku.de">
+  <title lang="de">Seenotretter gegen Sturm und Wellen - Die letzte Fahrt der Jan Heweliusz</title>
+  <desc lang="de">Im Januar 1993 kentert die polnische Fähre Jan Heweliusz während eines Orkans vor Rügen. 56 Menschen sterben, die Seenotretter der DGzRS kämpfen unter extremen Bedingungen um Überlebende. Die Reportage verbindet deren Erinnerungen mit dem Einsatz der Retter und erzählt von einer der schwersten Katastrophen auf der Ostsee, von Verlust und Versagen, aber auch von Mut und Verantwortung.</desc>
+ </programme>
+ <programme start="20261223230700 +0000" stop="20261224000600 +0000" channel="n24doku.de">
+  <title lang="de">Ausbildung Spezialtaucher</title>
+  <desc lang="de">Unter Wasser gelten extreme Bedingungen: Dunkelheit, Kälte, Orientierungslosigkeit und hoher Druck machen jeden Tauchgang zur Herausforderung.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224000600 +0000" stop="20261224005200 +0000" channel="n24doku.de">
+  <title lang="de">Die Havarie der Ever Given - Globale Lieferketten vor dem Kollaps</title>
+  <desc lang="de">Erzählt werden die Ereignisse der Havarie der Ever Given im März 2021 und was sie für Folgen hatte.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224005200 +0000" stop="20261224013500 +0000" channel="n24doku.de">
+  <title lang="de">Der Sarkophag - Die neue Schutzhülle für Tschernobyl</title>
+  <desc lang="de">Das Reaktorunglück in der Ukraine im Jahre 1986 verwandelte Tschernobyl in einen der gefährlichsten Orte der Welt. Aufgrund der radioaktiven Strahlung wurde das Gelände in einen riesigen Beton-Sarkophag gelegt, um die Außenwelt zu schützen. Doch nun bröckelt die Fassade. Ein Team von Ingenieuren versucht in Rekordgeschwindigkeit einen noch größeren Schutzmantel zu errichten, der - so groß wie die Freiheitsstatue - als bewegliche Konstruktion die Ruine für weitere Jahrzehnte abdichten soll.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224013500 +0000" stop="20261224021800 +0000" channel="n24doku.de">
+  <title lang="de">East Harbour Heroes: Eiskalt erwischt</title>
+  <desc lang="de">S1 E7
+Eine historische Kältewelle hält Neufundland fest im Griff. Während Kapitän Paul Dalton einen Öltanker durch vereiste Gewässer zu einem Kraftwerk begleitet, bangen Fischer um einen rechtzeitigen Start der Krabbensaison.</desc>
+  <category lang="de">Reality</category>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224021800 +0000" stop="20261224030000 +0000" channel="n24doku.de">
+  <title lang="de">East Harbour Heroes: Ran an die Krabben!</title>
+  <desc lang="de">S1 E8
+In Neufundlands Häfen ist Präzision gefragt: Ein fast zwölf Tonnen schwerer Kranausleger muss millimetergenau zurück auf das Such- und Rettungsschiff Ann Harvey.</desc>
+  <category lang="de">Reality</category>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224030000 +0000" stop="20261224034900 +0000" channel="n24doku.de">
+  <title lang="de">Seenotretter gegen Sturm und Wellen - Die letzte Fahrt der Jan Heweliusz</title>
+  <desc lang="de">Im Januar 1993 kentert die polnische Fähre Jan Heweliusz während eines Orkans vor Rügen. 56 Menschen sterben, die Seenotretter der DGzRS kämpfen unter extremen Bedingungen um Überlebende. Die Reportage verbindet deren Erinnerungen mit dem Einsatz der Retter und erzählt von einer der schwersten Katastrophen auf der Ostsee, von Verlust und Versagen, aber auch von Mut und Verantwortung.</desc>
+ </programme>
+ <programme start="20261224034900 +0000" stop="20261224043100 +0000" channel="n24doku.de">
+  <title lang="de">Unter Druck - Spezial- und Berufstaucher</title>
+  <desc lang="de">Unter Wasser gelten extreme Bedingungen: Dunkelheit, Kälte, Orientierungslosigkeit und hoher Druck machen jeden Tauchgang zur Herausforderung.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224043100 +0000" stop="20261224051500 +0000" channel="n24doku.de">
+  <title lang="de">Die Havarie der Ever Given - Globale Lieferketten vor dem Kollaps</title>
+  <desc lang="de">Erzählt werden die Ereignisse der Havarie der Ever Given im März 2021 und was sie für Folgen hatte.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224051500 +0000" stop="20261224060500 +0000" channel="n24doku.de">
+  <title lang="de">Der Sarkophag - Die neue Schutzhülle für Tschernobyl</title>
+  <desc lang="de">Das Reaktorunglück in der Ukraine im Jahre 1986 verwandelte Tschernobyl in einen der gefährlichsten Orte der Welt. Aufgrund der radioaktiven Strahlung wurde das Gelände in einen riesigen Beton-Sarkophag gelegt, um die Außenwelt zu schützen. Doch nun bröckelt die Fassade. Ein Team von Ingenieuren versucht in Rekordgeschwindigkeit einen noch größeren Schutzmantel zu errichten, der - so groß wie die Freiheitsstatue - als bewegliche Konstruktion die Ruine für weitere Jahrzehnte abdichten soll.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224060500 +0000" stop="20261224065700 +0000" channel="n24doku.de">
+  <title lang="de">Lost Places - Folge 95</title>
+  <desc lang="de">S10 E3 — Enemy at the Gates
+Im schottischen Edinburgh erzählen unterirdische Gewölbe eine Geschichte von Aufbruch, Niedergang und Elend. Außerdem geht es um ein Fort an Kroatiens Küste, erbaut von einem vergangenen Reich zum Schutz einer mächtigen Flotte.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261224065700 +0000" stop="20261224074900 +0000" channel="n24doku.de">
+  <title lang="de">Lost Places - Folge 129</title>
+  <desc lang="de">S12 E3
+Wir besuchen Camp Hero auf Long Island, das düstere militärische Geheimnisse birgt. Zudem führt die Reise tief in ein polnisches Salzbergwerk. In Kroatien und im Londoner Stadtteil Lewisham werden ebenfalls faszinierende Ruinen entdeckt.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261224074900 +0000" stop="20261224084200 +0000" channel="n24doku.de">
+  <title lang="de">Geniale Maschinen - Lebensretter</title>
+  <desc lang="de">S2 E3 — Lebensretter - Fire and Rescue
+Der Film zeigt die ingenieurtechnische Leistung hinter dem Einsatzgerät in der Katastrophenhilfe.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224084200 +0000" stop="20261224093700 +0000" channel="n24doku.de">
+  <title lang="de">Geniale Maschinen - Mega-Transporter</title>
+  <desc lang="de">S2 E4
+Die Dokumentationen zeigt die Fortentwicklung der Transportmittel im Zuge der Globalisierung. Die Entwicklung von leistungsstarken Frachtflugzeugen, Hochseekolossen und Elektrozügen prägt die Zukunft des Güterverkehrs.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224093700 +0000" stop="20261224102700 +0000" channel="n24doku.de">
+  <title lang="de">Dreamcars: Aston Martin V8 Vantage</title>
+  <desc lang="de">S1 E1
+Der Aston Martin V8 Vantage ist ein Paradebeispiel für Exklusivität und Einzigartigkeit. Sage und schreibe 200 Stunden Handarbeit stecken dahinter. Es gibt ihn in jeder Ausführung nur einmal - dadurch ist jeder Wagen ein Unikat. Das ist Luxus pur.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224102700 +0000" stop="20261224112000 +0000" channel="n24doku.de">
+  <title lang="de">Dreamcars: Lamborghini Huracán EVO</title>
+  <desc lang="de">S1 E2 — Lamborghini Huracàn EVO
+Was die meisten Fans gar nicht mehr wissen: Der erste Lamborghini war ein Traktor. Davon hat sich die Marke inzwischen weit entfernt. Ihr Kraftpaket ist der Huracán Evo. Mit ihm können bis zu 325 Kilometer pro Stunde erreicht werden.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224112000 +0000" stop="20261224121300 +0000" channel="n24doku.de">
+  <title lang="de">Der Traum vom eigenen Pool - Vom Eigenbau bis zum Luxus-Schwimmbad</title>
+  <desc lang="de">Alternativ zum Urlaub im Ausland steigt das Interesse am Heimurlaub und die Frage nach Swimmingpools. Für das ideale Badevergnügen gibt es viele Gestaltungsmöglichkeiten. Ob Naturbad oder Luxusschwimmbecken, den Wünschen sind kaum Grenzen gesetzt.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261224121300 +0000" stop="20261224130400 +0000" channel="n24doku.de">
+  <title lang="de">Traumzüge: Transcantabrico Clasico</title>
+  <desc lang="de">S4 E2
+Die Sendung zeigt eine Reise an Bord eines luxuriösen Touristenzuges durch Nordspanien.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Reisen</category>
+ </programme>
+ <programme start="20261224130400 +0000" stop="20261224135600 +0000" channel="n24doku.de">
+  <title lang="de">Traumzüge: Seven Stars</title>
+  <desc lang="de">S4 E3
+Die Sendung zeigt eine Reise an Bord einer der teuersten und begehrtesten Zugfahrten der Welt.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Reisen</category>
+ </programme>
+ <programme start="20261224135600 +0000" stop="20261224145100 +0000" channel="n24doku.de">
+  <title lang="de">Spacetime</title>
+  <desc lang="de">S2 E2 — Arbeitsplatz Unendlichkeit - Wie wird man Astronaut?
+Für viele klingt es verlockend: einmal im Leben den Weltraum erkunden. Doch dafür bedarf es viel Wissen und einer strengen Ausbildung. Astronaut Dr. Walter erklärt, wie sich der Traum erfüllen lässt und was genau dafür notwendig ist.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261224145100 +0000" stop="20261224154700 +0000" channel="n24doku.de">
+  <title lang="de">Spacetime: SPEED - Die Physik der Geschwindigkeit</title>
+  <desc lang="de">S9 E5
+Geschwindigkeit bestimmt unser Leben und unser Verständnis des Universums. Während wir mit über 200 Kilometern pro Sekunde durch den Kosmos rasen, zeigt die Physik: Bewegung ist eng mit Raum und Zeit verbunden.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261224154700 +0000" stop="20261224163400 +0000" channel="n24doku.de">
+  <title lang="de">Spacetime: Simulierte Welten - Die Berechnung der Wirklichkeit</title>
+  <desc lang="de">S9 E6
+Bei der Erforschung des Weltraums stößt der Mensch an seine Grenzen. Um gewaltige Entfernungen, kosmische Zeitskalen und fremde Welten zu verstehen, nutzt die Wissenschaft Modelle und Simulationen.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261224163400 +0000" stop="20261224172900 +0000" channel="n24doku.de">
+  <title lang="de">Artemis II - Zum Mond und zurück (1)</title>
+  <desc lang="de">Mit Artemis II beginnt ein neues Kapitel der Raumfahrt. Erstmals seit mehr als 50 Jahren fliegen Menschen wieder zum Mond. Doch wie bereitet man vier Astronauten auf eine solche Reise vor.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224172900 +0000" stop="20261224182200 +0000" channel="n24doku.de">
+  <title lang="de">Artemis II - Zum Mond und zurück (2)</title>
+  <desc lang="de">Mit Artemis II beginnt ein neues Kapitel der Raumfahrt. Erstmals seit mehr als 50 Jahren fliegen Menschen wieder zum Mond. Doch wie bereitet man vier Astronauten auf eine solche Reise vor.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224182200 +0000" stop="20261224191800 +0000" channel="n24doku.de">
+  <title lang="de">Seenotretter gegen Sturm und Wellen - Die letzte Fahrt der Jan Heweliusz</title>
+  <desc lang="de">Im Januar 1993 kentert die polnische Fähre Jan Heweliusz während eines Orkans vor Rügen. 56 Menschen sterben, die Seenotretter der DGzRS kämpfen unter extremen Bedingungen um Überlebende. Die Reportage verbindet deren Erinnerungen mit dem Einsatz der Retter und erzählt von einer der schwersten Katastrophen auf der Ostsee, von Verlust und Versagen, aber auch von Mut und Verantwortung.</desc>
+ </programme>
+ <programme start="20261224191800 +0000" stop="20261224201100 +0000" channel="n24doku.de">
+  <title lang="de">Die Havarie der Ever Given - Globale Lieferketten vor dem Kollaps</title>
+  <desc lang="de">Erzählt werden die Ereignisse der Havarie der Ever Given im März 2021 und was sie für Folgen hatte.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224201100 +0000" stop="20261224210700 +0000" channel="n24doku.de">
+  <title lang="de">Die Snackgiganten - Hinter den Kulissen der Süßwarenhersteller</title>
+  <desc lang="de">Die Sendung zeigt Einblicke in die Süßigkeitenherstellung. In Viersen wird der äußerst populäre Schokoriegel Mars hergestellt. Täglich werden hier 10 Millionen Riegel produziert. Auch bei Huober und Niederegger kommt die Produktion nicht zur Ruhe.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Ratgeber</category>
+ </programme>
+ <programme start="20261224210700 +0000" stop="20261224220600 +0000" channel="n24doku.de">
+  <title lang="de">Salami, Wiener &amp; Co - Die Wurstmacher</title>
+  <desc lang="de">Deutschland ist der größte Fleischproduzent Europas. Im Schnitt verzehrt jeder Deutsche 31 Kilo Fleischwaren pro Jahr. Erfahren Sie mehr über die Welt der Wurst: vom hohen Konsum an Brühwurst bis zur ungebrochenen Beliebtheit der Salami.</desc>
+  <category lang="de">Kochen</category>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224220600 +0000" stop="20261224230400 +0000" channel="n24doku.de">
+  <title lang="de">Die Küchenmacher - Von Maßarbeit bis Massenware</title>
+  <desc lang="de">Die moderne Küche soll schick, modern und repräsentativ sein. Dabei sind die Grundzüge der verschiedenen im Handel erhältlichen Modelle gleichermaßen einander ähnlich wie simpel. Küchen werden aus mehreren Schranktypen und E-Geräten zusammengestellt.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261224230400 +0000" stop="20261225000100 +0000" channel="n24doku.de">
+  <title lang="de">Der XXL-Mähdrescher - Erntefabrik auf Rädern</title>
+  <desc lang="de">Die Herstellung von Mähdreschern wie dem T670 im riesigen Werk in Zweibrücken in Rheinland-Pfalz wird begleitet und beim späteren Einsatz gezeigt. In der Stadt in Rheinland-Pfalz befindet sich eines der größten Mähdrescher-Werke Europas.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261225000100 +0000" stop="20261225004500 +0000" channel="n24doku.de">
+  <title lang="de">Baumaschine auf vier Beinen - Schreitbagger im Einsatz</title>
+  <desc lang="de">Präsentiert wird der besondere Schreitbagger M 545 X der Schweizer Firma Menzi Muck.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225004500 +0000" stop="20261225012900 +0000" channel="n24doku.de">
+  <title lang="de">Der Mega-Kipper - 55 Tonnen auf einen Rutsch</title>
+  <desc lang="de">Die Sendung stellt den Volvo A60 vor. Er ist der größte knickgelenkte Muldenkipper der Welt und kann im Einsatz bis zu 55 Tonnen Material mühelos transportieren. Sein Gesamtgewicht beträgt bei voller Beladung fast 100 Tonnen.</desc>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261225012900 +0000" stop="20261225022000 +0000" channel="n24doku.de">
+  <title lang="de">Die Snackgiganten - Hinter den Kulissen der Süßwarenhersteller</title>
+  <desc lang="de">Die Sendung zeigt Einblicke in die Süßigkeitenherstellung. In Viersen wird der äußerst populäre Schokoriegel Mars hergestellt. Täglich werden hier 10 Millionen Riegel produziert. Auch bei Huober und Niederegger kommt die Produktion nicht zur Ruhe.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Ratgeber</category>
+ </programme>
+ <programme start="20261225022000 +0000" stop="20261225030500 +0000" channel="n24doku.de">
+  <title lang="de">Salami, Wiener &amp; Co - Die Wurstmacher</title>
+  <desc lang="de">Deutschland ist der größte Fleischproduzent Europas. Im Schnitt verzehrt jeder Deutsche 31 Kilo Fleischwaren pro Jahr. Erfahren Sie mehr über die Welt der Wurst: vom hohen Konsum an Brühwurst bis zur ungebrochenen Beliebtheit der Salami.</desc>
+  <category lang="de">Kochen</category>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225030500 +0000" stop="20261225034600 +0000" channel="n24doku.de">
+  <title lang="de">Die Küchenmacher - Von Maßarbeit bis Massenware</title>
+  <desc lang="de">Die moderne Küche soll schick, modern und repräsentativ sein. Dabei sind die Grundzüge der verschiedenen im Handel erhältlichen Modelle gleichermaßen einander ähnlich wie simpel. Küchen werden aus mehreren Schranktypen und E-Geräten zusammengestellt.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225034600 +0000" stop="20261225043000 +0000" channel="n24doku.de">
+  <title lang="de">Der XXL-Mähdrescher - Erntefabrik auf Rädern</title>
+  <desc lang="de">Die Herstellung von Mähdreschern wie dem T670 im riesigen Werk in Zweibrücken in Rheinland-Pfalz wird begleitet und beim späteren Einsatz gezeigt. In der Stadt in Rheinland-Pfalz befindet sich eines der größten Mähdrescher-Werke Europas.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261225043000 +0000" stop="20261225051500 +0000" channel="n24doku.de">
+  <title lang="de">Baumaschine auf vier Beinen - Schreitbagger im Einsatz</title>
+  <desc lang="de">Präsentiert wird der besondere Schreitbagger M 545 X der Schweizer Firma Menzi Muck.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225051500 +0000" stop="20261225061500 +0000" channel="n24doku.de">
+  <title lang="de">Der Mega-Kipper - 55 Tonnen auf einen Rutsch</title>
+  <desc lang="de">Die Sendung stellt den Volvo A60 vor. Er ist der größte knickgelenkte Muldenkipper der Welt und kann im Einsatz bis zu 55 Tonnen Material mühelos transportieren. Sein Gesamtgewicht beträgt bei voller Beladung fast 100 Tonnen.</desc>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261225061500 +0000" stop="20261225070300 +0000" channel="n24doku.de">
+  <title lang="de">East Harbour Heroes: Eiskalt erwischt</title>
+  <desc lang="de">S1 E7
+Eine historische Kältewelle hält Neufundland fest im Griff. Während Kapitän Paul Dalton einen Öltanker durch vereiste Gewässer zu einem Kraftwerk begleitet, bangen Fischer um einen rechtzeitigen Start der Krabbensaison.</desc>
+  <category lang="de">Reality</category>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225070300 +0000" stop="20261225075300 +0000" channel="n24doku.de">
+  <title lang="de">East Harbour Heroes: Ran an die Krabben!</title>
+  <desc lang="de">S1 E8
+In Neufundlands Häfen ist Präzision gefragt: Ein fast zwölf Tonnen schwerer Kranausleger muss millimetergenau zurück auf das Such- und Rettungsschiff Ann Harvey.</desc>
+  <category lang="de">Reality</category>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225075300 +0000" stop="20261225084400 +0000" channel="n24doku.de">
+  <title lang="de">Große Pötte und schwere Lasten - Malochen im Hamburger Hafen</title>
+  <desc lang="de">Es wird gezeigt, was einige Berufe zu den schwersten und anstrengendsten Jobs der Welt macht. So ist etwa die Arbeit unter Tage gefährlich. Holzfäller arbeiten mit schwerem Gerät und Kontrolleure müssen teils in großer Höhe arbeiten.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225084400 +0000" stop="20261225093700 +0000" channel="n24doku.de">
+  <title lang="de">Gemüse, Obst, Geschäftemacher - Nachtschicht auf dem Großmarkt</title>
+  <desc lang="de">Wenn es draußen dunkel wird, beginnt für den Großmarkt Hamburg der Tag. Das größte Frischezentrum Norddeutschlands gewährt einen spannenden Einblick hinter die Kulissen eines penibel durchorganisierten und international vernetzten Großmarktes.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225093700 +0000" stop="20261225101800 +0000" channel="n24doku.de">
+  <title lang="de">Das große Backen - Milliardengeschäft mit Brot und Gebäck</title>
+  <desc lang="de">Das grosse Backen - Milliardengeschäft mit Brot und Gebäck
+Es wird ein Blick hinter die Kulissen der Massenherstellung von Backwaren geworfen. Denn ohne die Großproduktion von Backwaren ist der Bedarf heutzutage nicht mehr zu decken, egal ob es sich um Torten, Küchlein oder tägliche Brötchen handelt.</desc>
+  <category lang="de">Kochen</category>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225101800 +0000" stop="20261225111400 +0000" channel="n24doku.de">
+  <title lang="de">Deutschland im Glutrausch - Grillen extrem</title>
+  <desc lang="de">Es werden die neusten Trends aus der Welt des Grillens vorgestellt. Besondere Spezialitäten werden vorgestellt, wie das Dynamit-Steak, welches mit Schießpulver gewürzt wird. Darüber hinaus werden verschiedene Grill-Modelle im Test verglichen.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261225111400 +0000" stop="20261225121000 +0000" channel="n24doku.de">
+  <title lang="de">Burger-Alarm - Der Siegeszug des Hamburgers</title>
+  <desc lang="de">Der Burger ist ein beliebter Imbiss. Mittlerweile dringen immer mehr inhabergeführte Restaurants auf den Markt. Wie sieht es hinter den Bedientheken in deutschen Burger-Läden aus? Welches Geschäftsmodell überzeugt: Massenware oder Handarbeit.</desc>
+  <category lang="de">Kochen</category>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225121000 +0000" stop="20261225130200 +0000" channel="n24doku.de">
+  <title lang="de">Heiß und zerbrechlich - Die Arbeit der Glasmacher</title>
+  <desc lang="de">Einige der Gläser, die in einem Werk im niederbayerischen Zwiesel produziert werden, erhalten ihre Form durch traditionelle Handwerkskunst: Jedes Exemplar der Manufaktur wird mundgeblasen und von den Glasmachern modelliert.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225130200 +0000" stop="20261225135800 +0000" channel="n24doku.de">
+  <title lang="de">Mythos Gold - Das magische Metall</title>
+  <desc lang="de">Gold gilt als Symbol für Reichtum, Macht und Göttlichkeit. Die Suche nach dem seltenen Element treibt die manche Menschen über ihre Grenzen. In der Reportage wird die Faszination rund um Gold und die Suche nach dem Metall erforscht.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225135800 +0000" stop="20261225145400 +0000" channel="n24doku.de">
+  <title lang="de">Auf Fangfahrt - Der Hochseetrawler</title>
+  <desc lang="de">Die "Maartje Theodora" ist das Schwergewicht der deutschen Hochseefischereiflotte. Rund 6.000 Tonnen Frischfisch kann das Schiff verarbeiten und transportieren. In der Fabrik unter Deck wird der Fang direkt sortiert und gefroren.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225145400 +0000" stop="20261225154500 +0000" channel="n24doku.de">
+  <title lang="de">Die Havarie der Ever Given - Globale Lieferketten vor dem Kollaps</title>
+  <desc lang="de">Erzählt werden die Ereignisse der Havarie der Ever Given im März 2021 und was sie für Folgen hatte.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225154500 +0000" stop="20261225163200 +0000" channel="n24doku.de">
+  <title lang="de">Die Snackgiganten - Hinter den Kulissen der Süßwarenhersteller</title>
+  <desc lang="de">Die Sendung zeigt Einblicke in die Süßigkeitenherstellung. In Viersen wird der äußerst populäre Schokoriegel Mars hergestellt. Täglich werden hier 10 Millionen Riegel produziert. Auch bei Huober und Niederegger kommt die Produktion nicht zur Ruhe.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Ratgeber</category>
+ </programme>
+ <programme start="20261225163200 +0000" stop="20261225172100 +0000" channel="n24doku.de">
+  <title lang="de">Salami, Wiener &amp; Co - Die Wurstmacher</title>
+  <desc lang="de">Deutschland ist der größte Fleischproduzent Europas. Im Schnitt verzehrt jeder Deutsche 31 Kilo Fleischwaren pro Jahr. Erfahren Sie mehr über die Welt der Wurst: vom hohen Konsum an Brühwurst bis zur ungebrochenen Beliebtheit der Salami.</desc>
+  <category lang="de">Kochen</category>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225172100 +0000" stop="20261225181500 +0000" channel="n24doku.de">
+  <title lang="de">Die Küchenmacher - Von Maßarbeit bis Massenware</title>
+  <desc lang="de">Die moderne Küche soll schick, modern und repräsentativ sein. Dabei sind die Grundzüge der verschiedenen im Handel erhältlichen Modelle gleichermaßen einander ähnlich wie simpel. Küchen werden aus mehreren Schranktypen und E-Geräten zusammengestellt.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225181500 +0000" stop="20261225191600 +0000" channel="n24doku.de">
+  <title lang="de">Der XXL-Mähdrescher - Erntefabrik auf Rädern</title>
+  <desc lang="de">Die Herstellung von Mähdreschern wie dem T670 im riesigen Werk in Zweibrücken in Rheinland-Pfalz wird begleitet und beim späteren Einsatz gezeigt. In der Stadt in Rheinland-Pfalz befindet sich eines der größten Mähdrescher-Werke Europas.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261225191600 +0000" stop="20261225201100 +0000" channel="n24doku.de">
+  <title lang="de">Baumaschine auf vier Beinen - Schreitbagger im Einsatz</title>
+  <desc lang="de">Präsentiert wird der besondere Schreitbagger M 545 X der Schweizer Firma Menzi Muck.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261225201100 +0000" stop="20261225210000 +0000" channel="n24doku.de">
+  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze: Folge 15</title>
+  <desc lang="de">S2 E5 — Hoffnung jenseits des Zauns
+In Hidalgo sperren die Polizisten eine Brücke, wenn sie von Dutzenden Asylsuchenden gestürmt wird.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Krimi</category>
+ </programme>
+ <programme start="20261225210000 +0000" stop="20261225215400 +0000" channel="n24doku.de">
+  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze: Folge 16</title>
+  <desc lang="de">S2 E6 — Dubiose Fingerabdrücke
+Eine Familie aus Honduras sucht an der US-Grenze Schutz vor einer MS-13-Gang, die sie bedroht. Da die Familie Angst hat zu sterben, wollen sie sich über die Grenze schleichen, doch werden die Beamten bei der Lkw-Durchsuchung fündig.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Krimi</category>
+ </programme>
+ <programme start="20261225215400 +0000" stop="20261225224800 +0000" channel="n24doku.de">
+  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze: Folge 17</title>
+  <desc lang="de">S2 E7 — Gefangen im Netz der Kartelle
+Ein Mann, der von einem mexikanischen Drogenkartell entführt wurde, sprintet über die Grenze nach Amerika. An der Progreso International Bridge an der Grenze zu Mexiko wird eine Frau dabei erwischt, wie sie Beruhigungspillen versteckt.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Krimi</category>
+ </programme>
+ <programme start="20261225224800 +0000" stop="20261225234200 +0000" channel="n24doku.de">
+  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze: Folge 18</title>
+  <desc lang="de">S2 E8 — Drogen serienmäßig
+Ein gekidnappter Mann von einem Drogenkartell flieht über die Brücke in die USA.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Krimi</category>
+ </programme>
+ <programme start="20261225234200 +0000" stop="20261226001500 +0000" channel="n24doku.de">
+  <title lang="de">Abgefahren - Die spektakulärsten Dashcam Clips (3.6)</title>
+  <desc lang="de">S1 E7 — Folge 7
+Ein Fahrer verliert auf einer vereisten Straße die Kontrolle über sein Auto gelangt in einen Unfall.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Unterhaltung</category>
+ </programme>
+ <programme start="20261226004500 +0000" stop="20261226013000 +0000" channel="n24doku.de">
+  <title lang="de">Abgefahren - Die spektakulärsten Dashcam Clips</title>
+  <desc lang="de">S1 E8
+In Kanada nimmt ein Anhalter auf der Ladefläche eines fahrenden Lastwagens Platz.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Unterhaltung</category>
+ </programme>
+ <programme start="20261226013000 +0000" stop="20261226021500 +0000" channel="n24doku.de">
+  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze</title>
+  <desc lang="de">S2 E5 — Hoffnung jenseits des Zauns
+In Hidalgo sperren die Polizisten eine Brücke, wenn sie von Dutzenden Asylsuchenden gestürmt wird.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Krimi</category>
+ </programme>
+ <programme start="20261226021500 +0000" stop="20261226025500 +0000" channel="n24doku.de">
+  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze</title>
+  <desc lang="de">S2 E6 — Dubiose Fingerabdrücke
+Eine Familie aus Honduras sucht an der US-Grenze Schutz vor einer MS-13-Gang, die sie bedroht. Da die Familie Angst hat zu sterben, wollen sie sich über die Grenze schleichen, doch werden die Beamten bei der Lkw-Durchsuchung fündig.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Krimi</category>
+ </programme>
+ <programme start="20261226025500 +0000" stop="20261226034500 +0000" channel="n24doku.de">
+  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze</title>
+  <desc lang="de">S2 E7 — Gefangen im Netz der Kartelle
+Ein Mann, der von einem mexikanischen Drogenkartell entführt wurde, sprintet über die Grenze nach Amerika. An der Progreso International Bridge an der Grenze zu Mexiko wird eine Frau dabei erwischt, wie sie Beruhigungspillen versteckt.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Krimi</category>
+ </programme>
+ <programme start="20261226034500 +0000" stop="20261226043000 +0000" channel="n24doku.de">
+  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze</title>
+  <desc lang="de">S2 E8 — Drogen serienmäßig
+Ein gekidnappter Mann von einem Drogenkartell flieht über die Brücke in die USA.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Krimi</category>
+ </programme>
+ <programme start="20261226043000 +0000" stop="20261226060500 +0000" channel="n24doku.de">
+  <title lang="de">Lost Places</title>
+  <desc lang="de">S10 E7 — Rock and Ruin
+Die Ruinen eines Luxushotels an der Adria dienten als perfekte Kulisse für ein episches Duell der Serie Game of Thrones. Doch warum wurde das einst so opulente Belvedere in Dubrovnik zerstört? Außerdem geht es um Lautstärke bei Konzerten.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261226060500 +0000" stop="20261226070000 +0000" channel="n24doku.de">
+  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze</title>
+  <desc lang="de">S2 E5 — Hoffnung jenseits des Zauns
+In Hidalgo sperren die Polizisten eine Brücke, wenn sie von Dutzenden Asylsuchenden gestürmt wird.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Krimi</category>
+ </programme>
+ <programme start="20261226070000 +0000" stop="20261226075500 +0000" channel="n24doku.de">
+  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze</title>
+  <desc lang="de">S2 E6 — Dubiose Fingerabdrücke
+Eine Familie aus Honduras sucht an der US-Grenze Schutz vor einer MS-13-Gang, die sie bedroht. Da die Familie Angst hat zu sterben, wollen sie sich über die Grenze schleichen, doch werden die Beamten bei der Lkw-Durchsuchung fündig.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Krimi</category>
+ </programme>
+ <programme start="20261226075500 +0000" stop="20261226084500 +0000" channel="n24doku.de">
+  <title lang="de">Die Snackgiganten - Hinter den Kulissen der Süßwarenhersteller</title>
+  <desc lang="de">Die Sendung zeigt Einblicke in die Süßigkeitenherstellung. In Viersen wird der äußerst populäre Schokoriegel Mars hergestellt. Täglich werden hier 10 Millionen Riegel produziert. Auch bei Huober und Niederegger kommt die Produktion nicht zur Ruhe.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Ratgeber</category>
+ </programme>
+ <programme start="20261226084500 +0000" stop="20261226094000 +0000" channel="n24doku.de">
+  <title lang="de">Essen.Trinken.Machen.</title>
+  <desc lang="de">Salami, Wiener &amp; Co - Die Wurstmacher
+Deutschland ist der größte Fleischproduzent Europas. Im Schnitt verzehrt jeder Deutsche 31 Kilo Fleischwaren pro Jahr. Erfahren Sie mehr über die Welt der Wurst: vom hohen Konsum an Brühwurst bis zur ungebrochenen Beliebtheit der Salami.</desc>
+  <category lang="de">Kochen</category>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261226094000 +0000" stop="20261226102000 +0000" channel="n24doku.de">
+  <title lang="de">Made in Germany</title>
+  <desc lang="de">Die Küchenmacher - Von Maßarbeit bis Massenware
+Die moderne Küche soll schick, modern und repräsentativ sein. Dabei sind die Grundzüge der verschiedenen im Handel erhältlichen Modelle gleichermaßen einander ähnlich wie simpel. Küchen werden aus mehreren Schranktypen und E-Geräten zusammengestellt.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261226102000 +0000" stop="20261226111500 +0000" channel="n24doku.de">
+  <title lang="de">Mega-Maschinen</title>
+  <desc lang="de">Der XXL-Mähdrescher - Erntefabrik auf Rädern
+Die Herstellung von Mähdreschern wie dem T670 im riesigen Werk in Zweibrücken in Rheinland-Pfalz wird begleitet und beim späteren Einsatz gezeigt. In der Stadt in Rheinland-Pfalz befindet sich eines der größten Mähdrescher-Werke Europas.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261226111500 +0000" stop="20261226121000 +0000" channel="n24doku.de">
+  <title lang="de">Baumaschine auf vier Beinen - Schreitbagger im Einsatz</title>
+  <desc lang="de">Präsentiert wird der besondere Schreitbagger M 545 X der Schweizer Firma Menzi Muck.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261226121000 +0000" stop="20261226130500 +0000" channel="n24doku.de">
+  <title lang="de">Gigant aus Stahl - Die größte bewegliche Maschine der Welt</title>
+  <desc lang="de">Im brandenburgischen Reichenwalde wird im Tagebau die größte bewegliche Arbeitsmaschine der Welt eingesetzt: die Abraumförderbrücke F60. Der Metallkoloss transportiert bis zu 90.000 Tonnen Erde pro Schicht, um Braunkohle freizulegen.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261226130500 +0000" stop="20261226140000 +0000" channel="n24doku.de">
+  <title lang="de">Schwertransporte</title>
+  <desc lang="de">Auftrag Schwertransport - Giganten auf Reisen
+Ein 5 Meter hohes Bohrkopfgetriebe und 46 Meter lange Windradflügel werden durch schwieriges Gelände manövriert. Jede Kurve oder Kreuzung stellt eine Herausforderung dar. Trotz Spezialvorrichtungen verlangt der Transport präzise Millimeterarbeit.</desc>
+  <category lang="de">Dokumentation</category>
+ </programme>
+ <programme start="20261226140000 +0000" stop="20261226145500 +0000" channel="n24doku.de">
+  <title lang="de">Spezialfahrzeuge</title>
+  <desc lang="de">Held des Ackers - Ein Hightech-Traktor entsteht
+Der Axion 960 CEMOS ist ein Traktor-Modell, das mit besonders nachhaltiger Technologie ausgestattet ist. Die Ingenieure haben den Traktoren eine intelligente Reifendruckregelanlage und ein selbstlernendes Dialogsystem verpasst.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Auto</category>
+ </programme>
+ <programme start="20261226145500 +0000" stop="20261226154500 +0000" channel="n24doku.de">
+  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze</title>
+  <desc lang="de">S2 E1 — Stahlharter Job
+Entlang der 2.000 Meilen langen Grenze zwischen Texas und Mexiko arbeiten Grenzbeamte an einem der sensibelsten Übergänge der Welt. Täglich müssen sie den legalen Verkehr ermöglichen und gleichzeitig gefährliche Schmuggelware stoppen. Wir begleiten sie bei riskanten Einsätzen, einer heiklen Übergabe mutmaßlicher Kartellmitglieder, bewegenden Asylgeschichten und Momenten, in denen persönliche Schicksale auf harte Grenzrealität treffen.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Krimi</category>
+ </programme>
+ <programme start="20261226154500 +0000" stop="20261226163500 +0000" channel="n24doku.de">
+  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze</title>
+  <desc lang="de">S2 E2 — Der verlorene Bruder
+Als bei einer routinemäßigen Röntgenuntersuchung verdächtige Pakete entdeckt werden, die in den Reifen eines Kleinlasters versteckt sind, werden die Beamten skeptisch. Außerdem beschlagnahmen sie eine große Ladung Marihuana.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Krimi</category>
+ </programme>
+ <programme start="20261226163500 +0000" stop="20261226173000 +0000" channel="n24doku.de">
+  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze</title>
+  <desc lang="de">S2 E3 — Tonnenweise Kokain
+An der Grenze zwischen Texas und Mexiko prallen gegensätzliche Welten aufeinander. Grenzbeamte stehen vor der täglichen Aufgabe, Sicherheit und Menschlichkeit in Einklang zu bringen. In dieser Folge bittet eine von einer berüchtigten Gang aus Honduras vertriebene Familie um Asyl. Gleichzeitig decken Beamte einen großen Drogenschmuggel auf und stoßen bei einer Kontrolle auf ein perfides Schleusernetz, das von einer schwangeren Mutter angeführt wird.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Krimi</category>
+ </programme>
+ <programme start="20261226173000 +0000" stop="20261226182500 +0000" channel="n24doku.de">
+  <title lang="de">Traumzüge</title>
+  <desc lang="de">S2 E6 — Hector Rail
+Schweden gehört zu den weltweit größten Papier-Exporteuren. Rund 3.000 Tonnen Holz werden täglich durch das Land transportiert. Teddy Wilson folgt den Spuren des Hector Rails und erhält einen tiefen Einblick in diese logistische Herausforderung.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Reisen</category>
+ </programme>
+ <programme start="20261226182500 +0000" stop="20261226191500 +0000" channel="n24doku.de">
+  <title lang="de">Traumzüge</title>
+  <desc lang="de">S2 E1 — Rocky Mountaineer
+Kanadas Rocky Mountains sind mit mehr als neun Millionen Besuchern jährlich eine touristische Top-Attraktion. Seit 1990 bietet die Eisenbahngesellschaft "Rocky Mountaineer" Zugreisen durch die Gebirgsregion des Ahornstaats an.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Reisen</category>
+ </programme>
+ <programme start="20261226191500 +0000" stop="20261226201000 +0000" channel="n24doku.de">
+  <title lang="de">Geheimakte Tschernobyl</title>
+  <desc lang="de">S1 E1 — Folge 1
+Im April 1986 explodiert in Block 4 des Kernkraftwerks Tschernobyl der Reaktor und setzt damit eine radioaktive Wolke frei, die in den folgenden Tagen fast ganz Europa überzieht. Bis heute ist Tschernobyl hochgradig radioaktiv verseucht.</desc>
+  <category lang="de">Geschichte</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261226201000 +0000" stop="20261226210500 +0000" channel="n24doku.de">
+  <title lang="de">Geheimakte Tschernobyl</title>
+  <desc lang="de">S1 E2 — Folge 2
+Im April 1986 explodierte der Reaktor vier des Kraftwerks Tschernobyl und setzte Wolken von radioaktivem Niederschlag frei. Neue Beweise zeigen die ernsten Bedenken des KGB und die Versuche der sowjetischen Führung, die Geschichte geheim zu halten.</desc>
+  <category lang="de">Geschichte</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261226210500 +0000" stop="20261226220500 +0000" channel="n24doku.de">
+  <title lang="de">Geheimakte Atombombe</title>
+  <desc lang="de">S1 E3 — Bilder der Apokalypse
+Im Juni 1946 wird das Bikini-Atoll im Pazifik zum Testgebiet für die Operation Crossroads ernannt. Es ist der Beginn einer verheerenden Reihe von Kernwaffenversuchen. Das aufgenommene Bildmaterial soll der Wissenschaft neue Erkenntnisse liefern.</desc>
+  <category lang="de">Wissen</category>
+  <category lang="de">Geschichte</category>
+ </programme>
+ <programme start="20261223144503 -0400" stop="20261223154402 -0400" channel="terramaterwild.de">
+  <title lang="de">Big Bugs - Kleine Krabbler ganz groß</title>
+  <desc lang="de">Von der Massenwanderung der Monarchfalter zu den Turnieren der Hirschkäfer – dieser Film zeigt die spektakulärsten Wesen auf mehr als vier Beinen und ihre kuriosen Lebensgewohnheiten. Sie gehören zu den erfolgreichsten Tieren auf unserem Planeten - 80 Prozent aller bekannten Arten sind Gliederfüßer. Unter ihnen sind die größten Sonderlinge der Natur: Spinnen, die unter Falltüren lauern, Schmetterlinge, die Kontinente überqueren, Käfer, die einander vom Baum werfen oder gewiefte Konstrukteure von Treibsand-Fallen. Extreme Zeitlupenaufnahmen und innovative Makro-Kameratechniken erlauben neue Einblicke in das Leben der kleinen Wundertiere.</desc>
+ </programme>
+ <programme start="20261223154407 -0400" stop="20261223164546 -0400" channel="terramaterwild.de">
+  <title lang="de">Flügel, Schnabel, Superhirn</title>
+  <desc lang="de">Jahrzehnte lang glaubten wir Menschen, Vögel wären schlichte Gemüter und hauptsächlich von ihren Instinkten geleitet. Erst vor relativ kurzer Zeit mussten wir entdecken, wie falsch diese Annahme war. Während der Dreharbeiten für diesen Film, der von Terra Mater Factual Studios und Parthenon Entertainment hergestellt wurde, besuchten die Regisseure John Capener und Steve Nicholls Forscherautoritäten des Konrad Lorenz- und des Max Planck-Instituts und der Universitäten Wien, Oxford, Cambridge und Straßburg und stießen auf erstaunliche Intelligenzleistungen.</desc>
+ </programme>
+ <programme start="20261223164552 -0400" stop="20261223174548 -0400" channel="terramaterwild.de">
+  <title lang="de">Geheimnisse der Nacht</title>
+  <sub-title lang="de">Im Dschungel von Costa Rica</sub-title>
+  <desc lang="de">Wenn die vertraute Welt des Tages in Dunkelheit getaucht wird, sind weit mehr Tiere aktiv als tagsüber.</desc>
+ </programme>
+ <programme start="20261223174554 -0400" stop="20261223184433 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Langsamsten</sub-title>
+  <desc lang="de">Eine Reise zu den ruhigsten Tierbabys - vom langsamen Faultier bis zu Babyschwänen auf Mamas Rücken.</desc>
+ </programme>
+ <programme start="20261223184439 -0400" stop="20261223194319 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Unabhängigen</sub-title>
+  <desc lang="de">Tierbabys stehen früh auf eigenen Beinen und meistern instinktiv die Herausforderungen der Wildnis.</desc>
+ </programme>
+ <programme start="20261223194324 -0400" stop="20261223204203 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Schnellsten</sub-title>
+  <desc lang="de">Gepardenjunge und Falkenküken: Tierbabys mit Tempo, die schon früh Kraft und Schnelligkeit erlernen.</desc>
+ </programme>
+ <programme start="20261223204208 -0400" stop="20261223214047 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Süßesten</sub-title>
+  <desc lang="de">Erdmännchen, Otter und Pandababys nutzen Niedlichkeit und Instinkt, um in der Wildnis zu überleben.</desc>
+ </programme>
+ <programme start="20261223214053 -0400" stop="20261223223933 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Seltsamsten</sub-title>
+  <desc lang="de">Vom Numbat bis zum Seedrachen: außergewöhnliche Tierbabys, bizarr und voller Überraschungen.</desc>
+ </programme>
+ <programme start="20261223223938 -0400" stop="20261223233817 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Coolsten Familien</sub-title>
+  <desc lang="de">Verspielte Primaten, Katzen und bunte Vögel zeigen, wie vielfältig Fürsorge in der Natur sein kann.</desc>
+ </programme>
+ <programme start="20261223233823 -0400" stop="20261224003840 -0400" channel="terramaterwild.de">
+  <title lang="de">Lipizzaner - Könige und Krieger</title>
+  <desc lang="de">Noch nie zuvor wurde die Entwicklung der weltberühmten weißen Stars der Spanischen Hofreit- schule.</desc>
+ </programme>
+ <programme start="20261224003846 -0400" stop="20261224013713 -0400" channel="terramaterwild.de">
+  <title lang="de">Mini Monster - Australiens flauschige Räuber</title>
+  <desc lang="de">Es begann mit einem verhängnisvollen Fehler: Die ersten Europäer hielten sie für gefräßige Ratten, Mäuse, Marder – dabei waren sie in Wahrheit etwas komplett anderes. Sie sind Beuteltiere, teils sehr kleine, ihr weiches Fell trägt mal Punkte, mal Streifen. Doch sie alle haben etwas Entscheidendes gemeinsam: ihren Appetit auf Fleisch, Blut und die Lust zu jagen.</desc>
+ </programme>
+ <programme start="20261224013718 -0400" stop="20261224023604 -0400" channel="terramaterwild.de">
+  <title lang="de">Hunde – Verlässliche Weggefährten</title>
+  <desc lang="de">Forschende vergleichen Hunde und Wölfe, um mehr über Domestizierung zu erfahren.</desc>
+ </programme>
+ <programme start="20261224023609 -0400" stop="20261224033525 -0400" channel="terramaterwild.de">
+  <title lang="de">Katzen – Geheimnisvolle Mitbewohner</title>
+  <desc lang="de">Die Wissenschaft erforscht die rätselhafte Beziehung von Mensch und Katze - vertraut und doch wild.</desc>
+ </programme>
+ <programme start="20261224033530 -0400" stop="20261224043623 -0400" channel="terramaterwild.de">
+  <title lang="de">Niedergang der großen Katzen</title>
+  <desc lang="de">Fotojournalist Aaron Gekoski folgt der faszinierenden Beziehung zwischen Mensch und Großkatzen und zeigt, wie ihr Schicksal heute auf dem Spiel steht.</desc>
+ </programme>
+ <programme start="20261224043629 -0400" stop="20261224053508 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Langsamsten</sub-title>
+  <desc lang="de">Eine Reise zu den ruhigsten Tierbabys - vom langsamen Faultier bis zu Babyschwänen auf Mamas Rücken.</desc>
+ </programme>
+ <programme start="20261224053514 -0400" stop="20261224063354 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Unabhängigen</sub-title>
+  <desc lang="de">Tierbabys stehen früh auf eigenen Beinen und meistern instinktiv die Herausforderungen der Wildnis.</desc>
+ </programme>
+ <programme start="20261224063359 -0400" stop="20261224073238 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Schnellsten</sub-title>
+  <desc lang="de">Gepardenjunge und Falkenküken: Tierbabys mit Tempo, die schon früh Kraft und Schnelligkeit erlernen.</desc>
+ </programme>
+ <programme start="20261224073244 -0400" stop="20261224083123 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Süßesten</sub-title>
+  <desc lang="de">Erdmännchen, Otter und Pandababys nutzen Niedlichkeit und Instinkt, um in der Wildnis zu überleben.</desc>
+ </programme>
+ <programme start="20261224083128 -0400" stop="20261224093008 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Seltsamsten</sub-title>
+  <desc lang="de">Vom Numbat bis zum Seedrachen: außergewöhnliche Tierbabys, bizarr und voller Überraschungen.</desc>
+ </programme>
+ <programme start="20261224093013 -0400" stop="20261224102852 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Coolsten Familien</sub-title>
+  <desc lang="de">Verspielte Primaten, Katzen und bunte Vögel zeigen, wie vielfältig Fürsorge in der Natur sein kann.</desc>
+ </programme>
+ <programme start="20261224102858 -0400" stop="20261224112915 -0400" channel="terramaterwild.de">
+  <title lang="de">Lipizzaner - Könige und Krieger</title>
+  <desc lang="de">Noch nie zuvor wurde die Entwicklung der weltberühmten weißen Stars der Spanischen Hofreit- schule.</desc>
+ </programme>
+ <programme start="20261224112921 -0400" stop="20261224122748 -0400" channel="terramaterwild.de">
+  <title lang="de">Mini Monster - Australiens flauschige Räuber</title>
+  <desc lang="de">Es begann mit einem verhängnisvollen Fehler: Die ersten Europäer hielten sie für gefräßige Ratten, Mäuse, Marder – dabei waren sie in Wahrheit etwas komplett anderes. Sie sind Beuteltiere, teils sehr kleine, ihr weiches Fell trägt mal Punkte, mal Streifen. Doch sie alle haben etwas Entscheidendes gemeinsam: ihren Appetit auf Fleisch, Blut und die Lust zu jagen.</desc>
+ </programme>
+ <programme start="20261224122753 -0400" stop="20261224132639 -0400" channel="terramaterwild.de">
+  <title lang="de">Hunde – Verlässliche Weggefährten</title>
+  <desc lang="de">Forschende vergleichen Hunde und Wölfe, um mehr über Domestizierung zu erfahren.</desc>
+ </programme>
+ <programme start="20261224132644 -0400" stop="20261224142600 -0400" channel="terramaterwild.de">
+  <title lang="de">Katzen – Geheimnisvolle Mitbewohner</title>
+  <desc lang="de">Die Wissenschaft erforscht die rätselhafte Beziehung von Mensch und Katze - vertraut und doch wild.</desc>
+ </programme>
+ <programme start="20261224142606 -0400" stop="20261224152659 -0400" channel="terramaterwild.de">
+  <title lang="de">Niedergang der großen Katzen</title>
+  <desc lang="de">Fotojournalist Aaron Gekoski folgt der faszinierenden Beziehung zwischen Mensch und Großkatzen und zeigt, wie ihr Schicksal heute auf dem Spiel steht.</desc>
+ </programme>
+ <programme start="20261224152704 -0400" stop="20261224162543 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Langsamsten</sub-title>
+  <desc lang="de">Eine Reise zu den ruhigsten Tierbabys - vom langsamen Faultier bis zu Babyschwänen auf Mamas Rücken.</desc>
+ </programme>
+ <programme start="20261224162549 -0400" stop="20261224172429 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Unabhängigen</sub-title>
+  <desc lang="de">Tierbabys stehen früh auf eigenen Beinen und meistern instinktiv die Herausforderungen der Wildnis.</desc>
+ </programme>
+ <programme start="20261224172434 -0400" stop="20261224182313 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Schnellsten</sub-title>
+  <desc lang="de">Gepardenjunge und Falkenküken: Tierbabys mit Tempo, die schon früh Kraft und Schnelligkeit erlernen.</desc>
+ </programme>
+ <programme start="20261224182319 -0400" stop="20261224192158 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Süßesten</sub-title>
+  <desc lang="de">Erdmännchen, Otter und Pandababys nutzen Niedlichkeit und Instinkt, um in der Wildnis zu überleben.</desc>
+ </programme>
+ <programme start="20261224192203 -0400" stop="20261224202043 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Seltsamsten</sub-title>
+  <desc lang="de">Vom Numbat bis zum Seedrachen: außergewöhnliche Tierbabys, bizarr und voller Überraschungen.</desc>
+ </programme>
+ <programme start="20261224202049 -0400" stop="20261224211928 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Coolsten Familien</sub-title>
+  <desc lang="de">Verspielte Primaten, Katzen und bunte Vögel zeigen, wie vielfältig Fürsorge in der Natur sein kann.</desc>
+ </programme>
+ <programme start="20261224211934 -0400" stop="20261224221951 -0400" channel="terramaterwild.de">
+  <title lang="de">Lipizzaner - Könige und Krieger</title>
+  <desc lang="de">Noch nie zuvor wurde die Entwicklung der weltberühmten weißen Stars der Spanischen Hofreit- schule.</desc>
+ </programme>
+ <programme start="20261224221956 -0400" stop="20261224231823 -0400" channel="terramaterwild.de">
+  <title lang="de">Mini Monster - Australiens flauschige Räuber</title>
+  <desc lang="de">Es begann mit einem verhängnisvollen Fehler: Die ersten Europäer hielten sie für gefräßige Ratten, Mäuse, Marder – dabei waren sie in Wahrheit etwas komplett anderes. Sie sind Beuteltiere, teils sehr kleine, ihr weiches Fell trägt mal Punkte, mal Streifen. Doch sie alle haben etwas Entscheidendes gemeinsam: ihren Appetit auf Fleisch, Blut und die Lust zu jagen.</desc>
+ </programme>
+ <programme start="20261224231828 -0400" stop="20261225001714 -0400" channel="terramaterwild.de">
+  <title lang="de">Hunde – Verlässliche Weggefährten</title>
+  <desc lang="de">Forschende vergleichen Hunde und Wölfe, um mehr über Domestizierung zu erfahren.</desc>
+ </programme>
+ <programme start="20261225001719 -0400" stop="20261225011635 -0400" channel="terramaterwild.de">
+  <title lang="de">Katzen – Geheimnisvolle Mitbewohner</title>
+  <desc lang="de">Die Wissenschaft erforscht die rätselhafte Beziehung von Mensch und Katze - vertraut und doch wild.</desc>
+ </programme>
+ <programme start="20261225011641 -0400" stop="20261225021734 -0400" channel="terramaterwild.de">
+  <title lang="de">Niedergang der großen Katzen</title>
+  <desc lang="de">Fotojournalist Aaron Gekoski folgt der faszinierenden Beziehung zwischen Mensch und Großkatzen und zeigt, wie ihr Schicksal heute auf dem Spiel steht.</desc>
+ </programme>
+ <programme start="20261225021739 -0400" stop="20261225031618 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Langsamsten</sub-title>
+  <desc lang="de">Eine Reise zu den ruhigsten Tierbabys - vom langsamen Faultier bis zu Babyschwänen auf Mamas Rücken.</desc>
+ </programme>
+ <programme start="20261225031624 -0400" stop="20261225041504 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Unabhängigen</sub-title>
+  <desc lang="de">Tierbabys stehen früh auf eigenen Beinen und meistern instinktiv die Herausforderungen der Wildnis.</desc>
+ </programme>
+ <programme start="20261225041509 -0400" stop="20261225051348 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Schnellsten</sub-title>
+  <desc lang="de">Gepardenjunge und Falkenküken: Tierbabys mit Tempo, die schon früh Kraft und Schnelligkeit erlernen.</desc>
+ </programme>
+ <programme start="20261225051354 -0400" stop="20261225061233 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Süßesten</sub-title>
+  <desc lang="de">Erdmännchen, Otter und Pandababys nutzen Niedlichkeit und Instinkt, um in der Wildnis zu überleben.</desc>
+ </programme>
+ <programme start="20261225061239 -0400" stop="20261225071119 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Seltsamsten</sub-title>
+  <desc lang="de">Vom Numbat bis zum Seedrachen: außergewöhnliche Tierbabys, bizarr und voller Überraschungen.</desc>
+ </programme>
+ <programme start="20261225071124 -0400" stop="20261225081003 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Coolsten Familien</sub-title>
+  <desc lang="de">Verspielte Primaten, Katzen und bunte Vögel zeigen, wie vielfältig Fürsorge in der Natur sein kann.</desc>
+ </programme>
+ <programme start="20261225081009 -0400" stop="20261225091026 -0400" channel="terramaterwild.de">
+  <title lang="de">Lipizzaner - Könige und Krieger</title>
+  <desc lang="de">Noch nie zuvor wurde die Entwicklung der weltberühmten weißen Stars der Spanischen Hofreit- schule.</desc>
+ </programme>
+ <programme start="20261225091031 -0400" stop="20261225100858 -0400" channel="terramaterwild.de">
+  <title lang="de">Mini Monster - Australiens flauschige Räuber</title>
+  <desc lang="de">Es begann mit einem verhängnisvollen Fehler: Die ersten Europäer hielten sie für gefräßige Ratten, Mäuse, Marder – dabei waren sie in Wahrheit etwas komplett anderes. Sie sind Beuteltiere, teils sehr kleine, ihr weiches Fell trägt mal Punkte, mal Streifen. Doch sie alle haben etwas Entscheidendes gemeinsam: ihren Appetit auf Fleisch, Blut und die Lust zu jagen.</desc>
+ </programme>
+ <programme start="20261225100903 -0400" stop="20261225110749 -0400" channel="terramaterwild.de">
+  <title lang="de">Hunde – Verlässliche Weggefährten</title>
+  <desc lang="de">Forschende vergleichen Hunde und Wölfe, um mehr über Domestizierung zu erfahren.</desc>
+ </programme>
+ <programme start="20261225110755 -0400" stop="20261225120711 -0400" channel="terramaterwild.de">
+  <title lang="de">Katzen – Geheimnisvolle Mitbewohner</title>
+  <desc lang="de">Die Wissenschaft erforscht die rätselhafte Beziehung von Mensch und Katze - vertraut und doch wild.</desc>
+ </programme>
+ <programme start="20261225120716 -0400" stop="20261225130809 -0400" channel="terramaterwild.de">
+  <title lang="de">Niedergang der großen Katzen</title>
+  <desc lang="de">Fotojournalist Aaron Gekoski folgt der faszinierenden Beziehung zwischen Mensch und Großkatzen und zeigt, wie ihr Schicksal heute auf dem Spiel steht.</desc>
+ </programme>
+ <programme start="20261225130814 -0400" stop="20261225140653 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Langsamsten</sub-title>
+  <desc lang="de">Eine Reise zu den ruhigsten Tierbabys - vom langsamen Faultier bis zu Babyschwänen auf Mamas Rücken.</desc>
+ </programme>
+ <programme start="20261225140659 -0400" stop="20261225150539 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Unabhängigen</sub-title>
+  <desc lang="de">Tierbabys stehen früh auf eigenen Beinen und meistern instinktiv die Herausforderungen der Wildnis.</desc>
+ </programme>
+ <programme start="20261225150544 -0400" stop="20261225160423 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Schnellsten</sub-title>
+  <desc lang="de">Gepardenjunge und Falkenküken: Tierbabys mit Tempo, die schon früh Kraft und Schnelligkeit erlernen.</desc>
+ </programme>
+ <programme start="20261225160429 -0400" stop="20261225170308 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Süßesten</sub-title>
+  <desc lang="de">Erdmännchen, Otter und Pandababys nutzen Niedlichkeit und Instinkt, um in der Wildnis zu überleben.</desc>
+ </programme>
+ <programme start="20261225170314 -0400" stop="20261225180154 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Seltsamsten</sub-title>
+  <desc lang="de">Vom Numbat bis zum Seedrachen: außergewöhnliche Tierbabys, bizarr und voller Überraschungen.</desc>
+ </programme>
+ <programme start="20261225180159 -0400" stop="20261225190038 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Coolsten Familien</sub-title>
+  <desc lang="de">Verspielte Primaten, Katzen und bunte Vögel zeigen, wie vielfältig Fürsorge in der Natur sein kann.</desc>
+ </programme>
+ <programme start="20261225190044 -0400" stop="20261225200101 -0400" channel="terramaterwild.de">
+  <title lang="de">Lipizzaner - Könige und Krieger</title>
+  <desc lang="de">Noch nie zuvor wurde die Entwicklung der weltberühmten weißen Stars der Spanischen Hofreit- schule.</desc>
+ </programme>
+ <programme start="20261225200106 -0400" stop="20261225205933 -0400" channel="terramaterwild.de">
+  <title lang="de">Mini Monster - Australiens flauschige Räuber</title>
+  <desc lang="de">Es begann mit einem verhängnisvollen Fehler: Die ersten Europäer hielten sie für gefräßige Ratten, Mäuse, Marder – dabei waren sie in Wahrheit etwas komplett anderes. Sie sind Beuteltiere, teils sehr kleine, ihr weiches Fell trägt mal Punkte, mal Streifen. Doch sie alle haben etwas Entscheidendes gemeinsam: ihren Appetit auf Fleisch, Blut und die Lust zu jagen.</desc>
+ </programme>
+ <programme start="20261225205938 -0400" stop="20261225215824 -0400" channel="terramaterwild.de">
+  <title lang="de">Hunde – Verlässliche Weggefährten</title>
+  <desc lang="de">Forschende vergleichen Hunde und Wölfe, um mehr über Domestizierung zu erfahren.</desc>
+ </programme>
+ <programme start="20261225215830 -0400" stop="20261225225746 -0400" channel="terramaterwild.de">
+  <title lang="de">Katzen – Geheimnisvolle Mitbewohner</title>
+  <desc lang="de">Die Wissenschaft erforscht die rätselhafte Beziehung von Mensch und Katze - vertraut und doch wild.</desc>
+ </programme>
+ <programme start="20261225225751 -0400" stop="20261225235844 -0400" channel="terramaterwild.de">
+  <title lang="de">Niedergang der großen Katzen</title>
+  <desc lang="de">Fotojournalist Aaron Gekoski folgt der faszinierenden Beziehung zwischen Mensch und Großkatzen und zeigt, wie ihr Schicksal heute auf dem Spiel steht.</desc>
+ </programme>
+ <programme start="20261225235849 -0400" stop="20261226005728 -0400" channel="terramaterwild.de">
+  <title lang="de">Babys der Wildnis</title>
+  <sub-title lang="de">Die Langsamsten</sub-title>
+  <desc lang="de">Eine Reise zu den ruhigsten Tierbabys - vom langsamen Faultier bis zu Babyschwänen auf Mamas Rücken.</desc>
  </programme>
  <programme start="20261223183000 +0000" stop="20261223193000 +0000" channel="bbconelondon.uk">
   <title lang="en">Celebrity Escape to the Country</title>
@@ -16825,14 +18594,6 @@ An Arizona deputy uses frontier tactics when he arrives in New York to extradite
   <title>Christmas at Pemberley Manor</title>
   <desc>As Christmas approaches, a New York event planner is sent to a small town to organize its holiday festival.</desc>
  </programme>
- <programme start="20261223180000 +0000" stop="20261223185500 +0000" channel="great!romance.uk">
-  <title lang="en">Chateau Christmas</title>
-  <desc lang="en">When pianist Margot returns to Chateau Newhaus for the holiday season, her ex involves her in the Christmas Concert and stirs up old feelings. Romantic drama, starring Merritt Patterson and Luke Macfarlane.</desc>
-  <category lang="en">Comedy</category>
-  <category lang="en">Drama</category>
-  <category lang="en">Music</category>
-  <category lang="en">Romance</category>
- </programme>
  <programme start="20261223185500 +0000" stop="20261223190000 +0000" channel="great!romance.uk">
   <title lang="en">Good News on GREAT!</title>
   <desc lang="en">An uplifting round-up of good news stories from the UK and around the world.</desc>
@@ -17466,6 +19227,11 @@ An Arizona deputy uses frontier tactics when he arrives in New York to extradite
   <category lang="en">Romance</category>
   <category lang="en">Drama</category>
  </programme>
+ <programme start="20261226215500 +0000" stop="20261226225000 +0000" channel="great!romance.uk">
+  <title lang="en">The Holiday Proposal Plan</title>
+  <desc lang="en">When a travel columnist and her ex-boyfriend Kip are forced to team up to help their best friends get engaged at her parents' snowy chalet, they soon find themselves falling for one another once again. Yuletide romantic comedy, starring Tatyana Ali, Jesse Kove and Whitney Able.</desc>
+  <category lang="en">Romance</category>
+ </programme>
  <programme start="20261223211015 +0000" stop="20261223220425 +0000" channel="soreal.uk">
   <title>Ramsay's Kitchen Nightmares</title>
   <sub-title>S4 E03</sub-title>
@@ -17576,11 +19342,6 @@ An Arizona deputy uses frontier tactics when he arrives in New York to extradite
   <sub-title>S1 E03</sub-title>
   <desc>Ireland's Midland has its own distinctive charm – rivers, lakes, and gently rolling countryside.</desc>
  </programme>
- <programme start="20261223195200 +0000" stop="20261223210700 +0000" channel="topgear.uk">
-  <title>Top Gear</title>
-  <sub-title>UK</sub-title>
-  <desc>Jeremy Clarkson takes the Kia Cee'd on a road test  a game of rugby with James May.</desc>
- </programme>
  <programme start="20261223210700 +0000" stop="20261223222100 +0000" channel="topgear.uk">
   <title>Top Gear</title>
   <sub-title>UK</sub-title>
@@ -17606,10 +19367,10 @@ An Arizona deputy uses frontier tactics when he arrives in New York to extradite
   <sub-title>UK</sub-title>
   <desc>A tribute to Swedish carmaker Saab  Matt Smith in the reasonably priced car.</desc>
  </programme>
- <programme start="20261223140818 -0400" stop="20261223145253 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 20 Ep 12 with Will Smith</sub-title>
-  <desc lang="uk">Guests include Will Smith, Helen Mirren, Naomie Harris, Martin Freeman and Katie Melua.</desc>
+ <programme start="20261224025900 +0000" stop="20261224035800 +0000" channel="topgear.uk">
+  <title>Top Gear</title>
+  <sub-title>UK</sub-title>
+  <desc>The guys race a BMW 6 Series, Porsche 911 and Jaguar XKR along Pendine Sands in Wales  Johnny Vaughan and Denise Van Outen are the "Stars in a Reasonably Priced Car."</desc>
  </programme>
  <programme start="20261223145254 -0400" stop="20261223153444 -0400" channel="thegrahamnortonshow.uk">
   <title lang="uk">The Graham Norton Show</title>
@@ -19521,6 +21282,12 @@ A visit to Memphis, Tennessee, during the age of rockabilly with Sun Studios art
   <title lang="en">Mega Transports</title>
   <sub-title lang="en">Mining Truck</sub-title>
   <desc lang="en">In Canada, transporting a 360-tonne mining vehicle is key to protecting road infrastructure.</desc>
+  <category lang="en">Explore</category>
+ </programme>
+ <programme start="20261226215300 +0000" stop="20261226224800 +0000" channel="wonder.uk">
+  <title lang="en">Mega Transports</title>
+  <sub-title lang="en">Conveyance of the Norwegian Joy</sub-title>
+  <desc lang="en">Norwegian Joy, the fourth-largest cruise ship, faces logistical challenges traveling 50km to sea.</desc>
   <category lang="en">Explore</category>
  </programme>
  <programme start="20261223210516 +0000" stop="20261223215619 +0000" channel="autentichistory.de">
