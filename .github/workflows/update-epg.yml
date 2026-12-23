@@ -1,0 +1,122 @@
+name: JensTV EPG aktualisieren
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jenstv-epg
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Repository laden
+        uses: actions/checkout@v4
+
+      - name: Aktuelle Programmdaten laden
+        run: |
+          curl --fail --location --retry 2 --max-time 120 https://iptv-epg.org/files/epg-de.xml.gz -o /tmp/epg-de.xml.gz
+          curl --fail --location --retry 2 --max-time 120 https://iptv-epg.org/files/epg-gb.xml.gz -o /tmp/epg-gb.xml.gz
+
+      - name: EPG zusammenstellen und pruefen
+        run: |
+          python3 - <<'PY'
+          import collections
+          import datetime as dt
+          import gzip
+          import pathlib
+          import re
+          import xml.etree.ElementTree as ET
+
+          playlist = pathlib.Path("JensTV-v2.m3u")
+          target = pathlib.Path("JensTV-EPG-v2.xml")
+          names = {}
+          for line in playlist.read_text(encoding="utf-8-sig").splitlines():
+              if not line.startswith("#EXTINF"):
+                  continue
+              channel = re.search(r'tvg-id="([^"]+)"', line)
+              title = re.search(r'tvg-name="([^"]+)"', line)
+              if channel:
+                  cid = channel.group(1).strip()
+                  names[cid] = title.group(1).strip() if title else line.rsplit(",", 1)[-1].strip()
+          assert len(names) >= 10, "Playlist nicht korrekt geladen"
+          lookup = {cid.casefold(): cid for cid in names}
+          assert len(lookup) == len(names), "Doppelte Senderkennung"
+
+          now = dt.datetime.now(dt.timezone.utc)
+          lower = now - dt.timedelta(hours=3)
+          upper = now + dt.timedelta(days=3)
+          def timestamp(s):
+              return dt.datetime.strptime(s, "%Y%m%d%H%M%S %z")
+
+          rows = collections.defaultdict(list)
+          dedup = set()
+          for country in ("de", "gb"):
+              with gzip.open(f"/tmp/epg-{country}.xml.gz", "rb") as file:
+                  root = None
+                  for event, elem in ET.iterparse(file, events=("start", "end")):
+                      if root is None:
+                          root = elem
+                      if event != "end" or elem.tag not in ("channel", "programme"):
+                          continue
+                      if elem.tag == "programme":
+                          cid = lookup.get(elem.get("channel", "").casefold())
+                          try:
+                              start = timestamp(elem.get("start", ""))
+                              stop = timestamp(elem.get("stop", ""))
+                          except ValueError:
+                              cid = None
+                          if cid and stop > lower and start < upper and stop > start:
+                              key = (cid, start, stop)
+                              if key not in dedup and elem.findtext("title"):
+                                  dedup.add(key)
+                                  p = ET.Element("programme", {"start": elem.get("start"), "stop": elem.get("stop"), "channel": cid})
+                                  for tag in ("title", "sub-title", "desc", "category"):
+                                      for item in elem.findall(tag):
+                                          ET.SubElement(p, tag, {k:v for k,v in item.attrib.items() if k=="lang"}).text = item.text
+                                  rows[cid].append((start, stop, p))
+                      root.remove(elem)
+
+          active = {cid for cid, entries in rows.items() if any(stop > now and start < now + dt.timedelta(days=1) for start, stop, _ in entries)}
+          prior = {c.get("id") for c in ET.parse(target).getroot().findall("channel")} if target.exists() else set()
+          required = {"daserste.de", "zdf.de", "bbconelondon.uk", "bbctwo.uk", "itv1london.uk"}
+          # Do not publish an incomplete or stale guide if a feed fails.
+          assert required <= active, f"Hauptsender fehlen: {required-active}"
+          assert len(active) >= max(25, int(len(prior)*0.8)), f"Zu wenige Sender: {len(active)}"
+
+          tv = ET.Element("tv", {"generator-info-name":"JensTV"})
+          for cid, name in names.items():
+              if cid in rows:
+                  ch = ET.SubElement(tv, "channel", {"id":cid})
+                  ET.SubElement(ch, "display-name").text = name
+          for cid in names:
+              for _, _, p in sorted(rows.get(cid, []), key=lambda item: item[0]):
+                  tv.append(p)
+          ET.indent(tv, space=" ")
+          tmp = target.with_suffix(".tmp")
+          ET.ElementTree(tv).write(tmp, encoding="utf-8", xml_declaration=True)
+          assert tmp.stat().st_size < 5_000_000, "EPG zu gross"
+          assert len(tv.findall("programme")) > 500, "Zu wenige Sendungen"
+          ET.parse(tmp)
+          tmp.replace(target)
+          print(f"{len(active)} Sender, {len(tv.findall('programme'))} Programme, {target.stat().st_size} Bytes")
+          PY
+
+      - name: EPG speichern
+        run: |
+          git config user.name "JensTV EPG Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add JensTV-EPG-v2.xml
+          if git diff --cached --quiet; then
+            echo "Keine Aenderungen"
+          else
+            git commit -m "EPG aktualisiert"
+            git push
+          fi
