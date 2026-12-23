@@ -129,6 +129,10 @@ jobs:
                   'UK:.History.Hit.be':'historyhit.uk',
                   'UK:.Real.Wild.be':'realwild.uk',
                   'UK:.Graham.Norton.be':'thegrahamnortonshow.uk',
+                  'DE:.FilmGold.be':'filmgold.de',
+                  'DE:.TOP.SCI-FI.be':'topscifi.de',
+                  'DE:.Top.Serien.be':'topserien.de',
+                  'DE:.Terra.Mater.WILD.be':'terramaterwild.de',
               }),
               ('samsung-gb', {
                   'GBBD1100009M9':'soreal.uk',
@@ -153,7 +157,7 @@ jobs:
               }),
               ('samsung-us', {'USBC2400027NG':'topgear.uk'}),
           ]
-          provisional = {'homesunderthehammer.uk','autentichistory.de','adventureearth.de','autentictravel.de', 'wonder.uk','getfactual.us','curiositynow.uk','topgear.uk'}
+          provisional = {'topscifi.de','terramaterwild.de','homesunderthehammer.uk','autentichistory.de','adventureearth.de','autentictravel.de', 'wonder.uk','getfactual.us','curiositynow.uk','topgear.uk'}
           for source, mapping in extras:
               path = folder / (source + '.gz')
               if not path.exists():
