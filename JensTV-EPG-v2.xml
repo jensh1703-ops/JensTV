@@ -183,12 +183,6 @@
  <channel id="cnbc.uk">
   <display-name>CNBC UK (1080p)</display-name>
  </channel>
- <programme start="20261226061000 +0000" stop="20261226073000 +0000" channel="daserste.de">
-  <title lang="de">König Laurin</title>
-  <desc lang="de">Der 16-jährige Prinz Theo ist viel zu klein für sein Alter, sehr zur Enttäuschung seines Vaters, König Dietrich. Eines Tages lernt Theo in den Bergen den Zwergenkönig Laurin kennen, der mit seinem ganzen Volk von König Dietrich verbannt wurde. Seither gedeiht im Königreich nichts Grünes mehr, aber Laurin besitzt einen wundervollen Rosengarten. Aus der schicksalhaften Begegnung entwickelt sich eine ungewöhnliche Freundschaft, die schließlich Folgen für das ganze Königreich hat.</desc>
-  <category lang="de">Kinder</category>
-  <category lang="de">Fantasy</category>
- </programme>
  <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="daserste.de">
   <title lang="de">Die Sendung mit der Maus Spezial: Marokko-Maus (2/2)</title>
   <sub-title lang="de">Marokko-Maus (2)</sub-title>
@@ -711,11 +705,19 @@
   <category lang="de">Nachrichten</category>
   <category lang="de">Politik</category>
  </programme>
- <programme start="20261226053500 +0000" stop="20261226064500 +0000" channel="zdf.de">
-  <title lang="de">Die Heinzels - Neue Mützen, neue Mission</title>
-  <desc lang="de">Das Heinzelmädchen Helvi liebt es, sich in der Welt der Menschen herumzutreiben, ignoriert den Hausarrest und lernt bei verbotenen Ausflügen neue Heinzel kennen. Doch die Menschenkommissarin Lanski ist ihnen bereits auf der Spur.</desc>
-  <category lang="de">Animation</category>
-  <category lang="de">Fantasy</category>
+ <programme start="20261229094500 +0000" stop="20261229101500 +0000" channel="daserste.de">
+  <title lang="de">Meister des Alltags (228)</title>
+  <sub-title lang="de">Folge 228</sub-title>
+  <desc lang="de">Das Wissensquiz stellt die Alltagstauglichkeit berühmter Kandidaten auf die Probe. In Zweierteams werden Fragen aus dem täglichen Leben beantwortet. Dabei sind Kreativität und Ideenreichtum gefragt. Der Sieger spendet den Gewinn an einen guten Zweck.</desc>
+  <category lang="de">Show</category>
+  <category lang="de">Unterhaltung</category>
+ </programme>
+ <programme start="20261229101500 +0000" stop="20261229110000 +0000" channel="daserste.de">
+  <title lang="de">Wer weiß denn sowas? (1455)</title>
+  <sub-title lang="de">Gäste: Jeremy Okoth und Hannes Kessel</sub-title>
+  <desc lang="de">Jeweils von einem prominenten Gast unterstützt, stellen sich die Teamkapitäne Bernhard Hoëcker und Wotan Wilke Möhring den Fragen von Moderator Kai Pflaume. Es gilt, Fragen aus verschiedenen Themengebieten zu beantworten, um Geld zu erspielen.</desc>
+  <category lang="de">Show</category>
+  <category lang="de">Unterhaltung</category>
  </programme>
  <programme start="20261226064500 +0000" stop="20261226080000 +0000" channel="zdf.de">
   <title lang="de">Pippi geht von Bord</title>
@@ -1177,6 +1179,13 @@
   <desc lang="de">Eva wird am frühen Morgen auf Richard Drewitz aufmerksam, der seine verletzte Frau Annette ins EKH bringt. Richard zufolge ist sie angegriffen und überfallen worden. Die Ermittlungen führen zu Hadi, einem Mitarbeiter von Annette.</desc>
   <category lang="de">Krimi</category>
  </programme>
+ <programme start="20261229101500 +0000" stop="20261229131000 +0000" channel="zdf.de">
+  <title lang="de">ZDFsportstudio live</title>
+  <sub-title lang="de">Alpiner Ski-Weltcup</sub-title>
+  <desc lang="de">Alpiner Ski-Weltcup Super-G Männer Übertragung aus Bormio/Italien Kommentator: Fabian Meseberg Moderation: Amelie Stiefvatter Experte: Marco Büchel ca. 12:50 Alpiner Ski-Weltcup Slalom Frauen, 1. Lauf Zusammenfassung aus Gosau/Österreich Kommentator: Julius Hilfenhaus ca. 13:00 Alpiner Ski-Weltcup Slalom Frauen, 2. Lauf Übertragung aus Gosau/Österreich Kommentator: Julius Hilfenhaus Alpiner Ski-Weltcup bei ZDFsportstudio.de: Slalom Frauen, 1. Lauf aus Gosau/Österreich.</desc>
+  <category lang="de">Sport</category>
+  <category>Sports</category>
+ </programme>
  <programme start="20261226063000 +0000" stop="20261226080000 +0000" channel="3sat.de">
   <title lang="de">Alpenpanorama</title>
   <desc lang="de">Die Sendung zeigt über zahlreiche Web- und Panoramakameras Livebilder aus der Alpenregion.</desc>
@@ -1598,11 +1607,6 @@
   <sub-title lang="de">Das Fort am Biberfluss</sub-title>
   <desc lang="de">Nat Bumppo und sein Freund Chingachgook sind sesshaft geworden und leben von der Jagd. Dabei verstoßen sie gegen das Jagdgesetz. Das bringt Ärger mit sich. Der Sheriff hat Nat beobachtet und ihn gegen heftigen Widerstand verhaftet. Nat muss ins Gefängnis. Chingachgook befreit ihn nachts, und zusammen ziehen sie weiter. Als sie unterwegs Rast machen, können sie ein Mädchen vor der Verfolgung durch die Sioux retten.</desc>
   <category lang="de">Abenteuer</category>
- </programme>
- <programme start="20261226061000 +0000" stop="20261226070500 +0000" channel="arte.de">
-  <title lang="de">Tierische Weihnachten</title>
-  <desc lang="de">Tiere und Pflanzen spielen eine wichtige Rolle im christlichen Weihnachtsfest. Beantwortet werden Fragen zur Naturgeschichte von Weihnachten, wie etwa: Wie geht es den Nachfahren des biblischen Esels? Woher kommen die Weihnachtsbäume.</desc>
-  <category lang="de">Dokumentation</category>
  </programme>
  <programme start="20261226070500 +0000" stop="20261226080000 +0000" channel="arte.de">
   <title lang="de">GEO-Reportage</title>
@@ -2051,11 +2055,10 @@
   <category lang="de">Dokumentation</category>
   <category lang="de">Natur und Tiere</category>
  </programme>
- <programme start="20261226051000 +0000" stop="20261226070000 +0000" channel="df1.de">
-  <title lang="de">Klinik unter Palmen</title>
-  <sub-title lang="de">Irrwege des Schicksals</sub-title>
-  <desc lang="de">Nachdem seine Klinik in der Karibik einem Brand zum Opfer gefallen ist, kommt Frank Hofmann auf Einladung von Constanze Walther (Ursela Monn) in die "Clinica Maya" ach Mexiko. Dort sieht der Chirurg Rudolfo Garcia (Oliver Tobias) in Hofmann einen Konkurrenten. Die ersten drei Staffeln von Klinik unter Palmen drehen sich um den engagierten Chefarzt Dr. Hoffmann, der mit seinem Team an wechselnden exotischen Schauplätzen medizinische Hilfe leistet. Ob in Thailand, Afrika oder der Karibik - die Fälle sind oft dramatisch und verlangen Improvisationstalent fernab moderner Klinikstandards. Dabei steht nicht nur die Behandlung der Patienten im Fokus, sondern auch Hoffmanns moralische Entscheidungen und sein Führungsstil. Zwischen Tropenhitze, Notfällen und persönlichen Spannungen entsteht ein Mix aus klassischem Arzt-Drama und Abenteuer. So prägen medizinische Herausforderungen und zwischenmenschliche Geschichten gleichermaßen den Ton der frühen Staffeln.</desc>
-  <category lang="de">Drama</category>
+ <programme start="20261229102500 +0000" stop="20261229105500 +0000" channel="arte.de">
+  <title lang="de">Re: Meine Wahlfamilie und ich - Chance Genossenschaft</title>
+  <desc lang="de">Die Vielfalt Europas wird erkundet und es wird ein Blick auf das alltägliche Leben und die unterschiedlichen Erfahrungen der Europäerinnen und Europäer geworfen. Gezeigt werden die kulturellen, sozialen und politischen Facetten des Kontinents.</desc>
+  <category lang="de">Dokumentation</category>
  </programme>
  <programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="df1.de">
   <title lang="de">Genius</title>
@@ -2489,20 +2492,6 @@
   <title lang="de">Genius</title>
   <desc lang="de">Entdecken Sie geniale Produkte, die Ihren Alltag erleichtern! Genius Shopping bietet innovative Lösungen, die Ihr Leben verbessern - von praktischen Haushaltshelfern bis zu Lifestyle-Produkten.</desc>
   <category lang="de">Lifestyle</category>
- </programme>
- <programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="ard-alpha.de">
-  <title lang="de">Die Sendung mit der Maus</title>
-  <sub-title lang="de">Folge 2610</sub-title>
-  <desc lang="de">Hilfreiche Antworten auf kindliche Fragen werden in informativen Sachgeschichten beantwortet. Außerdem unterhalten die Maus, die Ente und der Elefant mit lustigen Geschichten und Liedern. Groß und Klein erfreuen sich an den Lach- und Sachgeschichten.</desc>
-  <category lang="de">Animation</category>
-  <category lang="de">Kinder</category>
- </programme>
- <programme start="20261226070000 +0000" stop="20261226071500 +0000" channel="ard-alpha.de">
-  <title lang="de">Tele-Gym (6/8)</title>
-  <sub-title lang="de">Nordic Walking</sub-title>
-  <desc lang="de">Tele-Gym zeigt, wie man Nordic Walking abwechslungsreich gestalten und sich damit optimal auf den Wintersport vorbereiten kann. Das Übungsprogramm ist in Zusammenarbeit mit dem Deutschen Skiverband aus dem Nordic-Walking-Sport heraus entwickelt worden. Gekräftigt werden Beine, Po, Bauch, Arme und Rücken, spezielle Übungen schulen die Balance- und Koordinationsfähigkeit.</desc>
-  <category lang="de">Wissen</category>
-  <category lang="de">Ratgeber</category>
  </programme>
  <programme start="20261226071500 +0000" stop="20261226083000 +0000" channel="ard-alpha.de">
   <title lang="de">Panoramabilder</title>
@@ -3379,12 +3368,12 @@
   <category lang="de">Dokumentation</category>
   <category lang="de">Ratgeber</category>
  </programme>
- <programme start="20261226061000 +0000" stop="20261226070000 +0000" channel="one.de">
-  <title lang="de">Die Kanzlei (S03/E09)</title>
-  <sub-title lang="de">Hundstage</sub-title>
-  <desc lang="de">Markus Gellert muss einen Mordfall in der Familie klären. Seine Ex-Frau Maja soll nämlich ihren Lebensgefährten erschlagen haben. Kommissar Hansen präsentiert auch ein Motiv: Das Opfer war ein aktenkundiger Heiratsschwindler.</desc>
-  <category lang="de">Krimi</category>
-  <category lang="de">Drama</category>
+ <programme start="20261229100000 +0000" stop="20261229104500 +0000" channel="ard-alpha.de">
+  <title lang="de">Bayern erleben</title>
+  <sub-title lang="de">Schee war's - Beim Skifahren</sub-title>
+  <desc lang="de">Die spannende Entdeckungsreise führt in drei sehr unterschiedliche Dörfer - das Winzerdorf Sommerach in Unterfranken, Furth in Niederbayern und Unterammergau am Fuß der Alpen.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Reisen</category>
  </programme>
  <programme start="20261226070000 +0000" stop="20261226075000 +0000" channel="one.de">
   <title lang="de">Die Kanzlei (S03/E10)</title>
@@ -3899,17 +3888,12 @@
   <category lang="de">Krimi</category>
   <category lang="de">Drama</category>
  </programme>
- <programme start="20261226055000 +0000" stop="20261226064500 +0000" channel="zdf_neo.de">
-  <title lang="de">Patrik Pacard</title>
-  <sub-title lang="de">Folge 4</sub-title>
-  <desc lang="de">Zu Hause erwartet die Familie eine Überraschung. Harvey überredet Patrik zu einem Lügendetektor-Test. Der Test verläuft enttäuschend. Patrik kann sich an nichts mehr erinnern. Prompt taucht auch Charkow auf, der die Spur zu den Entführern erfolgreich aufgenommen hat. Russen und Amerikaner arbeiten gemeinsam. Dimitri ist wieder schneller. Als Patrik sich zum Schein in die Hände der Entführer begibt, taucht er auf und bemächtigt sich des Jungen.</desc>
-  <category lang="de">Abenteuer</category>
- </programme>
- <programme start="20261226064500 +0000" stop="20261226073500 +0000" channel="zdf_neo.de">
-  <title lang="de">Patrik Pacard</title>
-  <sub-title lang="de">Folge 5</sub-title>
-  <desc lang="de">Für eine Million Dollar will Staragent Dimitri dem arabischen Prinzen Ali die Formel verkaufen, mit der er die Wüste in ein Paradies verwandeln kann. Dimitri überrascht die Familie Packard und offenbart ihnen das Versteck der Formel. Darüber hinaus erschreckt er die Packards mit der Wahrheit über Patricks periodisch auftretende Sehstörungen: Ein Laserstrahl hat versehentlich seine Augen getroffen. Patrick droht eine durch Hornhautablösung verursachte Erblindung.</desc>
-  <category lang="de">Abenteuer</category>
+ <programme start="20261229100000 +0000" stop="20261229104500 +0000" channel="one.de">
+  <title lang="de">Rote Rosen (2065)</title>
+  <sub-title lang="de">Folge 2065</sub-title>
+  <desc lang="de">Edda ahnt nicht, dass Henri zusehends unter der Dreiecksbeziehung leidet. Der Abend mit ihm wird wunderschön, macht Henri aber schmerzlich bewusst, dass er Edda viel zu sehr liebt, um sie auf Dauer teilen zu können. Schweren Herzens zieht er die Konsequenzen. Eliane ahnt nicht, dass ihr spontaner Kuss für Isabelle mehr bedeutet, als sie zugibt. Verunsichert über ihr eigenes Verhalten, flirtet Isabelle mit Volker.</desc>
+  <category lang="de">Soap</category>
+  <category lang="de">Drama</category>
  </programme>
  <programme start="20261226073500 +0000" stop="20261226082500 +0000" channel="zdf_neo.de">
   <title lang="de">Patrik Pacard</title>
@@ -4274,12 +4258,26 @@
   <category lang="de">Comedy</category>
   <category lang="de">Abenteuer</category>
  </programme>
- <programme start="20261226063500 +0000" stop="20261226072000 +0000" channel="zdfinfo.de">
-  <title lang="de">Terra X</title>
-  <sub-title lang="de">Die Dinosaurier vom Südpol</sub-title>
-  <desc lang="de">Ein Team junger Wissenschaftler reist in die Antarktis, um ausgerechnet an einem der lebensfeindlichsten Orte der Welt nach Fossilien zu graben. Angetrieben werden sie vor allem von der Frage, wie die Dinosaurier so nah am Südpol überleben konnten.</desc>
-  <category lang="de">Dokumentation</category>
+ <programme start="20261229094500 +0000" stop="20261229101000 +0000" channel="zdf_neo.de">
+  <title lang="de">Sketch History</title>
+  <sub-title lang="de">Folge 15</sub-title>
+  <desc lang="de">Wie sind die von der Geschichtsschreibung verzerrten Ereignisse wirklich abgelaufen? Wir sehen Enthüllungen rund um die Keilschrift der Pharaonen, TV-Perlen aus der DDR und vieles mehr – und natürlich weitere cholerische Vorfahren Klaus Kinskis.</desc>
   <category lang="de">Geschichte</category>
+  <category lang="de">Comedy</category>
+ </programme>
+ <programme start="20261229101000 +0000" stop="20261229103500 +0000" channel="zdf_neo.de">
+  <title lang="de">Sketch History</title>
+  <sub-title lang="de">Folge 15</sub-title>
+  <desc lang="de">Wie sind die von der Geschichtsschreibung verzerrten Ereignisse wirklich abgelaufen? Wir sehen Enthüllungen rund um die Keilschrift der Pharaonen, TV-Perlen aus der DDR und vieles mehr – und natürlich weitere cholerische Vorfahren Klaus Kinskis.</desc>
+  <category lang="de">Geschichte</category>
+  <category lang="de">Comedy</category>
+ </programme>
+ <programme start="20261229103500 +0000" stop="20261229110000 +0000" channel="zdf_neo.de">
+  <title lang="de">Sketch History</title>
+  <sub-title lang="de">Folge 15</sub-title>
+  <desc lang="de">Wie sind die von der Geschichtsschreibung verzerrten Ereignisse wirklich abgelaufen? Wir sehen Enthüllungen rund um die Keilschrift der Pharaonen, TV-Perlen aus der DDR und vieles mehr – und natürlich weitere cholerische Vorfahren Klaus Kinskis.</desc>
+  <category lang="de">Geschichte</category>
+  <category lang="de">Comedy</category>
  </programme>
  <programme start="20261226072000 +0000" stop="20261226080500 +0000" channel="zdfinfo.de">
   <title lang="de">Terra X</title>
@@ -4955,10 +4953,10 @@
   <category lang="de">Dokumentation</category>
   <category lang="de">Geschichte</category>
  </programme>
- <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="weltderwunder.de">
-  <title lang="de">Welt der Wunder Classics</title>
-  <desc lang="de">Diverse Themen aus vergangenen Beiträgen und Reportagen werden noch einmal gesendet. Dabei wird gezeigt, wie sich unser Wissen und der Blick auf die Welt im Laufe der Zeit verändert haben. So wird deutlich, was unsere Gegenwart geprägt hat.</desc>
-  <category lang="de">Dokumentation</category>
+ <programme start="20261229101000 +0000" stop="20261229105500 +0000" channel="zdfinfo.de">
+  <title lang="de">Charles I. - Machtkampf in England</title>
+  <sub-title lang="de">Der Bürgerkrieg</sub-title>
+  <desc lang="de">Großbritannien 2026 1642 führt König Charles I. England in einen blutigen Bürgerkrieg - ein Konflikt um Macht, Religion und Autorität, der auf dem Schafott endet. Wer war der Monarch, und was führte zu seinem Fall? Charles I. sieht sich als Herrscher von Gottes Gnaden - kompromisslos und überzeugt von seiner Autorität. Sein Machtanspruch stößt auf Widerstand im Parlament. Die Folge: ein erbitterter Konflikt, der England spaltet und Staat und Kirche erschüttert. HD-Produktion.</desc>
  </programme>
  <programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="weltderwunder.de">
   <title lang="de">Welt der Wunder Classics</title>
@@ -5358,11 +5356,12 @@
   <desc lang="de">Diverse Themen aus vergangenen Beiträgen und Reportagen werden noch einmal gesendet. Dabei wird gezeigt, wie sich unser Wissen und der Blick auf die Welt im Laufe der Zeit verändert haben. So wird deutlich, was unsere Gegenwart geprägt hat.</desc>
   <category lang="de">Dokumentation</category>
  </programme>
- <programme start="20261226063000 +0000" stop="20261226071500 +0000" channel="phoenix.de">
-  <title lang="de">Die Britannia: Das Schiff der Queen</title>
-  <desc lang="de">Nirgendwo sonst kommt man der Queen so nahe wie auf der "Britannia". Das Schiff war nicht nur Staatsyacht, sondern auch privater Rückzugsort der Königin. Ehemalige Matrosen kommen jährlich zusammen, um sich, das Schiff und die Queen zu feiern.</desc>
+ <programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="weltderwunder.de">
+  <title lang="de">Schau dich schlau</title>
+  <sub-title lang="de">Rechts, Links, Geradeaus</sub-title>
+  <desc lang="de">Die Dokumentation analysiert die Verhaltensweisen der Geschlechter und vergleicht biologische Fakten mit überlieferten Rollenbildern. Wissenschaftler untersuchen gängige Vorurteile im Alltag und trennen veraltete Klischees von der Realität.</desc>
   <category lang="de">Dokumentation</category>
-  <category lang="de">Geschichte</category>
+  <category lang="de">Wissen</category>
  </programme>
  <programme start="20261226071500 +0000" stop="20261226074500 +0000" channel="phoenix.de">
   <title lang="de">Terra X History: Die Queen</title>
@@ -6034,9 +6033,19 @@
   <category lang="de">Dokumentation</category>
   <category lang="de">Geschichte</category>
  </programme>
- <programme start="20261225230000 +0000" stop="20261226070000 +0000" channel="tagesschau24.de">
-  <title lang="de">Ausstrahlung von tagesschau24 endet</title>
-  <desc lang="de">Im Zuge des Reformstaatsvertrags endet tagesschau24 zum Jahresende. Live-Angebote der tagesschau gibt es künftig auf tagesschau.de, in der tagesschau-App, in der ARD Mediathek, auf YouTube und bei phoenix. Mehr Infos: tagesschau.de/live.</desc>
+ <programme start="20261229095000 +0000" stop="20261229103000 +0000" channel="phoenix.de">
+  <title lang="de">FC Hollywood - Der FC Bayern und die verrückten 90er</title>
+  <sub-title lang="de">Die Wutrede</sub-title>
+  <desc lang="de">Trainer Giovanni Trapattoni legt großen Wert auf Disziplin und verzweifelt nicht nur an den Partys seiner Spieler, sondern auch an Mario Basler. Die verkorkste Saison endet in einer legendären Pressekonferenz - mit schweren Folgen für Thomas Strunz.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Geschichte</category>
+ </programme>
+ <programme start="20261229103000 +0000" stop="20261229111500 +0000" channel="phoenix.de">
+  <title lang="de">FC Hollywood - Der FC Bayern und die verrückten 90er</title>
+  <sub-title lang="de">Das Endspiel</sub-title>
+  <desc lang="de">Ottmar Hitzfeld und der als Bad Boy bekannte Stefan Effenberg sollen den FC Bayern endlich zurück in die Erfolgsspur bringen. Die Mannschaft muss eine Entscheidung treffen: Will sie der FC Hollywood bleiben oder der FC Bayern sein.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Geschichte</category>
  </programme>
  <programme start="20261226070000 +0000" stop="20261226130000 +0000" channel="tagesschau24.de">
   <title lang="de">Ausstrahlung von tagesschau24 endet</title>
@@ -6101,23 +6110,6 @@
  <programme start="20261229070000 +0000" stop="20261229130000 +0000" channel="tagesschau24.de">
   <title lang="de">Ausstrahlung von tagesschau24 endet</title>
   <desc lang="de">Im Zuge des Reformstaatsvertrags endet tagesschau24 zum Jahresende. Live-Angebote der tagesschau gibt es künftig auf tagesschau.de, in der tagesschau-App, in der ARD Mediathek, auf YouTube und bei phoenix. Mehr Infos: tagesschau.de/live.</desc>
- </programme>
- <programme start="20261226060500 +0000" stop="20261226070000 +0000" channel="welt.de">
-  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze:</title>
-  <sub-title lang="de">Dubiose Fingerabdrücke</sub-title>
-  <desc lang="de">Eine Familie aus Honduras sucht an der US-Grenze Schutz vor einer MS-13-Gang, die sie bedroht. Da die Familie Angst hat zu sterben, wollen sie sich über die Grenze schleichen, doch werden die Beamten bei der Lkw-Durchsuchung fündig.</desc>
-  <category lang="de">Dokumentation</category>
-  <category lang="de">Krimi</category>
- </programme>
- <programme start="20261226070000 +0000" stop="20261226072000 +0000" channel="welt.de">
-  <title lang="de">Die Welt am Morgen</title>
-  <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
-  <category lang="de">Nachrichten</category>
- </programme>
- <programme start="20261226072000 +0000" stop="20261226073500 +0000" channel="welt.de">
-  <title lang="de">Die Welt am Morgen</title>
-  <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
-  <category lang="de">Nachrichten</category>
  </programme>
  <programme start="20261226073500 +0000" stop="20261226080000 +0000" channel="welt.de">
   <title lang="de">Die Welt am Morgen</title>
@@ -7018,11 +7010,30 @@
   <desc lang="de">Die Sendung berichtet über die tagesaktuellen News aus Politik und Gesellschaft.</desc>
   <category lang="de">Nachrichten</category>
  </programme>
- <programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="anixe.de">
-  <title lang="de">VIP Trip</title>
-  <sub-title lang="de">Costa Rica mit Michael Roll</sub-title>
-  <desc lang="de">In Costa Rica stellt sich Schauspieler Michael Roll zunächst die Frage, wo er seine Rundreise durch das mittelamerikanische Land beginnen soll: An der karibischen Küste oder an den Stränden des Pazifiks im Westen? Eine schwere Wahl, denn beide Küsten sind landschaftlich wunderschön und bieten eine Vielzahl touristischer Highlights. In Costa Rica steht der Umweltschutz hoch im Kurs, mit zahlreichen Naturparks, die bedrohten Arten der Fauna und Flora Rückzugsgebiete garantieren. Weite Teile des Landes sind von Regenwald bedeckt, dessen Artenvielfalt einzigartig ist. Michael Roll entschließt sich daher zu einer Wildwasser-Tour auf dem Sarapiquí-River, der bereits von Regenwald umgeben ist. "Der Sarapiquí-Fluss ist einer der bekanntesten Rafting-Reviere in Costa Rica. Vielleicht nicht der wildeste, aber dafür einer, der sehr anspruchsvolle und dann wieder entspannte Etappen bietet.</desc>
-  <category lang="de">Reportagereihe</category>
+ <programme start="20261229094500 +0000" stop="20261229095000 +0000" channel="welt.de">
+  <title lang="de">WELT Newsroom</title>
+  <desc lang="de">Die Sendung berichtet über die tagesaktuellen News aus Politik und Gesellschaft.</desc>
+  <category lang="de">Nachrichten</category>
+ </programme>
+ <programme start="20261229095000 +0000" stop="20261229100000 +0000" channel="welt.de">
+  <title lang="de">Börsenflash</title>
+  <desc lang="de">Täglich gibt Dietmar Deffner bei Börsenflash einen kurzen Überblick über die Dax-Werte.</desc>
+  <category lang="de">Nachrichten</category>
+ </programme>
+ <programme start="20261229100000 +0000" stop="20261229101500 +0000" channel="welt.de">
+  <title lang="de">WELT Newsroom</title>
+  <desc lang="de">Die Sendung berichtet über die tagesaktuellen News aus Politik und Gesellschaft.</desc>
+  <category lang="de">Nachrichten</category>
+ </programme>
+ <programme start="20261229101500 +0000" stop="20261229103000 +0000" channel="welt.de">
+  <title lang="de">WELT Newsroom</title>
+  <desc lang="de">Die Sendung berichtet über die tagesaktuellen News aus Politik und Gesellschaft.</desc>
+  <category lang="de">Nachrichten</category>
+ </programme>
+ <programme start="20261229103000 +0000" stop="20261229104500 +0000" channel="welt.de">
+  <title lang="de">WELT Newsroom</title>
+  <desc lang="de">Die Sendung berichtet über die tagesaktuellen News aus Politik und Gesellschaft.</desc>
+  <category lang="de">Nachrichten</category>
  </programme>
  <programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="anixe.de">
   <title lang="de">Infomercial</title>
@@ -7812,11 +7823,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
  </programme>
  <programme start="20261229050000 +0000" stop="20261229151500 +0000" channel="dokusat.de">
   <title lang="de">Teleshopping</title>
- </programme>
- <programme start="20261226063000 +0000" stop="20261226073000 +0000" channel="kika.de">
-  <title lang="de">Sesamstraße präsentiert: Der Schatz des Käpt'n Karotte</title>
-  <desc lang="de">Käpt'n Karotte wird mitsamt seinem Schiff von Piraten entführt und auf der Insel Möhrensand gefangen gehalten. Wolle und Pferd machen sich auf den Weg nach Möhrensand, um den Käpt'n zu befreien. Dort geraten sie jedoch ebenfalls in die Hände der Piraten, die hinter Karottes Schatz her sind. Finchen und Wolf wiederum folgen Wolle und Pferd, um ihnen zu helfen. Gemeinsam versuchen sie, die Piraten zu überlisten.</desc>
-  <category lang="de">Abenteuer</category>
  </programme>
  <programme start="20261226073000 +0000" stop="20261226074500 +0000" channel="kika.de">
   <title lang="de">Moppi und die fabelhafte Bibliothek - Eine Weihnachtsgeschichte</title>
@@ -8913,6 +8919,27 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category lang="de">Animation</category>
   <category lang="de">Kinder</category>
  </programme>
+ <programme start="20261229101500 +0000" stop="20261229103000 +0000" channel="kika.de">
+  <title lang="de">Robin Hood - Schlitzohr von Sherwood</title>
+  <sub-title lang="de">Der Werwolf</sub-title>
+  <desc lang="de">Ein Ungeheuer treibt sein Unwesen in Sherwood. Es bricht in Speisekammern ein und hinterlässt riesige Fußabdrücke. Die verängstigten Dorfbewohner beschreiben es als eine Art Werwolf! Robin glaubt die ganze Geschichte nicht so recht und macht sich zusammen mit seinen Freunden auf die Jagd nach der Bestie.</desc>
+  <category lang="de">Animation</category>
+  <category lang="de">Kinder</category>
+ </programme>
+ <programme start="20261229103000 +0000" stop="20261229104000 +0000" channel="kika.de">
+  <title lang="de">Robin Hood - Schlitzohr von Sherwood</title>
+  <sub-title lang="de">Die Windmühle</sub-title>
+  <desc lang="de">Bei einem Unwetter wird die Windmühle von Nottingham schwer beschädigt. Robin und seine Freunde machen sie wieder funktionsfähig. Als Prinz John erfährt, dass alle anderen Mühlen in der Gegend zerstört wurden, will er eine neue Steuer verlangen.</desc>
+  <category lang="de">Animation</category>
+  <category lang="de">Kinder</category>
+ </programme>
+ <programme start="20261229104000 +0000" stop="20261229105000 +0000" channel="kika.de">
+  <title lang="de">Robin Hood - Schlitzohr von Sherwood</title>
+  <sub-title lang="de">Operation Spuk</sub-title>
+  <desc lang="de">Die Bewohner von Nottingham haben wunderbares, köstliches Trinkwasser, das durch einen roten Stein in der Quelle entsteht. Als Prinz John davon erfährt, lässt er den Stein durch seine Wachen stehlen, platziert ihn im Schlossbrunnen und verkauft anschließend den Dorfbewohnern teures Trinkwasser. Robin und seine Freunde müssen unbedingt eingreifen. Die Operation Spuk beginnt.</desc>
+  <category lang="de">Animation</category>
+  <category lang="de">Kinder</category>
+ </programme>
  <programme start="20261226061500 +0000" stop="20261226090000 +0000" channel="wdr.de">
   <title lang="de">O du fröhliche – Deutschland singt</title>
   <category lang="de">Weihnachtssingen</category>
@@ -9329,11 +9356,10 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title lang="de">Ein Klavier für die Küche</sub-title>
   <category lang="de">Trödelshow</category>
  </programme>
- <programme start="20261226062500 +0000" stop="20261226065500 +0000" channel="swrbw.de">
-  <title lang="de">Weihnachtliche Restlesküche - nix übrig lassa</title>
-  <desc lang="de">Für die Weihnachtstage wird in vielen Fällen viel zu viel eingekauft und am Ende bleiben von Gerichten Reste übrig. Die Sendung zeigt klassische und innovative Möglichkeiten, wie man aus dem Weihnachtsessen mit wenigen Zutaten neue Gerichte zaubert.</desc>
-  <category lang="de">Kochen</category>
-  <category lang="de">Unterhaltung</category>
+ <programme start="20261229100500 +0000" stop="20261229105500 +0000" channel="wdr.de">
+  <title lang="de">Hofgeschichten – Ackern zwischen Alpen und Ostsee</title>
+  <sub-title lang="de">Die Bisons sollen umziehen</sub-title>
+  <category lang="de">Reportagereihe</category>
  </programme>
  <programme start="20261226065500 +0000" stop="20261226084500 +0000" channel="swrbw.de">
   <title lang="de">Panoramablick</title>
@@ -9905,6 +9931,20 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <desc lang="de">In Disentis übernimmt eine Zahnradlokomotive der Matterhorn-Gotthard-Bahn den Zug der Rhätischen Bahn. Weiter geht die Reise durch das Urserental und in Richtung Furkapass. In Realp verschwindet der Glacier Express im Furka-Basistunnel.</desc>
   <category lang="de">Dokumentation</category>
   <category lang="de">Reisen</category>
+ </programme>
+ <programme start="20261229094500 +0000" stop="20261229103500 +0000" channel="swrbw.de">
+  <title lang="de">Die Notärztin (5/6)</title>
+  <sub-title lang="de">Undank</sub-title>
+  <desc lang="de">Ninas Rettungsteam wird belästigt und beraubt. Sie hegt einen beunruhigenden Verdacht.</desc>
+  <category lang="de">Drama</category>
+  <category lang="de">Romantik</category>
+ </programme>
+ <programme start="20261229103500 +0000" stop="20261229111500 +0000" channel="swrbw.de">
+  <title lang="de">Handwerkskunst!</title>
+  <sub-title lang="de">Wie man Pizza und Pasta macht</sub-title>
+  <desc lang="de">Die Reihe zeigt die Freuden und die Tücken in der eigenhändigen Herstellung von Gegenständen.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Ratgeber</category>
  </programme>
  <programme start="20261226050000 +0000" stop="20261226074500 +0000" channel="ndrfernsehenniedersachsen.de">
   <title lang="de">O du fröhliche - Deutschland singt!</title>
@@ -10562,6 +10602,18 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <desc lang="de">Das Regionalmagazin greift das auf, worüber die Menschen in der Region sprechen. Es gibt politische Diskussionen, Berichte über gesellschaftliche Ereignisse, Reportagen aus dem Leben, kritische Interviews, Kultur und Musik.</desc>
   <category lang="de">Magazin</category>
   <category lang="de">Nachrichten</category>
+ </programme>
+ <programme start="20261229100000 +0000" stop="20261229103000 +0000" channel="ndrfernsehenniedersachsen.de">
+  <title lang="de">Hallo Niedersachsen</title>
+  <desc lang="de">Es wird über das politische und kulturelle Leben und Ereignisse in Niedersachsen informiert.</desc>
+  <category lang="de">Magazin</category>
+  <category lang="de">Gesellschaft</category>
+ </programme>
+ <programme start="20261229103000 +0000" stop="20261229105500 +0000" channel="ndrfernsehenniedersachsen.de">
+  <title lang="de">Brisant</title>
+  <desc lang="de">Das Boulevardmagazin berichtet über Prominente und besonders dramatische Ereignisse.</desc>
+  <category lang="de">Unterhaltung</category>
+  <category lang="de">Magazin</category>
  </programme>
  <programme start="20261226050000 +0000" stop="20261226074500 +0000" channel="radiobrementv.de">
   <title lang="de">O du fröhliche - Deutschland singt!</title>
@@ -11245,20 +11297,16 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category lang="de">Magazin</category>
   <category lang="de">Nachrichten</category>
  </programme>
- <programme start="20261226063000 +0000" stop="20261226064500 +0000" channel="br.de">
-  <title lang="de">Tele-Gym</title>
-  <sub-title lang="de">Jeden-Tag-Fitness (7)</sub-title>
-  <desc lang="de">Jeden-Tag-Fitness (7\/8): Schmerzfreie Knie.</desc>
+ <programme start="20261229100000 +0000" stop="20261229103000 +0000" channel="radiobrementv.de">
+  <title lang="de">Hallo Niedersachsen</title>
+  <desc lang="de">Es wird über das politische und kulturelle Leben und Ereignisse in Niedersachsen informiert.</desc>
   <category lang="de">Magazin</category>
+  <category lang="de">Gesellschaft</category>
  </programme>
- <programme start="20261226064500 +0000" stop="20261226072500 +0000" channel="br.de">
-  <title lang="de">Panoramabilder \/ Bergwetter</title>
-  <category lang="de">Landschaftsporträt</category>
- </programme>
- <programme start="20261226072500 +0000" stop="20261226074000 +0000" channel="br.de">
-  <title lang="de">Tele-Gym</title>
-  <sub-title lang="de">Prävention Osteoporose (7)</sub-title>
-  <desc lang="de">Prävention Osteoporose (7\/8).</desc>
+ <programme start="20261229103000 +0000" stop="20261229105500 +0000" channel="radiobrementv.de">
+  <title lang="de">Brisant</title>
+  <desc lang="de">Das Boulevardmagazin berichtet über Prominente und besonders dramatische Ereignisse.</desc>
+  <category lang="de">Unterhaltung</category>
   <category lang="de">Magazin</category>
  </programme>
  <programme start="20261226074000 +0000" stop="20261226091000 +0000" channel="br.de">
@@ -11725,6 +11773,11 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title lang="de">Panda, Gorilla &amp; Co</title>
   <sub-title lang="de">Geschichten aus dem Zoo Berlin und dem Tierpark Berlin</sub-title>
   <category lang="de">Zoogeschichten</category>
+ </programme>
+ <programme start="20261229100500 +0000" stop="20261229105000 +0000" channel="br.de">
+  <title lang="de">Wildes Argentinien – Berge und Steppen</title>
+  <sub-title lang="de">Berge und Steppen</sub-title>
+  <category lang="de">Naturdokumentation</category>
  </programme>
  <programme start="20261226063000 +0000" stop="20261226080000 +0000" channel="mdrsachsen.de">
   <title lang="de">Krauses Weihnacht</title>
@@ -12299,15 +12352,16 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category lang="de">Natur und Tiere</category>
   <category lang="de">Dokusoap</category>
  </programme>
- <programme start="20261226052500 +0000" stop="20261226065500 +0000" channel="hr.de">
-  <title lang="de">Wunderschön! Fuerteventura</title>
-  <sub-title lang="de">Surfparadies und Traumstrände</sub-title>
-  <category lang="de">Reisereportage</category>
+ <programme start="20261229095800 +0000" stop="20261229100000 +0000" channel="mdrsachsen.de">
+  <title lang="de">MDR aktuell</title>
+  <sub-title lang="de">vom 29.12.2026, 10:58:00 Uhr</sub-title>
+  <desc lang="de">Die Nachrichtensendung berichtet von den aktuellsten regionalen und internationalen Ereignissen. Andreas Brückner stellt eine engagierte Redaktion vor, die tagtäglich Themen recherchiert und für informativen Inhalt sorgt.</desc>
+  <category lang="de">Nachrichten</category>
  </programme>
- <programme start="20261226065500 +0000" stop="20261226074000 +0000" channel="hr.de">
-  <title lang="de">Campervan-Roadtrip nach Dänemark</title>
-  <sub-title lang="de">Campervan – Roadtrip nach Dänemark</sub-title>
-  <category lang="de">Dokumentation</category>
+ <programme start="20261229100000 +0000" stop="20261229113000 +0000" channel="mdrsachsen.de">
+  <title lang="de">Utta Danella - Das Familiengeheimnis (1/2)</title>
+  <desc lang="de">Gleich der erste Besuch, den Jakob Goltz seiner Mutter Jona auf dem Gutshof am anderen Seeufer abstattet, endet mit einem Schock: Jakob ertappt seine Frau Madlon beim Seitensprung mit Jonas Gutsverwalter Rudolf. In einem Krisengespräch kommen Jakob und Madlon jedoch überein, dass ihre Vernunftehe trotz allem noch zu retten ist. Dabei geht es Madlon auch um Jona: Sie will ihrer Schwiegermutter nicht den Verwalter und besten Freund wegnehmen.</desc>
+  <category lang="de">Romantik</category>
  </programme>
  <programme start="20261226074000 +0000" stop="20261226080500 +0000" channel="hr.de">
   <title lang="de">Schau in meine Welt</title>
@@ -12778,18 +12832,15 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title lang="de">Das Abenteuer Deines Lebens</sub-title>
   <category lang="de">Dokusoap</category>
  </programme>
- <programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="rbbberlin.de">
-  <title lang="de">Sehen statt Hören</title>
-  <sub-title lang="de">Märchenhaft taub - Die Prinzessin aus Glas</sub-title>
-  <desc lang="de">Präsentiert werden Informationen aus Gesellschaft, Kultur, Familie, Arbeit, Freizeit, Sport und Technik werden mit visuellen Mitteln für diejenigen Zuschauer/Innen verständlich gemacht, die den Ton nicht oder nicht gut hören können.</desc>
-  <category lang="de">Nachrichten</category>
-  <category lang="de">Verschiedenes</category>
+ <programme start="20261229100500 +0000" stop="20261229103000 +0000" channel="hr.de">
+  <title lang="de">Heidi</title>
+  <sub-title lang="de">Das Haus Sesemann</sub-title>
+  <category lang="de">Kinderserie</category>
  </programme>
- <programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="rbbberlin.de">
-  <title lang="de">rbb24 Brandenburg aktuell</title>
-  <desc lang="de">Nachrichtensendung mit dem aktuellen Geschehen aus Politik, Gesellschaft und Kultur für Brandenburg.</desc>
-  <category lang="de">Nachrichten</category>
-  <category lang="de">Magazin</category>
+ <programme start="20261229103000 +0000" stop="20261229105500 +0000" channel="hr.de">
+  <title lang="de">Heidi</title>
+  <sub-title lang="de">Ein Ausflug</sub-title>
+  <category lang="de">Kinderserie</category>
  </programme>
  <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="rbbberlin.de">
   <title lang="de">rbb24 Abendschau</title>
@@ -13378,11 +13429,12 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category lang="de">Drama</category>
   <category lang="de">Wissen</category>
  </programme>
- <programme start="20261226062500 +0000" stop="20261226065500 +0000" channel="srfernsehen.de">
-  <title lang="de">Weihnachtliche Restlesküche - nix übrig lassa</title>
-  <desc lang="de">Für die Weihnachtstage wird in vielen Fällen viel zu viel eingekauft und am Ende bleiben von Gerichten Reste übrig. Die Sendung zeigt klassische und innovative Möglichkeiten, wie man aus dem Weihnachtsessen mit wenigen Zutaten neue Gerichte zaubert.</desc>
-  <category lang="de">Kochen</category>
-  <category lang="de">Unterhaltung</category>
+ <programme start="20261229101500 +0000" stop="20261229110500 +0000" channel="rbbberlin.de">
+  <title lang="de">Giraffe, Erdmännchen &amp; Co. (288)</title>
+  <sub-title lang="de">Eine neue Insel für die Seebären</sub-title>
+  <desc lang="de">Die Seebären im Frankfurter Zoo lieben das Wasser. Was ihnen aber in ihrem großen Becken fehlt, ist eine Schwimminsel. Darum kümmert sich Wilfried Brzinsky, der seit Wochen leidenschaftlich an der Kunststoff-Plattform arbeitet. Heute wird die neue Insel zu Wasser gelassen. Im Kronberger Opel-Zoo sollen die giftigen Krustenechsen gewogen werden. Diese gefährliche Aufgabe übernehmen die Tierpfleger Peter Schramm und Tine Hofmann.</desc>
+  <category lang="de">Natur und Tiere</category>
+  <category lang="de">Dokusoap</category>
  </programme>
  <programme start="20261226065500 +0000" stop="20261226084500 +0000" channel="srfernsehen.de">
   <title lang="de">Panoramablick - das Wetter im Südwesten</title>
@@ -14024,6 +14076,20 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category lang="de">Dokumentation</category>
   <category lang="de">Reisen</category>
  </programme>
+ <programme start="20261229094500 +0000" stop="20261229103500 +0000" channel="srfernsehen.de">
+  <title lang="de">Die Notärztin (5/6)</title>
+  <sub-title lang="de">Undank</sub-title>
+  <desc lang="de">Ninas Rettungsteam wird belästigt und beraubt. Sie hegt einen beunruhigenden Verdacht.</desc>
+  <category lang="de">Drama</category>
+  <category lang="de">Romantik</category>
+ </programme>
+ <programme start="20261229103500 +0000" stop="20261229111500 +0000" channel="srfernsehen.de">
+  <title lang="de">Handwerkskunst!</title>
+  <sub-title lang="de">Wie man Pizza und Pasta macht</sub-title>
+  <desc lang="de">Die Reihe zeigt die Freuden und die Tücken in der eigenhändigen Herstellung von Gegenständen.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Ratgeber</category>
+ </programme>
  <programme start="20261226055700 +0000" stop="20261226074300 +0000" channel="filmgold.de">
   <title>Ein Schloss am Wörthersee - Sommerkapriolen</title>
   <desc>Elke Berger hat die Wiedereröffnung des Schlosshotels auf das kommende Jahr verschoben - sehr zum Leidwesen ihrer Hausdiener Josip und Malec. Die zwei strotzen zwar nicht vor Arbeitswillen, verzichten aber nur ungern auf ihr Einkommen. Um sich diese Geldquelle zu erschließen, nehmen sie den Betrieb auf eigene Faust auf. Während die Neo-Hoteliers mit den Tücken ihres Berufs kämpfen, macht sich Komponist Axel auf den Weg nach Velden.</desc>
@@ -14246,14 +14312,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category>Feature Film</category>
   <category>Romance</category>
   <category>Comedy</category>
- </programme>
- <programme start="20261226055700 +0000" stop="20261226065400 +0000" channel="topscifi.de">
-  <title>Farscape - Verschollen im All</title>
-  <desc>Die Moya kollidiert mit einer Raumfähre. An Bord befinden sich zwei Nebari sowie Rygels ehemaliger Kerkermeister Durka. Die Nebari haben Durka geläutert und alles Böse aus seiner Seele getilgt. Rygel will sich trotzdem an ihm rächen.</desc>
-  <category>Episode</category>
-  <category>Series</category>
-  <category>Science fiction</category>
-  <category>Adventure</category>
  </programme>
  <programme start="20261226065400 +0000" stop="20261226075000 +0000" channel="topscifi.de">
   <title>Farscape - Verschollen im All</title>
@@ -14626,20 +14684,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category>Anthology</category>
   <category>Science fiction</category>
   <category>Drama</category>
- </programme>
- <programme start="20261226064000 +0000" stop="20261226070600 +0000" channel="topserien.de">
-  <title>Sonic X</title>
-  <desc>Als Tails den Station Square vor einer Rakete von Dr. Eggman rettet, wird er als Held gefeiert. Gamma gelingt es, sich endlich selbst zu befreien, weshalb er sich auf den Weg macht, um die anderen Roboter und Tiere zu retten.</desc>
-  <category>Animation</category>
-  <category>Kinder</category>
-  <category>Abenteuer</category>
- </programme>
- <programme start="20261226070600 +0000" stop="20261226073300 +0000" channel="topserien.de">
-  <title>Sonic X</title>
-  <desc>Chaos will den Emerald für sich haben. Knuckles und Sonic begegnen einer vergangenen Angel Island.</desc>
-  <category>Animation</category>
-  <category>Kinder</category>
-  <category>Abenteuer</category>
  </programme>
  <programme start="20261226073300 +0000" stop="20261226075700 +0000" channel="topserien.de">
   <title>Sonic X</title>
@@ -15382,12 +15426,19 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category>Drama</category>
   <category>Gesellschaft</category>
  </programme>
- <programme start="20261226060500 +0000" stop="20261226065600 +0000" channel="n24doku.de">
-  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze: Folge 15</title>
-  <sub-title lang="de">Hoffnung jenseits des Zauns</sub-title>
-  <desc lang="de">In Hidalgo sperren die Polizisten eine Brücke, wenn sie von Dutzenden Asylsuchenden gestürmt wird.</desc>
-  <category lang="de">Dokumentation</category>
-  <category lang="de">Krimi</category>
+ <programme start="20261229095400 +0000" stop="20261229102500 +0000" channel="topserien.de">
+  <title>The Tribe - Eine Welt ohne Erwachsene</title>
+  <desc>Bray vertraut sich Salene an und erzählt ihr von seinem Bruder und was mit ihm passiert ist. Amber stellt einen Dienstplan für alle Mitglieder in dem "Tribe" auf, als Salene in die Küche geht und dort Ratten umherlaufen sieht.</desc>
+  <category>Kinder</category>
+  <category>Drama</category>
+  <category>Gesellschaft</category>
+ </programme>
+ <programme start="20261229102500 +0000" stop="20261229105500 +0000" channel="topserien.de">
+  <title>The Tribe - Eine Welt ohne Erwachsene</title>
+  <desc>Jemand hat etwas über eine schlechte Mutter an die Wand gemalt und Salene fühlt sich angegriffen. Die Situation eskaliert beinahe, doch Amber und Zandra trennen Bray und Lex. Eines wird durch dieses Ereignis klar, es wird ein Anführer benötigt.</desc>
+  <category>Kinder</category>
+  <category>Drama</category>
+  <category>Gesellschaft</category>
  </programme>
  <programme start="20261226065600 +0000" stop="20261226074800 +0000" channel="n24doku.de">
   <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze: Folge 16</title>
@@ -15994,12 +16045,12 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category lang="de">Dokumentation</category>
   <category lang="de">Wissen</category>
  </programme>
- <programme start="20261226055800 +0000" stop="20261226065700 +0000" channel="terramaterwild.de">
-  <title>Babys der Wildnis</title>
-  <desc>Eine Reise zu den ruhigsten Tierbabys - vom langsamen Faultier bis zu Babyschwänen auf Mamas Rücken.</desc>
-  <category>Episode</category>
-  <category>Series</category>
-  <category>Animals</category>
+ <programme start="20261229102000 +0000" stop="20261229111500 +0000" channel="n24doku.de">
+  <title lang="de">Mayday</title>
+  <sub-title lang="de">Triebwerksverlust über den Alpen</sub-title>
+  <desc lang="de">Die Transair 671-Maschine wird von einer Explosion erschüttert, die beide rechten Flügeltriebwerke vom Flügel reißt. Trotz der Schäden am Flugzeug gelingt es den Piloten jedoch, die Maschine auf einem französischen Militärflugplatz zu landen.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
  </programme>
  <programme start="20261226065700 +0000" stop="20261226075600 +0000" channel="terramaterwild.de">
   <title>Babys der Wildnis</title>
@@ -16363,22 +16414,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title>BBC News</title>
   <desc>The latest news from the BBC. [S] [HD]</desc>
  </programme>
- <programme start="20261226064000 +0000" stop="20261226065500 +0000" channel="bbctwo.uk">
-  <title>Super Happy Magic Forest</title>
-  <desc>The Un-Quest. When the heroes go on a quest to help a cute little squirrel, they soon realise she is not who she appears to be, and have to un-quest their quest. [S,AD] [HD]</desc>
- </programme>
- <programme start="20261226065500 +0000" stop="20261226070000 +0000" channel="bbctwo.uk">
-  <title>Grizzy and the Lemmings: World Tour</title>
-  <desc>...Tour. Glacial Carrot. There is only one carrot left in the house, and both Grizzy and the Lemmings need it! [S] [HD]</desc>
- </programme>
- <programme start="20261226070000 +0000" stop="20261226071000 +0000" channel="bbctwo.uk">
-  <title>Duck and Frog</title>
-  <desc>Magician's Assistant. Duck is a magician's assistant, but Frog wants to steal the magic wand for himself. [S,AD] [HD]</desc>
- </programme>
- <programme start="20261226071000 +0000" stop="20261226073000 +0000" channel="bbctwo.uk">
-  <title>Pokémon Horizons</title>
-  <desc>Mochi Mayhem! A mysterious force causes the Rising Volt Tacklers to begin dancing mindlessly. [S,AD] [HD]</desc>
- </programme>
  <programme start="20261226073000 +0000" stop="20261226075500 +0000" channel="bbctwo.uk">
   <title>Winx Club - The Magic Is Back</title>
   <desc>Mission to Omega. After the Onyx Stone explodes, the Winx find a portal to the Omega Dimension. Determined to save Saladin and Griffin, they prepare to enter - but the mission is risky! [S,AD] [HD]</desc>
@@ -16539,18 +16574,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title>Harry Potter and the Chamber of Secrets</title>
   <desc>Fantasy film sequel starring Daniel Radcliffe, 2002. Harry Potter begins his second year at Hogwarts School of Wizardry, but danger is predicted to await him there... [S,AD,HD]</desc>
  </programme>
- <programme start="20261226062000 +0000" stop="20261226064500 +0000" channel="channel4.uk">
-  <title>The Simpsons</title>
-  <desc>Marge Be Not Proud: Bart gets on the wrong side of a scary security guard - and Marge - when he steals the latest computer game from the Try-N-Save. (S7 Ep11/25) [AD,S]</desc>
- </programme>
- <programme start="20261226064500 +0000" stop="20261226071000 +0000" channel="channel4.uk">
-  <title>The Simpsons</title>
-  <desc>Bart Sells His Soul: Bart sells his soul to Milhouse, who swaps it for some ALF pogs. Moe relaunches the Tavern as Uncle Moe's Family Feedbag. (S7 Ep4/25) [AD,S]</desc>
- </programme>
- <programme start="20261226071000 +0000" stop="20261226073500 +0000" channel="channel4.uk">
-  <title>The Simpsons</title>
-  <desc>Lisa the Vegetarian: Lisa turns vegetarian after petting a lamb, but no one in Springfield shares her sensibilities - except maybe Apu? And his friends Paul and Linda McCartney? (S7 Ep5/25) [AD,S]</desc>
- </programme>
  <programme start="20261226073500 +0000" stop="20261226080000 +0000" channel="channel4.uk">
   <title>The Simpsons</title>
   <desc>Who Shot Mr. Burns? (Part 1/2): Mr Burns is shot - and everyone in Springfield has a motive. But which of his many enemies is the culprit? (S6 Ep25/25) [AD,S]</desc>
@@ -16687,10 +16710,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title>This is BBC Four</title>
   <desc>Daily from 7.00pm. [HD]</desc>
  </programme>
- <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="itv2.uk">
-  <title>Celebrity Dinner Date</title>
-  <desc>David Potts: Ibiza Weekender star David Potts is given five menus put together by potential blind dates - whose menus will he most like the looks of, and will he want seconds? [S,AD] S9 Ep7</desc>
- </programme>
  <programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="itv2.uk">
   <title>Celebrity Supermarket Sweep</title>
   <desc>Rylan Clark invites Scarlett Moffatt and Jacqueline Jossa, John Barnes and David Seaman, and Linda Robson and Lesley Joseph to try to win 10,000 pounds for charity. [S,AD] S2 Ep1</desc>
@@ -16815,10 +16834,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title>Totally Bonkers Guinness World Records Christmas</title>
   <desc>...Records Christmas. Matt Edmondson narrates a festive selection of Christmas-themed World Records including the most Christmas trees chopped in two minutes. [S] S2 Ep16</desc>
  </programme>
- <programme start="20261226063500 +0000" stop="20261226070500 +0000" channel="itv3.uk">
-  <title>On the Buses</title>
-  <desc>Going Steady: Enduring '70s British sitcom about a chirpy bus driver and his conductor pal. Stan's attempts to woo the inspector's niece at a dinner party end in disaster. [SL,S] S3 Ep11</desc>
- </programme>
  <programme start="20261226070500 +0000" stop="20261226090000 +0000" channel="itv3.uk">
   <title>Agatha Christie's Poirot</title>
   <desc>The Big Four: Detective drama. With the world on the brink of WWII, there is more political turmoil when it appears that the famous Peace Party is in fact a cover for the Big Four. [S,AD] S13 Ep2</desc>
@@ -16886,10 +16901,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
  <programme start="20261227060000 +0000" stop="20261227063000 +0000" channel="itv3.uk">
   <title>Carry on Laughing</title>
   <desc>Prisoner of Spenda: A hilarious series of 13 original half-hour comedies told in the Carry On style. [S] S1 Ep1</desc>
- </programme>
- <programme start="20261226061500 +0000" stop="20261226072000 +0000" channel="itv4.uk">
-  <title>The Adventures of Sherlock Holmes</title>
-  <desc>The Resident Patient: Another outing for the cerebral sleuth. A doctor visits Holmes on behalf of a friend and sponsor whose fragile peace of mind has been thrown into turmoil. [S,AD] S1 Ep11</desc>
  </programme>
  <programme start="20261226072000 +0000" stop="20261226082500 +0000" channel="itv4.uk">
   <title>The Adventures of Sherlock Holmes</title>
@@ -16987,11 +16998,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title>Made in Britain</title>
   <desc>Thatcher's Cider and Fishing Rods: Discover how a family farm in Somerset turns 150 tonnes of apples a day into cider, then meet the craftsmen behind hand-built fishing rods. [SL,S,AD] S1 Ep1</desc>
  </programme>
- <programme start="20261226075332 +0000" stop="20261226101625 +0000" channel="moviesphere.uk">
-  <title>The Twilight Saga</title>
-  <sub-title>New Moon</sub-title>
-  <desc>Edward leaves Bella, and she falls into another difficult relationship - this time with Jacob Black.</desc>
- </programme>
  <programme start="20261226101625 +0000" stop="20261226123258 +0000" channel="moviesphere.uk">
   <title>The Twilight Saga</title>
   <sub-title>Eclipse</sub-title>
@@ -17002,13 +17008,10 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title>Breaking Dawn</sub-title>
   <desc>The Quileutes close in on Edward and Bella, whose unborn child poses a threat to the Wolf Pack and Forks.</desc>
  </programme>
- <programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="great!romance.uk">
-  <title>Teleshopping</title>
-  <desc>Teleshopping.</desc>
- </programme>
- <programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="great!romance.uk">
-  <title>Teleshopping</title>
-  <desc>Teleshopping.</desc>
+ <programme start="20261226144252 +0000" stop="20261226164500 +0000" channel="moviesphere.uk">
+  <title>The Twilight Saga</title>
+  <sub-title>Breaking Dawn</sub-title>
+  <desc>The Cullens gather together other vampire clans in order to protect Renesmee from a false allegation.</desc>
  </programme>
  <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="great!romance.uk">
   <title>Teleshopping</title>
@@ -17138,16 +17141,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title>Teleshopping</title>
   <desc>Teleshopping.</desc>
  </programme>
- <programme start="20261226081649 +0000" stop="20261226090850 +0000" channel="soreal.uk">
-  <title>Undercover Boss (Canada)</title>
-  <sub-title>S1 E05</sub-title>
-  <desc>CEO Ellis Jacob goes undercover selling snacks and tickets, and assessing how to enhance the cinema experience</desc>
- </programme>
- <programme start="20261226090850 +0000" stop="20261226100050 +0000" channel="soreal.uk">
-  <title>Undercover Boss (Canada)</title>
-  <sub-title>S1 E06</sub-title>
-  <desc>With CEO Dave Perkins being too recognizable for the undercover job, Chief Legal Officer Kelly Brown steps in.</desc>
- </programme>
  <programme start="20261226100050 +0000" stop="20261226105250 +0000" channel="soreal.uk">
   <title>Undercover Boss (Canada)</title>
   <sub-title>S1 E07</sub-title>
@@ -17173,15 +17166,20 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title>S2 E01</sub-title>
   <desc>Home Hardware is a beloved and iconic Canadian brand, boss Terry Davis has been with the company for 42 years</desc>
  </programme>
- <programme start="20261226072256 +0000" stop="20261226083101 +0000" channel="homesunderthehammer.uk">
-  <title>Homes Under the Hammer</title>
-  <sub-title>S21 E14</sub-title>
-  <desc>Todays properties include a Birkenhead terrace thats uncertain if its a three- or four-bedroom house.</desc>
+ <programme start="20261226142257 +0000" stop="20261226151528 +0000" channel="soreal.uk">
+  <title>Undercover Boss (Canada)</title>
+  <sub-title>S2 E02</sub-title>
+  <desc>CEO of Canlan Ice Sports Corp, Joey St Aubin, goes undercover. He believes his company offers premium service.</desc>
  </programme>
- <programme start="20261226083101 +0000" stop="20261226093924 +0000" channel="homesunderthehammer.uk">
-  <title>Homes Under the Hammer</title>
-  <sub-title>S21 E15</sub-title>
-  <desc>A Wiltshire cottage, a semi in Wales and a fire-damaged house in Wolverhampton are sold at auction.</desc>
+ <programme start="20261226151528 +0000" stop="20261226160728 +0000" channel="soreal.uk">
+  <title>Undercover Boss (Canada)</title>
+  <sub-title>S2 E03</sub-title>
+  <desc>Kriston Dean, Chocolate Queen, goes undercover at Purdy's in stores and on factory floors.</desc>
+ </programme>
+ <programme start="20261226160728 +0000" stop="20261226165929 +0000" channel="soreal.uk">
+  <title>Undercover Boss (Canada)</title>
+  <sub-title>S2 E04</sub-title>
+  <desc>Cooke Aquaculture is the Canadian leader in salmon farming. CEO Glenn Cooke joins his workers, undercover.</desc>
  </programme>
  <programme start="20261226093924 +0000" stop="20261226104747 +0000" channel="homesunderthehammer.uk">
   <title>Homes Under the Hammer</title>
@@ -17208,13 +17206,10 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title>S21 E20</sub-title>
   <desc>A house in Erdington, holiday homes in Llanfynydd and a terraced house in Bootle are auctioned.</desc>
  </programme>
- <programme start="20261226075525 +0000" stop="20261226085523 +0000" channel="autentictravel.de">
-  <title>The Spreewald</title>
-  <desc>The Spreewald located in Berlin is accredited to a biosphere reserve by the UNESCO to protect the nature. (S1 E03)</desc>
- </programme>
- <programme start="20261226085523 +0000" stop="20261226095629 +0000" channel="autentictravel.de">
-  <title>South Tyrol</title>
-  <desc>Generations of farmers have made South Tyrol what it is today because they embraced innovation. (S1 E04)</desc>
+ <programme start="20261226152017 +0000" stop="20261226162822 +0000" channel="homesunderthehammer.uk">
+  <title>Homes Under the Hammer</title>
+  <sub-title>S21 E21</sub-title>
+  <desc>Three properties in Haslington, Maryport and Derby are sold at auction.</desc>
  </programme>
  <programme start="20261226095629 +0000" stop="20261226105715 +0000" channel="autentictravel.de">
   <title>South Sweden</title>
@@ -17239,15 +17234,19 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title>S1 E02</sub-title>
   <desc>Tom Franz travels from the desert to the Judean Hills and meets people who have found exciting answers</desc>
  </programme>
- <programme start="20261226075200 +0000" stop="20261226090600 +0000" channel="topgear.uk">
-  <title>Top Gear</title>
-  <sub-title>UK: The One with the Supercars in Spain</sub-title>
-  <desc>Exploring mountain passes, ghost towns and abandoned airports in Spain  Benedict Cumberbatch is the star in the Reasonably Priced Car.</desc>
+ <programme start="20261226142834 +0000" stop="20261226151907 +0000" channel="autentictravel.de">
+  <title>The Taste of Israel</title>
+  <sub-title>S1 E03</sub-title>
+  <desc>The film gives insight into the coexistence Jews and Muslims living together in the Holy Land.</desc>
  </programme>
- <programme start="20261226090600 +0000" stop="20261226100500 +0000" channel="topgear.uk">
-  <title>Top Gear</title>
-  <sub-title>UK: Which Country Has the Fastest Supercar??</sub-title>
-  <desc>Bad cars  Ford Mustang  David Soul.</desc>
+ <programme start="20261226151907 +0000" stop="20261226155234 +0000" channel="autentictravel.de">
+  <title>Seychelles</title>
+  <sub-title>Paradise Under Threat</sub-title>
+  <desc>A vacation in the Seychelles - or even a wedding? This is the dream for many, especially Germans, who top the guest list at this island archipelago. But the paradise is under threat.  We show the beauty of the island, with its rare animal species, happy wedding couples and white beaches. And yet: This is a paradise under threat, you can see the signs of climate change, with broken shorelines and bleached corals. Although the Seychelles has only 0.13 percent of Germany's land area, its new marine reserve is larger than the Federal Republic: A dream for the conservationists, who are supported by the Seychelles government.</desc>
+ </programme>
+ <programme start="20261226155234 +0000" stop="20261226165055 +0000" channel="autentictravel.de">
+  <title>Sri Lanka: Precious Isle</title>
+  <desc>A journey to the most beautiful regions of Sri Lanka, in the company of a group who inhabit this land.</desc>
  </programme>
  <programme start="20261226100500 +0000" stop="20261226111900 +0000" channel="topgear.uk">
   <title>Top Gear</title>
@@ -17269,10 +17268,15 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title>UK</sub-title>
   <desc>Vauxhall Signum  General Motors' revolutionary Hy-wire concept car  actor Patrick Stewart  Volkswagen Phaeton.</desc>
  </programme>
- <programme start="20261226023407 -0400" stop="20261226031649 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 18 Ep 12 with Carrie Fisher</sub-title>
-  <desc lang="uk">BAFTA winning talk show featuring the biggest celebrities on television.</desc>
+ <programme start="20261226144000 +0000" stop="20261226155100 +0000" channel="topgear.uk">
+  <title>Top Gear</title>
+  <sub-title>UK: The One with the Caterhams</sub-title>
+  <desc>Jeremy celebrates the return of Alfa Romeo 8C in Italy  Richard drives a Mercedes-Benz G63 in Abu Dhabi  Jack Whitehall in the "Reasonably Priced Car."</desc>
+ </programme>
+ <programme start="20261226155100 +0000" stop="20261226170300 +0000" channel="topgear.uk">
+  <title>Top Gear</title>
+  <sub-title>UK</sub-title>
+  <desc>The boys build cool and interesting motor homes before setting off for a holiday weekend in the West country.</desc>
  </programme>
  <programme start="20261226031650 -0400" stop="20261226040125 -0400" channel="thegrahamnortonshow.uk">
   <title lang="uk">The Graham Norton Show</title>
@@ -17729,10 +17733,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title lang="uk">Series 14 Compilation Episode</sub-title>
   <desc lang="uk">Highlights from series 14 of the talk show. We recall Graham's best moments with a host of stars.</desc>
  </programme>
- <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="pbsamerica.uk">
-  <title>Programmes return at 1pm</title>
-  <desc>Programmes return at 1pm</desc>
- </programme>
  <programme start="20261226070000 +0000" stop="20261226130000 +0000" channel="pbsamerica.uk">
   <title>Programmes return at 1pm</title>
   <desc>Programmes return at 1pm</desc>
@@ -17764,10 +17764,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
  <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="pbsamerica.uk">
   <title>Programmes return at 1pm</title>
   <desc>Programmes return at 1pm</desc>
- </programme>
- <programme start="20261226021218 -0400" stop="20261226030154 -0400" channel="historyhit.uk">
-  <title lang="uk">Prince William: A Modern King</title>
-  <desc lang="uk">Prince William, a potential future King, is expected to modernize the monarchy.</desc>
  </programme>
  <programme start="20261226030155 -0400" stop="20261226035038 -0400" channel="historyhit.uk">
   <title lang="uk">Princess Catherine: A New Kind of Queen</title>
@@ -18136,9 +18132,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title lang="uk">Asia's Ancient Civilisations: Kingdoms of the East</title>
   <sub-title lang="uk">Warriors of Tokugawa</sub-title>
   <desc lang="uk">Peter Lee reflects on Seoul's change and the restoration of Korea's royal heritage.</desc>
- </programme>
- <programme start="20261226030000 +0000" stop="20261226070000 +0000" channel="curiositynow.uk">
-  <title lang="en">Curiosity NOW</title>
  </programme>
  <programme start="20261226070000 +0000" stop="20261226110000 +0000" channel="curiositynow.uk">
   <title lang="en">Curiosity NOW</title>
@@ -18707,9 +18700,22 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category lang="en">Bingeworthy</category>
   <category lang="en">Explore</category>
  </programme>
- <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="getfactual.us">
-  <title lang="en">Hitler's Highways</title>
-  <desc lang="en">Adolf Hitler promises to make Germany great again with his ambitious plans to create 22,000 kms of motorway and build one and half million “People’s Cars” every year.</desc>
+ <programme start="20261229095700 +0000" stop="20261229102700 +0000" channel="curiositynow.uk">
+  <title lang="en">Doug to the Rescue</title>
+  <sub-title lang="en">Bats of Malawi</sub-title>
+  <desc lang="en">In addition to rescue, Doug Thron is committed to conserving wild habitats for biodiversity.</desc>
+  <category lang="en">Documentary</category>
+  <category lang="en">Animals</category>
+  <category lang="en">Bingeworthy</category>
+  <category lang="en">Explore</category>
+ </programme>
+ <programme start="20261229102700 +0000" stop="20261229110000 +0000" channel="curiositynow.uk">
+  <title lang="en">Doug to the Rescue</title>
+  <sub-title lang="en">Dixie Fire Foxes</sub-title>
+  <desc lang="en">After the Dixie Fire devastates the tiny CA town of Greenville, Doug heads in with his old friend Shannon Jay to rescue the lost cats that have been left behind in the burn zone.</desc>
+  <category lang="en">Documentary</category>
+  <category lang="en">Animals</category>
+  <category lang="en">Bingeworthy</category>
   <category lang="en">Explore</category>
  </programme>
  <programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="getfactual.us">
@@ -19067,10 +19073,9 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <desc lang="en">Discover how agents tricked the Germans to keep their troops out of Normandy.</desc>
   <category lang="en">Explore</category>
  </programme>
- <programme start="20261226055600 +0000" stop="20261226065100 +0000" channel="wonder.uk">
-  <title lang="en">Mega Transports</title>
-  <sub-title lang="en">Ice Road</sub-title>
-  <desc lang="en">Transporting a giant bulldozer to gold mines in Russia's Kolymar range through harsh winter.</desc>
+ <programme start="20261229094500 +0000" stop="20261229104500 +0000" channel="getfactual.us">
+  <title lang="en">The Soldier who never was</title>
+  <desc lang="en">Discover a darkly humorous British ploy that helped the 1943 landing in Sicily.</desc>
   <category lang="en">Explore</category>
  </programme>
  <programme start="20261226065100 +0000" stop="20261226075500 +0000" channel="wonder.uk">
@@ -19554,14 +19559,11 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <desc lang="en">P-3 Orion Kermit flies into hurricanes like Sandy, gathering data to help save lives.</desc>
   <category lang="en">Explore</category>
  </programme>
- <programme start="20261226081835 +0000" stop="20261226091257 +0000" channel="autentichistory.de">
-  <title>The Vikings</title>
-  <sub-title>S1 E05</sub-title>
-  <desc>These Vikings came to Byzantium via the Volga and Dniepr rivers, down to the Black Sea.</desc>
- </programme>
- <programme start="20261226091257 +0000" stop="20261226100800 +0000" channel="autentichistory.de">
-  <title>The Hitler-Stalin-Pact</title>
-  <desc>The film shows what far-reaching consequences the Hitler-Stalin Pact had for millions of people in Europe.</desc>
+ <programme start="20261229101600 +0000" stop="20261229110800 +0000" channel="wonder.uk">
+  <title lang="en">Mighty Planes</title>
+  <sub-title lang="en">Sofia</sub-title>
+  <desc lang="en">NASA's SOFIA, a modified 747, serves as a flying observatory to explore the universe.</desc>
+  <category lang="en">Explore</category>
  </programme>
  <programme start="20261226100800 +0000" stop="20261226105830 +0000" channel="autentichistory.de">
   <title>Berlin</title>
@@ -19591,9 +19593,15 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title>S1 E03</sub-title>
   <desc>Anna Carrino is still a teenager when she falls for Francesco Bidognetti, a rising star in the Casalesi clan.</desc>
  </programme>
- <programme start="20261226073746 +0000" stop="20261226083853 +0000" channel="adventureearth.de">
-  <title>Northern Woods</title>
-  <desc>It is a musical film a a tributeto the Nordic forest: it shows its development from a primeval wood to a cultivated forest. Once populated by wild animals such as wolves, bears, eagles, deer and musk oxen, complex re-enactment-scenes shot by dollies and helicopters vividly depict the colonization of the forest by the Celts and Germans. But as time progressed, the northern forest has on numerous occasions fallen victim to environmental degradation and overexploitation. Several provisions were made to protect this wild beauty. The Helsinki resolution of 1993, which stipulated that the woods be used in a way and in a magnitude which guarantees their biological variety and productiveness and vitality, is but one measure put in place to secure the preservation of the natural gem. Time-lapse photography and breath-taking shots show our main protagonist – the woods – in its stunning glory. This beautiful wooded land, changes throughout the seasons. Our woodland is a world-renowned ecological jewel. It is famous, well-known and loved by tourists, forest economists, environmentalists, historians and intellectuals alike.</desc>
+ <programme start="20261226151634 +0000" stop="20261226161151 +0000" channel="autentichistory.de">
+  <title>Mafia Queens</title>
+  <sub-title>S1 E04</sub-title>
+  <desc>Marinella – that's how people refer to Maria Duraccio – is traumatised at the age of 16.</desc>
+ </programme>
+ <programme start="20261226161151 +0000" stop="20261226171310 +0000" channel="autentichistory.de">
+  <title>A Priest's Diary</title>
+  <sub-title>The Executed of Occupied Paris</sub-title>
+  <desc>Franz Stock, chaplain in Nazi-occupied Paris, gave dignity to condemned prisoners, recording 863 deaths.</desc>
  </programme>
  <programme start="20261226083853 +0000" stop="20261226102913 +0000" channel="adventureearth.de">
   <title>Project Antarctica</title>
@@ -19623,9 +19631,14 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title>The Worlds Most Dangerous Roads - S1 E01</sub-title>
   <desc>It is a road of mountain passes and India's access to the roof of the world – the Himalayas. This 475-kilometre long route at the northernmost tip of the Indian subcontinent connects the cities of Manali and Leh at the heart of the Ladakh region. The term “highway” applies quite literally, since the route traverses five of the highest drivable mountain passes in the world – among these the Lohtang La at 3,978 metres above sea level, the Lachulung La at 5,059 metres and the Tanglang La at 5,325 metres. Crossing these passes is a challenge for both vehicle and man. The mountain peaks, still snow-capped even in the depths of summer, wide variety of vegetation and the fantastic and craggy landscape turn any journey into a captivating adventure.</desc>
  </programme>
- <programme start="20261226020929 -0400" stop="20261226030749 -0400" channel="realwild.uk">
-  <title lang="uk">Hidden Australia</title>
-  <desc lang="uk">Known for its sun kissed beaches, the 2500 miles between the coasts are made up of a patchwork of contrasting tropical rainforests snow-capped mountains dry woodlands giant wetlands tropical reefs and hostile desert.</desc>
+ <programme start="20261226150323 +0000" stop="20261226155254 +0000" channel="adventureearth.de">
+  <title>Hot Roads</title>
+  <sub-title>The Worlds Most Dangerous Roads - S1 E05</sub-title>
+  <desc>They run through deserts, through ice and snow, deep into the jungle, along the water and over the mountains. The landscapes through which these routes wind are unique and exert their never-ending fascination even on regular travellers. In our documentary “Hot Roads – An Icebound Road” which is part of the five-part film series “Hot Roads” we want to tell the stories that take place along the route itself, of the people who live along it and for whom the road is part and parcel of their personal destiny.</desc>
+ </programme>
+ <programme start="20261226155254 +0000" stop="20261226165334 +0000" channel="adventureearth.de">
+  <title>Model And The Bushmen, The</title>
+  <desc>This is the story of an incredible adventure: a young woman from Norway moves into the wild and joins the last Bushmen hunters in Namibia. Every morning, the women set out to forage and the men sneak into the bush to hunt, carrying little else but homemade bows and arrows as they walk through the wilderness.</desc>
  </programme>
  <programme start="20261226030750 -0400" stop="20261226040814 -0400" channel="realwild.uk">
   <title lang="uk">Mountains</title>
@@ -19925,15 +19938,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title lang="uk">Animal Armoury</sub-title>
   <desc lang="uk">Take a look at various animals fighting styles such as elks, gorillas, Kangaroos and shrimp.</desc>
  </programme>
- <programme start="20261226081248 +0000" stop="20261226090650 +0000" channel="wildplanet.uk">
-  <title>Secret Life of Owls</title>
-  <desc>We all recognize the haunting nighttime hoots of the Great Horned Owl. This powerful predator lives all over the Americas. Yet it's rare to catch a glimpse. The Secret Life of Owls gives us intimate look at this amazing bird of prey and introduces us to some passionate owl experts along the way. We'll meet Robbie, a Great Horned Owl under the care of wildlife cinematographer Neil Rettig and his wife Laura Johnson, a veterinarian who specializes in birds of prey. As the couple train Robbie to fly and hunt, they'll film him using state-of-the-art ultra high definition high-speed cameras, capturing the life of a Great Horned Owl in breathtaking detail. We're on the frontlines with a raptor rehab team as they fight to save a pair of orphaned owlets. To give the orphans a shot at returning to the wild, they enlist the help of a feathered foster mom - a rescue owl named Casper. A rare opportunity to observe an owl family in the wild is possible with footage shot using a special infrared filter for night shooting. We'll check in with this owl family in Alberta over several seasons, following a trio of owlets as they grow from helpless 2 week olds to young adults about to strike out on the</desc>
- </programme>
- <programme start="20261226090650 +0000" stop="20261226100322 +0000" channel="wildplanet.uk">
-  <title>Lion</title>
-  <sub-title>Africa's Super Power</sub-title>
-  <desc>The endless plains of East Africa is a paradise for lions. The most social of all cats, lions form prides that are unlike any other animals. Together, they'll hunt, raise their young and defend their territory. With such a close family and plentiful home, the pride welcomes new babies every year. But new children introduces new dangers. The cubs will have to trust their instincts, their mother and the power of the pride if they are to make it to adulthood and take their place on the African plains.</desc>
- </programme>
  <programme start="20261226100322 +0000" stop="20261226105953 +0000" channel="wildplanet.uk">
   <title>Lions Rule</title>
   <desc>On the African plains lions rule. They're not the biggest or fastest animals around, but stealth, teamwork and the strength of the pride means they almost always come out on top.</desc>
@@ -19956,13 +19960,14 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title>The Secret Life Of Owls</sub-title>
   <desc>Owls - with their huge eyes, flat faces and distinctive hoot – they are truly iconic creatures. But how much do we really know about these mysterious nocturnal birds? We're about to find out as we follow the fate of new born baby owls as they grow up and learn to fly.</desc>
  </programme>
- <programme start="20261226075913 +0000" stop="20261226085921 +0000" channel="waterbear.ch">
-  <title>On the Trails of the Glaciers</title>
-  <desc>100 years after the expedition of Duke of the Abruzzi to the Baltoro glacier, a team follow in his footsteps.</desc>
+ <programme start="20261226143536 +0000" stop="20261226152939 +0000" channel="wildplanet.uk">
+  <title>Secret Life of Owls</title>
+  <desc>We all recognize the haunting nighttime hoots of the Great Horned Owl. This powerful predator lives all over the Americas. Yet it's rare to catch a glimpse. The Secret Life of Owls gives us intimate look at this amazing bird of prey and introduces us to some passionate owl experts along the way. We'll meet Robbie, a Great Horned Owl under the care of wildlife cinematographer Neil Rettig and his wife Laura Johnson, a veterinarian who specializes in birds of prey. As the couple train Robbie to fly and hunt, they'll film him using state-of-the-art ultra high definition high-speed cameras, capturing the life of a Great Horned Owl in breathtaking detail. We're on the frontlines with a raptor rehab team as they fight to save a pair of orphaned owlets. To give the orphans a shot at returning to the wild, they enlist the help of a feathered foster mom - a rescue owl named Casper. A rare opportunity to observe an owl family in the wild is possible with footage shot using a special infrared filter for night shooting. We'll check in with this owl family in Alberta over several seasons, following a trio of owlets as they grow from helpless 2 week olds to young adults about to strike out on the</desc>
  </programme>
- <programme start="20261226085921 +0000" stop="20261226095745 +0000" channel="waterbear.ch">
-  <title>On the Trails of the Glaciers</title>
-  <desc>Fabiano Ventura and his team continue to study the effects of climate change on the world's largest glaciers.</desc>
+ <programme start="20261226152939 +0000" stop="20261226162610 +0000" channel="wildplanet.uk">
+  <title>Lion</title>
+  <sub-title>Africa's Super Power</sub-title>
+  <desc>The endless plains of East Africa is a paradise for lions. The most social of all cats, lions form prides that are unlike any other animals. Together, they'll hunt, raise their young and defend their territory. With such a close family and plentiful home, the pride welcomes new babies every year. But new children introduces new dangers. The cubs will have to trust their instincts, their mother and the power of the pride if they are to make it to adulthood and take their place on the African plains.</desc>
  </programme>
  <programme start="20261226095745 +0000" stop="20261226105745 +0000" channel="waterbear.ch">
   <title>On the Trails of the Glaciers</title>
@@ -20003,6 +20008,46 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
  <programme start="20261226141705 +0000" stop="20261226142255 +0000" channel="waterbear.ch">
   <title>The Leap Beneath</title>
   <desc>A lighthearted film about the epic quest of a globular springtail navigating through the soil to find food.</desc>
+ </programme>
+ <programme start="20261226142255 +0000" stop="20261226142854 +0000" channel="waterbear.ch">
+  <title>YARROW: The Virtues of Monochrome</title>
+  <desc>Fine art photographer David Yarrow steps ashore the mind-blowing wildlife scenes of South Georgia.</desc>
+ </programme>
+ <programme start="20261226142854 +0000" stop="20261226143338 +0000" channel="waterbear.ch">
+  <title>It's Not All Black And White</title>
+  <desc>When it comes to fighting against poaching, it's not always the most obvious approaches that have the biggest impact.</desc>
+ </programme>
+ <programme start="20261226143338 +0000" stop="20261226143955 +0000" channel="waterbear.ch">
+  <title>Europe's Secret Eden: Polesia</title>
+  <desc>Olya Kaskevich is dedicated to saving Polesia , Europe's largest wetland wilderness</desc>
+ </programme>
+ <programme start="20261226143955 +0000" stop="20261226144621 +0000" channel="waterbear.ch">
+  <title>Guardianes De La Selva</title>
+  <desc>Short Description</desc>
+ </programme>
+ <programme start="20261226144621 +0000" stop="20261226145259 +0000" channel="waterbear.ch">
+  <title>Penguins in Rehab</title>
+  <desc>On South Africa's Western Cape, some of the remaining populations of Africa's only penguin try to adapt to increasing environmental pressure.</desc>
+ </programme>
+ <programme start="20261226145259 +0000" stop="20261226152539 +0000" channel="waterbear.ch">
+  <title>Frontier Town</title>
+  <desc>By 2054, Fairbourne will be decommissioned due to rising tides. This is a film about the people labelled “the UK's first climate refugees”.</desc>
+ </programme>
+ <programme start="20261226152539 +0000" stop="20261226153251 +0000" channel="waterbear.ch">
+  <title>Underwater Underdogs</title>
+  <desc>Stories of human communities on the front line of climate change are increasingly common but what about wildlife?</desc>
+ </programme>
+ <programme start="20261226153251 +0000" stop="20261226160537 +0000" channel="waterbear.ch">
+  <title>Muga</title>
+  <desc>A river's journey to reclaim life.</desc>
+ </programme>
+ <programme start="20261226160537 +0000" stop="20261226161135 +0000" channel="waterbear.ch">
+  <title>A Forest Worth Fighting For</title>
+  <desc>Tucked away on the border of Poland and Belarus lies an old-growth forest with a unique diversity of fungi, invertebrates and a cradle of the rebirth of European bison.</desc>
+ </programme>
+ <programme start="20261226161135 +0000" stop="20261226164522 +0000" channel="waterbear.ch">
+  <title>Passion People</title>
+  <desc>Mariana Blanco, a Mexican chef, questions how we view our food by telling us about her past and how her life project, a restaurant in Mexico City called Los Loosers, was born.</desc>
  </programme>
  <programme start="20261226054500 +0000" stop="20261226090000 +0000" channel="truecrime.uk">
   <title>Teleshopping</title>
@@ -20148,21 +20193,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title>Teleshopping</title>
   <desc>Innovative, value-for-money products brought directly to you at home. Shop 'til you drop whilst avoiding the hustle and bustle of the High Street.</desc>
  </programme>
- <programme start="20261226072942 +0000" stop="20261226082134 +0000" channel="modernmarvels.uk">
-  <title>Modern Marvels</title>
-  <sub-title>S10 E39</sub-title>
-  <desc>A devastating but enlightening hour--as we delve into engineering failures.</desc>
- </programme>
- <programme start="20261226082134 +0000" stop="20261226091146 +0000" channel="modernmarvels.uk">
-  <title>Modern Marvels</title>
-  <sub-title>S16 E15</sub-title>
-  <desc>Before steel and plastic, wood built America and remains essential in our lives.</desc>
- </programme>
- <programme start="20261226091146 +0000" stop="20261226100320 +0000" channel="modernmarvels.uk">
-  <title>Modern Marvels</title>
-  <sub-title>S14 E10</sub-title>
-  <desc>Explore gadget trends, evolution, future prospects, success factors.</desc>
- </programme>
  <programme start="20261226100320 +0000" stop="20261226105427 +0000" channel="modernmarvels.uk">
   <title>Modern Marvels</title>
   <sub-title>S14 E32</sub-title>
@@ -20187,9 +20217,20 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title>S21 E12</sub-title>
   <desc>Discover Chrome's Marvels: motorcycles, sculptures &amp; more!</desc>
  </programme>
- <programme start="20261226060100 +0000" stop="20261226065800 +0000" channel="worldwartv.uk">
-  <title>Secret Wars Uncovered</title>
-  <desc>In 1989, 20,000 US troops entered Panama to overthrow military dictator Manuel Noriega and around 500 civilians were killed. What prompted the invasion?</desc>
+ <programme start="20261226142516 +0000" stop="20261226151531 +0000" channel="modernmarvels.uk">
+  <title>Modern Marvels</title>
+  <sub-title>S15 E28</sub-title>
+  <desc>Man's best friend--fearless and faithful. Dogs: brave hunters and protectors.</desc>
+ </programme>
+ <programme start="20261226151531 +0000" stop="20261226160955 +0000" channel="modernmarvels.uk">
+  <title>Modern Marvels</title>
+  <sub-title>S2 E29</sub-title>
+  <desc>Designers have competed to build them faster, taller, and steeper.</desc>
+ </programme>
+ <programme start="20261226160955 +0000" stop="20261226170000 +0000" channel="modernmarvels.uk">
+  <title>Modern Marvels</title>
+  <sub-title>S20 E01</sub-title>
+  <desc>Adam's working hard to find out how some toys become valuable collectibles.</desc>
  </programme>
  <programme start="20261226065800 +0000" stop="20261226075500 +0000" channel="worldwartv.uk">
   <title>The Last Hunt For Nazi Gold</title>
@@ -20286,14 +20327,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
  <programme start="20261227045700 +0000" stop="20261227065500 +0000" channel="worldwartv.uk">
   <title>The Last Hunt For Nazi Gold</title>
   <desc>At the Fischerhütte restaurant, owner Albrecht Syen shares tales of past discoveries. On the lake itself, torrential rain and a comical attempt to use a GoPro as an underwater drone highlight the chaotic reality of treasure hunting.</desc>
- </programme>
- <programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="bbcnewschannel.uk">
-  <title>Review 2026: We Remember</title>
-  <desc>4/4. BBC News remembers some of those who have left us this year. [S]</desc>
- </programme>
- <programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="bbcnewschannel.uk">
-  <title>BBC News</title>
-  <desc>The latest news from the BBC. [S]</desc>
  </programme>
  <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="bbcnewschannel.uk">
   <title>The President's Path</title>
@@ -20510,14 +20543,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
  <programme start="20261227060000 +0000" stop="20261227110000 +0000" channel="gbnews.uk">
   <title>New: Christmas Breakfast</title>
   <desc>Wake up with GB News this Christmas with all the festive news.</desc>
- </programme>
- <programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="cnbc.uk">
-  <title>Leaders Playbook</title>
-  <desc>Inside Airbnb: Home-sharing app Airbnb forever changed how we travel.</desc>
- </programme>
- <programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="cnbc.uk">
-  <title>The CNBC Conversation</title>
-  <desc>A show that lets the person talk for themselves and gives audiences a glimpse at the personality behind the public persona.</desc>
  </programme>
  <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="cnbc.uk">
   <title>CNBC Meets</title>
