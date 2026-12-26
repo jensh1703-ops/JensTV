@@ -42,9 +42,6 @@
  <channel id="anixe.de">
   <display-name>ANIXE HD</display-name>
  </channel>
- <channel id="dokusat.de">
-  <display-name>Dokusat</display-name>
- </channel>
  <channel id="kika.de">
   <display-name>KiKA</display-name>
  </channel>
@@ -129,20 +126,8 @@
  <channel id="autentictravel.de">
   <display-name>Autentic Travel (1080p)</display-name>
  </channel>
- <channel id="topgear.uk">
-  <display-name>Top Gear (1080p)</display-name>
- </channel>
- <channel id="thegrahamnortonshow.uk">
-  <display-name>The Graham Norton Show (1080p)</display-name>
- </channel>
- <channel id="pbsamerica.uk">
-  <display-name>PBS America (576p)</display-name>
- </channel>
  <channel id="historyhit.uk">
   <display-name>History Hit (1080p)</display-name>
- </channel>
- <channel id="curiositynow.uk">
-  <display-name>Curiosity NOW EN (1080p)</display-name>
  </channel>
  <channel id="getfactual.us">
   <display-name>Get.factual (720p)</display-name>
@@ -162,15 +147,6 @@
  <channel id="wildplanet.uk">
   <display-name>Wild Planet (1080p)</display-name>
  </channel>
- <channel id="waterbear.ch">
-  <display-name>WaterBear (1080p)</display-name>
- </channel>
- <channel id="truecrime.uk">
-  <display-name>True Crime (1080p)</display-name>
- </channel>
- <channel id="modernmarvels.uk">
-  <display-name>Modern Marvels (720p)</display-name>
- </channel>
  <channel id="worldwartv.uk">
   <display-name>World War TV (1080p)</display-name>
  </channel>
@@ -183,13 +159,6 @@
  <channel id="cnbc.uk">
   <display-name>CNBC UK (1080p)</display-name>
  </channel>
- <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="daserste.de">
-  <title lang="de">Die Sendung mit der Maus Spezial: Marokko-Maus (2/2)</title>
-  <sub-title lang="de">Marokko-Maus (2)</sub-title>
-  <desc lang="de">Die Lach- und Sachgeschichten mit der Maus geben Antworten auf alle Fragen, die Kinder haben.</desc>
-  <category lang="de">Fantasy</category>
-  <category lang="de">Wissen</category>
- </programme>
  <programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="daserste.de">
   <title lang="de">Schneeweißchen und Rosenrot</title>
   <desc lang="de">Nach dem Ende des Dreißigjährigen Krieges versuchen Schneeweißchen, Rosenrot und ihre Mutter, sich mit dem Verkauf von Rosenöl über Wasser zu halten. Um die Not seines Volkes zu lindern, beschließt der König, mit dem Rest des Kronschatzes Korn zu kaufen. Als sein Sohn, Prinz Jakob, diese Nachricht verkündet, lernt er Schneeweißchen kennen - und sie verlieben sich. Ein Zwerg, verwandelt in die Gestalt eines reichen Kaufmanns, führt jedoch Übles im Schilde, denn er will den Kronschatz ergattern.</desc>
@@ -719,11 +688,11 @@
   <category lang="de">Show</category>
   <category lang="de">Unterhaltung</category>
  </programme>
- <programme start="20261226064500 +0000" stop="20261226080000 +0000" channel="zdf.de">
-  <title lang="de">Pippi geht von Bord</title>
-  <desc lang="de">Kapitän Langstrumpf möchte Pippi auf seinem Schiff Hoppetosse mit nach Taka-Tuka-Land nehmen. Pippi kann jedoch ihre traurigen Freunde Tommy und Annika nicht allein zurücklassen und entschließt sich spontan, mit beiden zusammen in der Villa Kunterbunt zu bleiben. Zum Abschied schenkt ihr Kapitän Langstrumpf einen neuen Koffer voll Gold, was nicht unbeobachtet bleibt. Eine neue, aufregende Zeit beginnt für die drei Freunde, in der immer neue Spiele entdeckt werden.</desc>
-  <category lang="de">Kinder</category>
-  <category lang="de">Abenteuer</category>
+ <programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="daserste.de">
+  <title lang="de">ZDF-Mittagsmagazin</title>
+  <desc lang="de">Das Magazin zeigt aktuelle Nachrichten aus Deutschland und der ganzen Welt sowie detaillierte Hintergrundinformationen zu Ereignissen aus Politik, Wirtschaft, Sport und Kultur. Im Anschluss präsentiert der Moderator eine Wettervorhersage.</desc>
+  <category lang="de">Nachrichten</category>
+  <category lang="de">Politik</category>
  </programme>
  <programme start="20261226080000 +0000" stop="20261226094000 +0000" channel="zdf.de">
   <title lang="de">Der Räuber Hotzenplotz</title>
@@ -1186,18 +1155,6 @@
   <category lang="de">Sport</category>
   <category>Sports</category>
  </programme>
- <programme start="20261226063000 +0000" stop="20261226080000 +0000" channel="3sat.de">
-  <title lang="de">Alpenpanorama</title>
-  <desc lang="de">Die Sendung zeigt über zahlreiche Web- und Panoramakameras Livebilder aus der Alpenregion.</desc>
-  <category lang="de">Nachrichten</category>
- </programme>
- <programme start="20261226080000 +0000" stop="20261226081000 +0000" channel="3sat.de">
-  <title lang="de">ZIB</title>
-  <sub-title lang="de">vom 26.12.2026, 09:00 Uhr</sub-title>
-  <desc lang="de">Seit 1955 informiert das österreichische Nachrichtenjournal Zeit im Bild am Vorabend über die aktuellen Geschehnisse und Ereignisse auf der ganzen Welt. Außerdem werden Expertenanalysen und Entwicklungen auf den Finanzmärkten vorgestellt.</desc>
-  <category lang="de">Politik</category>
-  <category lang="de">Nachrichten</category>
- </programme>
  <programme start="20261226081000 +0000" stop="20261226085500 +0000" channel="3sat.de">
   <title lang="de">Der Gugelhupf - König der Kuchen</title>
   <desc lang="de">Anita Lackenberger verführt zum Naschen von unterschiedlichen Variationen des Gugelhupf, der Mehlspeise, die traditionell als Krönung jeder Kaffeepause gilt, und bietet vielfältige kulturgeschichtliche Hintergrund-Informationen.</desc>
@@ -1608,12 +1565,11 @@
   <desc lang="de">Nat Bumppo und sein Freund Chingachgook sind sesshaft geworden und leben von der Jagd. Dabei verstoßen sie gegen das Jagdgesetz. Das bringt Ärger mit sich. Der Sheriff hat Nat beobachtet und ihn gegen heftigen Widerstand verhaftet. Nat muss ins Gefängnis. Chingachgook befreit ihn nachts, und zusammen ziehen sie weiter. Als sie unterwegs Rast machen, können sie ein Mädchen vor der Verfolgung durch die Sioux retten.</desc>
   <category lang="de">Abenteuer</category>
  </programme>
- <programme start="20261226070500 +0000" stop="20261226080000 +0000" channel="arte.de">
-  <title lang="de">GEO-Reportage</title>
-  <sub-title lang="de">Rooibos, der rote Tee Südafrikas</sub-title>
-  <desc lang="de">Die Provinz Westkap in Südafrika ist eine Landschaft voller Schönheit und Zauber. Majestätisch erheben sich dort die Zederberge, zu deren Füßen eine kleine Stadt liegt, die aus einer längst vergangenen Zeit zu stammen scheint: Wupperthal.</desc>
-  <category lang="de">Dokumentation</category>
-  <category lang="de">Natur und Tiere</category>
+ <programme start="20261229105500 +0000" stop="20261229123000 +0000" channel="3sat.de">
+  <title lang="de">Lederstrumpf (4/4)</title>
+  <sub-title lang="de">Die Prärie</sub-title>
+  <desc lang="de">Nach Jahren wehren sich die Indianer kaum noch gegen die Weißen. Doch die Lage ist angespannt. Nur ungern führen Chingachgook und Nat deshalb einen Siedlertreck nach Westen. Zum Treck gehören auch die Bushs, deren Söhne an einem Überfall auf ein Waffenmagazin beteiligt waren. Sie bereiten den Scouts viel Ärger.</desc>
+  <category lang="de">Abenteuer</category>
  </programme>
  <programme start="20261226080000 +0000" stop="20261226085500 +0000" channel="arte.de">
   <title lang="de">360° Reportage</title>
@@ -2060,10 +2016,19 @@
   <desc lang="de">Die Vielfalt Europas wird erkundet und es wird ein Blick auf das alltägliche Leben und die unterschiedlichen Erfahrungen der Europäerinnen und Europäer geworfen. Gezeigt werden die kulturellen, sozialen und politischen Facetten des Kontinents.</desc>
   <category lang="de">Dokumentation</category>
  </programme>
- <programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="df1.de">
-  <title lang="de">Genius</title>
-  <desc lang="de">Entdecken Sie geniale Produkte, die Ihren Alltag erleichtern! Genius Shopping bietet innovative Lösungen, die Ihr Leben verbessern - von praktischen Haushaltshelfern bis zu Lifestyle-Produkten.</desc>
-  <category lang="de">Lifestyle</category>
+ <programme start="20261229105500 +0000" stop="20261229112500 +0000" channel="arte.de">
+  <title lang="de">Küchen der Welt</title>
+  <sub-title lang="de">Baskenland: Ttoro</sub-title>
+  <desc lang="de">Die Fischer von Ciboure und Saint-Jean-de-Luz kochen Ttoro jeweils mit dem Fang des Tages. Alara Bordier begleitet Küchenchef Michel Niquet auf einer Rundfahrt durch die Bucht. In einem alten Wirtshaus probiert sie dann die so beliebte Fischsuppe.</desc>
+  <category lang="de">Kochen</category>
+  <category lang="de">Reisen</category>
+ </programme>
+ <programme start="20261229112500 +0000" stop="20261229121000 +0000" channel="arte.de">
+  <title lang="de">Stadt Land Kunst</title>
+  <sub-title lang="de">Margaret Meads Papua-Neuguinea / Toulouse / Deutschland</sub-title>
+  <desc lang="de">Unter anderem werden die folgenden Themen beleuchtet: "Margaret Mead, auf der Suche nach den Papua-Frauen.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Reisen</category>
  </programme>
  <programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="df1.de">
   <title lang="de">Wetterpanorama</title>
@@ -2493,11 +2458,19 @@
   <desc lang="de">Entdecken Sie geniale Produkte, die Ihren Alltag erleichtern! Genius Shopping bietet innovative Lösungen, die Ihr Leben verbessern - von praktischen Haushaltshelfern bis zu Lifestyle-Produkten.</desc>
   <category lang="de">Lifestyle</category>
  </programme>
- <programme start="20261226071500 +0000" stop="20261226083000 +0000" channel="ard-alpha.de">
-  <title lang="de">Panoramabilder</title>
-  <desc lang="de">Gezeigt werden schöne Panoramabilder von der Region München und der Umgebung.</desc>
-  <category lang="de">Natur und Tiere</category>
-  <category lang="de">Unterhaltung</category>
+ <programme start="20261229110000 +0000" stop="20261229113000 +0000" channel="df1.de">
+  <title lang="de">Die besten Köche der Welt - Zu Gast im Ikarus</title>
+  <sub-title lang="de">Hans Neuner</sub-title>
+  <desc lang="de">Inspirieren lässt sich Hans Neuner überall, Stillstand kommt für ihn nicht in Frage. Sein Credo "Der Gast muss immer wieder überrascht werden.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Kochen</category>
+ </programme>
+ <programme start="20261229113000 +0000" stop="20261229120000 +0000" channel="df1.de">
+  <title lang="de">Die besten Köche der Welt - Zu Gast im Ikarus</title>
+  <sub-title lang="de">Hans Neuner</sub-title>
+  <desc lang="de">Sein Motto steht tätowiert auf seiner Brust: Cook and Roll. Der Tiroler Hans Neuner hat es an der portugiesischen Algarve zum Sternekoch gebracht. Das Restaurant Ocean wurde bereits zweimal hintereinander mit zwei Sternen ausgezeichnet.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Kochen</category>
  </programme>
  <programme start="20261226083000 +0000" stop="20261226090000 +0000" channel="ard-alpha.de">
   <title lang="de">Gaming ohne Grenzen? fragt Gina Rühl</title>
@@ -3375,12 +3348,26 @@
   <category lang="de">Dokumentation</category>
   <category lang="de">Reisen</category>
  </programme>
- <programme start="20261226070000 +0000" stop="20261226075000 +0000" channel="one.de">
-  <title lang="de">Die Kanzlei (S03/E10)</title>
-  <sub-title lang="de">Bumerang</sub-title>
-  <desc lang="de">Isas Exmann Robert wird vorgeworfen, Bilder seines Lehrmeisters, einem berühmten Maler, nach dessen Tod gefälscht und verkauft zu haben. Robert beteuert seine Unschuld. Isa und Markus spüren, dass er ihnen nicht die ganze Wahrheit sagt.</desc>
-  <category lang="de">Krimi</category>
-  <category lang="de">Drama</category>
+ <programme start="20261229104500 +0000" stop="20261229110000 +0000" channel="ard-alpha.de">
+  <title lang="de">Der Mond (2/5)</title>
+  <sub-title lang="de">Der neue Blick auf den Mond</sub-title>
+  <desc lang="de">Die Erkenntnis, dass nicht die von uns Menschen bevölkerte Erde, sondern die Sonne der Mittelpunkt der Planetenbahnen ist, war erst durch eine technische Entwicklung möglich: 1609 hat Galileo Galilei das erste Teleskop gebaut.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261229110000 +0000" stop="20261229113000 +0000" channel="ard-alpha.de">
+  <title lang="de">Handwerkskunst</title>
+  <sub-title lang="de">Wie man eine Trockenmauer baut</sub-title>
+  <desc lang="de">Jochen Thomann und sein Team bauen Trockenmauern und das ganz ohne Mörtel. Dieses Handwerk ist steinalt und "nur" die Landschaftsgärtner beherrschen diese Kunst. In Oberndorf am Neckar terrassieren sie den Hanggarten von Familie Martin.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Ratgeber</category>
+ </programme>
+ <programme start="20261229113000 +0000" stop="20261229120000 +0000" channel="ard-alpha.de">
+  <title lang="de">Handwerkskunst</title>
+  <sub-title lang="de">Wie man mit Stuck arbeitet</sub-title>
+  <desc lang="de">Der Stuckateur Uwe Marko und sein Team gestalten mit verschiedenen Techniken eine riesige Fassade im Europapark. Dabei wird der Stuck mit Schablonen gezogen, von Hand gedreht oder von einer Stuckbildhauerin kunstvoll geformt.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Ratgeber</category>
  </programme>
  <programme start="20261226075000 +0000" stop="20261226084000 +0000" channel="one.de">
   <title lang="de">Die Heiland - Wir sind Anwalt (S03/E07)</title>
@@ -3895,11 +3882,18 @@
   <category lang="de">Soap</category>
   <category lang="de">Drama</category>
  </programme>
- <programme start="20261226073500 +0000" stop="20261226082500 +0000" channel="zdf_neo.de">
-  <title lang="de">Patrik Pacard</title>
-  <sub-title lang="de">Folge 6</sub-title>
-  <desc lang="de">Charkow übt auf die Widerstandsgruppe Druck aus. Da der Einfluss der Großmächte auf Alis Land gering ist, soll die Untergrundorganisation Patrick, Giovanna und die Formel zurückbringen. Harvey traut Charkow nicht. Er schickt Patricks Vater nach Arabien. Erneut ist der eigensüchtige Kampf der Großmächte um die Formel entflammt. Peter Packard kämpft nur um das Augenlicht seines Sohnes. In einer dramatischen Flucht erreichen Vater und Sohn München.</desc>
-  <category lang="de">Abenteuer</category>
+ <programme start="20261229104500 +0000" stop="20261229113500 +0000" channel="one.de">
+  <title lang="de">Rote Rosen (2066)</title>
+  <sub-title lang="de">Folge 2066</sub-title>
+  <desc lang="de">Nora gerät zusehends unter Druck. In ihrer Hilflosigkeit gesteht sie Carla ihr letztes großes Geheimnis. Analena zieht zu Gunter, und die beiden genießen ihre Zweisamkeit. Aber sie ist durch den Luxus verwirrt, und dass sie nicht mehr selbst bedient, sondern bedient wird. Zudem wird Gunter von Carla darauf gestoßen, dass sich die von ihm genossene Unkompliziertheit darin begründet, dass Analena bald abreist.</desc>
+  <category lang="de">Soap</category>
+  <category lang="de">Drama</category>
+ </programme>
+ <programme start="20261229113500 +0000" stop="20261229122000 +0000" channel="one.de">
+  <title lang="de">The Hardacres (S02/E01)</title>
+  <sub-title lang="de">Folge 1: The Hardacres</sub-title>
+  <desc lang="de">Um der Rezession zu begegnen, beschließt Sam, das Unternehmen auszubauen und Joe eine zentrale Position zu übertragen. Mary fühlt sich inspiriert, Kurse zur Erwachsenenbildung ins Leben zu rufen.</desc>
+  <category lang="de">Drama</category>
  </programme>
  <programme start="20261226082500 +0000" stop="20261226091000 +0000" channel="zdf_neo.de">
   <title lang="de">Ich heirate eine Familie . . .</title>
@@ -4279,12 +4273,19 @@
   <category lang="de">Geschichte</category>
   <category lang="de">Comedy</category>
  </programme>
- <programme start="20261226072000 +0000" stop="20261226080500 +0000" channel="zdfinfo.de">
-  <title lang="de">Terra X</title>
-  <sub-title lang="de">Unter Dinos - Geheimnisse der Urzeit - Das Waisenkind</sub-title>
-  <desc lang="de">Unter Dinos ist Clover, ein junges Triceratops-Mädchen. Auf sich alleine gestellt trotzt es vor 66 Millionen Jahren allerhand Gefahren. Der Paläontologe Eric Lund und sein Team finden Clovers Überreste in der Wildnis von Montana.</desc>
-  <category lang="de">Dokumentation</category>
+ <programme start="20261229110000 +0000" stop="20261229112000 +0000" channel="zdf_neo.de">
+  <title lang="de">Sketch History</title>
+  <sub-title lang="de">Folge 15</sub-title>
+  <desc lang="de">Wie sind die von der Geschichtsschreibung verzerrten Ereignisse wirklich abgelaufen? Wir sehen Enthüllungen rund um die Keilschrift der Pharaonen, TV-Perlen aus der DDR und vieles mehr – und natürlich weitere cholerische Vorfahren Klaus Kinskis.</desc>
   <category lang="de">Geschichte</category>
+  <category lang="de">Comedy</category>
+ </programme>
+ <programme start="20261229112000 +0000" stop="20261229114500 +0000" channel="zdf_neo.de">
+  <title lang="de">Sketch History</title>
+  <sub-title lang="de">Folge 15</sub-title>
+  <desc lang="de">Wie sind die von der Geschichtsschreibung verzerrten Ereignisse wirklich abgelaufen? Wir sehen Enthüllungen rund um die Keilschrift der Pharaonen, TV-Perlen aus der DDR und vieles mehr – und natürlich weitere cholerische Vorfahren Klaus Kinskis.</desc>
+  <category lang="de">Geschichte</category>
+  <category lang="de">Comedy</category>
  </programme>
  <programme start="20261226080500 +0000" stop="20261226085000 +0000" channel="zdfinfo.de">
   <title lang="de">Terra X</title>
@@ -4958,10 +4959,10 @@
   <sub-title lang="de">Der Bürgerkrieg</sub-title>
   <desc lang="de">Großbritannien 2026 1642 führt König Charles I. England in einen blutigen Bürgerkrieg - ein Konflikt um Macht, Religion und Autorität, der auf dem Schafott endet. Wer war der Monarch, und was führte zu seinem Fall? Charles I. sieht sich als Herrscher von Gottes Gnaden - kompromisslos und überzeugt von seiner Autorität. Sein Machtanspruch stößt auf Widerstand im Parlament. Die Folge: ein erbitterter Konflikt, der England spaltet und Staat und Kirche erschüttert. HD-Produktion.</desc>
  </programme>
- <programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="weltderwunder.de">
-  <title lang="de">Welt der Wunder Classics</title>
-  <desc lang="de">Diverse Themen aus vergangenen Beiträgen und Reportagen werden noch einmal gesendet. Dabei wird gezeigt, wie sich unser Wissen und der Blick auf die Welt im Laufe der Zeit verändert haben. So wird deutlich, was unsere Gegenwart geprägt hat.</desc>
-  <category lang="de">Dokumentation</category>
+ <programme start="20261229105500 +0000" stop="20261229114000 +0000" channel="zdfinfo.de">
+  <title lang="de">Charles I. - Machtkampf in England</title>
+  <sub-title lang="de">Der Aufstieg Cromwells</sub-title>
+  <desc lang="de">Großbritannien 2026 Als Charles ?I. am 30.?Januar 1649 hingerichtet wird, endet nicht nur seine Herrschaft - es beginnt eine neue politische Ära. Wie stabil ist sie, und welche Rolle spielt Oliver Cromwell? Oliver Cromwell kämpft im Englischen Bürgerkrieg auf Seiten der Parlamentarier für die Absetzung des Königs. Schnell steigt er auf und wird zur prägenden Figur der Revolution. Manche halten ihn für die treibende Kraft hinter dem Todesurteil gegen Charles I. HD-Produktion.</desc>
  </programme>
  <programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="weltderwunder.de">
   <title lang="de">Welt der Wunder Classics</title>
@@ -5363,17 +5364,10 @@
   <category lang="de">Dokumentation</category>
   <category lang="de">Wissen</category>
  </programme>
- <programme start="20261226071500 +0000" stop="20261226074500 +0000" channel="phoenix.de">
-  <title lang="de">Terra X History: Die Queen</title>
-  <sub-title lang="de">Die Queen - Erinnerungen an eine Jahrhundertkönigin</sub-title>
-  <desc lang="de">Am 8. September 2022 stirbt Queen Elizabeth II., mit ihrem Tod geht eine Ära zu Ende. Die Dokumentation erinnert an die wichtigsten Stationen im Leben der Jahrhundertkönigin. Bis heute ist das Interesse an ihrer Person ungebrochen.</desc>
-  <category lang="de">Geschichte</category>
-  <category lang="de">Dokumentation</category>
- </programme>
- <programme start="20261226074500 +0000" stop="20261226080000 +0000" channel="phoenix.de">
-  <title lang="de">mein ausland</title>
-  <desc lang="de">Bis heute ist London Spionage-Hauptstadt, wo immer wieder Kunstschaffende und Aktivisten ins Fadenkreuz dunkler Mächte geraten. Was für die einen spannende Unterhaltung im Kino ist, ist für die anderen allerdings gefährliche Realität.</desc>
-  <category lang="de">Dokumentation</category>
+ <programme start="20261229110000 +0000" stop="20261229120000 +0000" channel="weltderwunder.de">
+  <title lang="de">GeistReich</title>
+  <desc lang="de">In dieser Serie geht es um die edle Welt der Liköre, Spirituosen, Biere und Weine.</desc>
+  <category lang="de">Kochen</category>
  </programme>
  <programme start="20261226080000 +0000" stop="20261226084500 +0000" channel="phoenix.de">
   <title lang="de">Die Prärie</title>
@@ -6047,6 +6041,14 @@
   <category lang="de">Dokumentation</category>
   <category lang="de">Geschichte</category>
  </programme>
+ <programme start="20261229111500 +0000" stop="20261229114500 +0000" channel="phoenix.de">
+  <title lang="de">Being Katarina Witt - DDR Diamant (1/5)</title>
+  <sub-title lang="de">DDR-Diamant</sub-title>
+  <desc lang="de">Als Katarina Witt als Mädchen von Eiskunstlauf-Trainerin Jutta Müller entdeckt wird, ist die Kindheit vorbei: Hartes Training ist angesagt, damit aus dem Talent ein Star des Regimes wird. Schon mit 18 Jahren steht sie auf der größtmöglichen Bühne.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Sport</category>
+  <category>Sports</category>
+ </programme>
  <programme start="20261226070000 +0000" stop="20261226130000 +0000" channel="tagesschau24.de">
   <title lang="de">Ausstrahlung von tagesschau24 endet</title>
   <desc lang="de">Im Zuge des Reformstaatsvertrags endet tagesschau24 zum Jahresende. Live-Angebote der tagesschau gibt es künftig auf tagesschau.de, in der tagesschau-App, in der ARD Mediathek, auf YouTube und bei phoenix. Mehr Infos: tagesschau.de/live.</desc>
@@ -6110,16 +6112,6 @@
  <programme start="20261229070000 +0000" stop="20261229130000 +0000" channel="tagesschau24.de">
   <title lang="de">Ausstrahlung von tagesschau24 endet</title>
   <desc lang="de">Im Zuge des Reformstaatsvertrags endet tagesschau24 zum Jahresende. Live-Angebote der tagesschau gibt es künftig auf tagesschau.de, in der tagesschau-App, in der ARD Mediathek, auf YouTube und bei phoenix. Mehr Infos: tagesschau.de/live.</desc>
- </programme>
- <programme start="20261226073500 +0000" stop="20261226080000 +0000" channel="welt.de">
-  <title lang="de">Die Welt am Morgen</title>
-  <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
-  <category lang="de">Nachrichten</category>
- </programme>
- <programme start="20261226080000 +0000" stop="20261226083000 +0000" channel="welt.de">
-  <title lang="de">WELT Newsroom</title>
-  <desc lang="de">Die Sendung berichtet über die tagesaktuellen News aus Politik und Gesellschaft.</desc>
-  <category lang="de">Nachrichten</category>
  </programme>
  <programme start="20261226083000 +0000" stop="20261226090000 +0000" channel="welt.de">
   <title lang="de">WELT Newsroom</title>
@@ -7035,15 +7027,39 @@
   <desc lang="de">Die Sendung berichtet über die tagesaktuellen News aus Politik und Gesellschaft.</desc>
   <category lang="de">Nachrichten</category>
  </programme>
- <programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="anixe.de">
-  <title lang="de">Infomercial</title>
-  <desc lang="de">Infomercial. Bestellen Sie das Produkt Ihrer Wahl bequem per Telefon, Fax, Onlineshop oder E-Mail. (Senderinfo).</desc>
+ <programme start="20261229104500 +0000" stop="20261229105000 +0000" channel="welt.de">
+  <title lang="de">WELT Newsroom</title>
+  <desc lang="de">Die Sendung berichtet über die tagesaktuellen News aus Politik und Gesellschaft.</desc>
   <category lang="de">Nachrichten</category>
  </programme>
- <programme start="20261226080000 +0000" stop="20261226083000 +0000" channel="anixe.de">
-  <title lang="de">Reppa Münzengalerie</title>
-  <desc lang="de">Als Hobby der Könige gilt Münzensammeln schon seit Jahrhunderten. Der Reiz, seltene, schöne und kostbare Münzen zu besitzen, ist bis heute ungebrochen. In der Münzengalerie Reppa stellen Ihnen unsere Münzexperten herausragende Münzausgaben vor: von historischen Originalen mit zertifizierter Echtheit bis zu brandaktuellen Ausgaben, die durch innovative Prägetechniken oder spektakuläre Veredelungen glänzen. (Senderinfo).</desc>
+ <programme start="20261229105000 +0000" stop="20261229110000 +0000" channel="welt.de">
+  <title lang="de">Börsenflash</title>
+  <desc lang="de">Täglich gibt Dietmar Deffner bei Börsenflash einen kurzen Überblick über die Dax-Werte.</desc>
+  <category lang="de">Nachrichten</category>
+ </programme>
+ <programme start="20261229110000 +0000" stop="20261229111500 +0000" channel="welt.de">
+  <title lang="de">Die Welt am Mittag</title>
+  <desc lang="de">Ab 12 Uhr gibt es in der Sendung eine erste Zusammenfassung des aktuellen Geschehens des Tages und zeigt verschiedene Interviews zu den Top-Themen. Außerdem wirft sie einen kritischen Blick auf die Entwicklungen an den Börsen.</desc>
+  <category lang="de">Nachrichten</category>
+  <category lang="de">Reportage</category>
+ </programme>
+ <programme start="20261229111500 +0000" stop="20261229112000 +0000" channel="welt.de">
+  <title lang="de">Die Welt am Mittag</title>
+  <desc lang="de">Ab 12 Uhr gibt es in der Sendung eine erste Zusammenfassung des aktuellen Geschehens des Tages und zeigt verschiedene Interviews zu den Top-Themen. Außerdem wirft sie einen kritischen Blick auf die Entwicklungen an den Börsen.</desc>
+  <category lang="de">Nachrichten</category>
+  <category lang="de">Reportage</category>
+ </programme>
+ <programme start="20261229112000 +0000" stop="20261229113000 +0000" channel="welt.de">
+  <title lang="de">WELT - Meinung am Mittag</title>
+  <desc lang="de">Journalisten und Kolumnisten geben zur Mittagszeit prägnante Kommentare zu aktuellen Themen ab.</desc>
+  <category lang="de">Politik</category>
   <category lang="de">Magazin</category>
+ </programme>
+ <programme start="20261229113000 +0000" stop="20261229114500 +0000" channel="welt.de">
+  <title lang="de">Die Welt am Mittag</title>
+  <desc lang="de">Ab 12 Uhr gibt es in der Sendung eine erste Zusammenfassung des aktuellen Geschehens des Tages und zeigt verschiedene Interviews zu den Top-Themen. Außerdem wirft sie einen kritischen Blick auf die Entwicklungen an den Börsen.</desc>
+  <category lang="de">Nachrichten</category>
+  <category lang="de">Reportage</category>
  </programme>
  <programme start="20261226083000 +0000" stop="20261226085500 +0000" channel="anixe.de">
   <title lang="de">VIP Trip</title>
@@ -7589,244 +7605,6 @@
   <title lang="de">Anixe Doku – Nachtprogramm</title>
   <desc lang="de">Das Anixe Doku- Nachtprogramm. Das Beste zu den Themen Technik, Reisen und Kulinarik. Ein wunderbarer Mix aus unseren beliebtesten Dokumentationen. (Senderinfo).</desc>
   <category lang="de">Dokumentationsreihe</category>
- </programme>
- <programme start="20261226050000 +0000" stop="20261226151500 +0000" channel="dokusat.de">
-  <title lang="de">Teleshopping</title>
- </programme>
- <programme start="20261226151500 +0000" stop="20261226161500 +0000" channel="dokusat.de">
-  <title lang="de">Windstärke 8 – Windstärke 8 - E01 - Aufbruch</title>
-  <sub-title lang="de">Folge 1</sub-title>
-  <desc lang="de">Nach 70 Tagen stürmischer Reise lief das stolze Schiff, die Fridtjof Nansen alias „Bremen“, schließlich unter vollen Segeln an der Freiheitsstatue vorbei in die Bucht von Manhattan ein und machte vor der Skyline aus Glas und Stahl fest. Für Besatzung und Passagiere war das Filmprojekt eine große Herausforderung und ein Erlebnis, bei dem viele an ihre körperlichen und seelischen Grenzen gestoßen sind.</desc>
- </programme>
- <programme start="20261226161500 +0000" stop="20261226171500 +0000" channel="dokusat.de">
-  <title lang="de">Windstärke 8 – Windstärke 8 - E02 - Zuflucht</title>
-  <sub-title lang="de">Folge 2</sub-title>
-  <desc lang="de">Nach 70 Tagen stürmischer Reise lief das stolze Schiff, die Fridtjof Nansen alias „Bremen“, schließlich unter vollen Segeln an der Freiheitsstatue vorbei in die Bucht von Manhattan ein und machte vor der Skyline aus Glas und Stahl fest. Für Besatzung und Passagiere war das Filmprojekt eine große Herausforderung und ein Erlebnis, bei dem viele an ihre körperlichen und seelischen Grenzen gestoßen sind.</desc>
- </programme>
- <programme start="20261226171500 +0000" stop="20261226173000 +0000" channel="dokusat.de">
-  <title lang="de">Tiere vor der Kamera – Mit den Singschwänen nach Island</title>
-  <desc lang="de">Ernst Arendt und Hans Schweiger verfolgten die Singschwäne von Deutschland bis nach Island, wo sie im Frühling ihre Brutsaison verbringen. Die raue und urige Natur der Sageninsel bildet eine passende Kulisse für ihren eleganten Anblick. Während eines Sommers begleiteten die Tierfilmer die Schwäne an einem abgelegenen See in der Tundra, dokumentierten ihr Brüten und das Aufziehen der Jungen. Ihre Bilder zeugen von ästhetischer Schönheit.</desc>
- </programme>
- <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="dokusat.de">
-  <title lang="de">Münzengalerie Reppa</title>
- </programme>
- <programme start="20261226180000 +0000" stop="20261226184000 +0000" channel="dokusat.de">
-  <title lang="de">Windstärke 8 – Windstärke 8 - E03 - Streit</title>
-  <sub-title lang="de">Folge 3</sub-title>
-  <desc lang="de">Nach 70 Tagen stürmischer Reise lief das stolze Schiff, die Fridtjof Nansen alias „Bremen“, schließlich unter vollen Segeln an der Freiheitsstatue vorbei in die Bucht von Manhattan ein und machte vor der Skyline aus Glas und Stahl fest. Für Besatzung und Passagiere war das Filmprojekt eine große Herausforderung und ein Erlebnis, bei dem viele an ihre körperlichen und seelischen Grenzen gestoßen sind.</desc>
- </programme>
- <programme start="20261226184000 +0000" stop="20261226191500 +0000" channel="dokusat.de">
-  <title lang="de">Teleshopping</title>
- </programme>
- <programme start="20261226191500 +0000" stop="20261226194500 +0000" channel="dokusat.de">
-  <title lang="de">Münzengalerie Reppa</title>
- </programme>
- <programme start="20261226194500 +0000" stop="20261226203000 +0000" channel="dokusat.de">
-  <title lang="de">Windstärke 8 – Windstärke 8 - E04 - Heimweh</title>
-  <sub-title lang="de">Folge 4</sub-title>
-  <desc lang="de">Nach 70 Tagen stürmischer Reise lief das stolze Schiff, die Fridtjof Nansen alias „Bremen“, schließlich unter vollen Segeln an der Freiheitsstatue vorbei in die Bucht von Manhattan ein und machte vor der Skyline aus Glas und Stahl fest. Für Besatzung und Passagiere war das Filmprojekt eine große Herausforderung und ein Erlebnis, bei dem viele an ihre körperlichen und seelischen Grenzen gestoßen sind.</desc>
- </programme>
- <programme start="20261226203000 +0000" stop="20261226210500 +0000" channel="dokusat.de">
-  <title lang="de">Münzengalerie Reppa</title>
- </programme>
- <programme start="20261226210500 +0000" stop="20261226221000 +0000" channel="dokusat.de">
-  <title lang="de">Teleshopping</title>
- </programme>
- <programme start="20261226221000 +0000" stop="20261226222000 +0000" channel="dokusat.de">
-  <title lang="de">Tiere vor der Kamera – Mit den Singschwänen nach Island</title>
-  <desc lang="de">Ernst Arendt und Hans Schweiger verfolgten die Singschwäne von Deutschland bis nach Island, wo sie im Frühling ihre Brutsaison verbringen. Die raue und urige Natur der Sageninsel bildet eine passende Kulisse für ihren eleganten Anblick. Während eines Sommers begleiteten die Tierfilmer die Schwäne an einem abgelegenen See in der Tundra, dokumentierten ihr Brüten und das Aufziehen der Jungen. Ihre Bilder zeugen von ästhetischer Schönheit.</desc>
- </programme>
- <programme start="20261226222000 +0000" stop="20261226231500 +0000" channel="dokusat.de">
-  <title lang="de">Windstärke 8 – Windstärke 8 - E05 - Hoffnung</title>
-  <sub-title lang="de">Folge 5</sub-title>
-  <desc lang="de">Nach 70 Tagen stürmischer Reise lief das stolze Schiff, die Fridtjof Nansen alias „Bremen“, schließlich unter vollen Segeln an der Freiheitsstatue vorbei in die Bucht von Manhattan ein und machte vor der Skyline aus Glas und Stahl fest. Für Besatzung und Passagiere war das Filmprojekt eine große Herausforderung und ein Erlebnis, bei dem viele an ihre körperlichen und seelischen Grenzen gestoßen sind.</desc>
- </programme>
- <programme start="20261226231500 +0000" stop="20261227001500 +0000" channel="dokusat.de">
-  <title lang="de">Windstärke 8 – Windstärke 8 - E06 - Ankunft</title>
-  <sub-title lang="de">Folge 6</sub-title>
-  <desc lang="de">Nach 70 Tagen stürmischer Reise lief das stolze Schiff, die Fridtjof Nansen alias „Bremen“, schließlich unter vollen Segeln an der Freiheitsstatue vorbei in die Bucht von Manhattan ein und machte vor der Skyline aus Glas und Stahl fest. Für Besatzung und Passagiere war das Filmprojekt eine große Herausforderung und ein Erlebnis, bei dem viele an ihre körperlichen und seelischen Grenzen gestoßen sind.</desc>
- </programme>
- <programme start="20261227001500 +0000" stop="20261227004000 +0000" channel="dokusat.de">
-  <title lang="de">Windstärke 8 – Das unvergessene Abenteuer</title>
-  <desc lang="de">Es war ein historisches Abenteuer: 36 Menschen reisten 2005 auf einem historischen Dreimaster von Bremerhaven nach New York City. Während der Überfahrt herrschten Bedingungen wie im Jahre 1855: ungewohnte Mahlzeiten, kein Strom, kein fließendes Wasser.</desc>
- </programme>
- <programme start="20261227004000 +0000" stop="20261227014000 +0000" channel="dokusat.de">
-  <title lang="de">Irischer Kompass – E01 Einsamer Norden</title>
-  <desc lang="de">Von der idyllischen Insel Arranmore zu steilen Brandungspfeilern vor der Küste im Atlantik, über weitläufige Sandstrände bis hin zu Moor- und Grasland: Irlands Norden bietet eine besonders abwechslungsreiche Naturkulisse. Aufgrund der kühlen Wetterlange häufig vom Tourismus ausgespart. Während der Nordwesten der Insel Teil der Republik Irlands ist, gehört der Nordosten zu Großbritannien. Besiedelt ist Irlands geteilter Norden überwiegend an der Küste.</desc>
- </programme>
- <programme start="20261227014000 +0000" stop="20261227024000 +0000" channel="dokusat.de">
-  <title lang="de">Irischer Kompass – E02 Rauer Westen</title>
-  <desc lang="de">Irlands rauer Westen wurde vom Rückgang der letzten Eiszeit-Gletscher geprägt. Die „Burren“-Region war einst ein Korallenriff und ist heute ein einzigartiger Naturraum. Dort wird mit nachhaltiger Viehzucht die natürliche Artenvielfalt erhalten. Ebenso zu Wasser: In der Region Connemara gewinnen Forscher Wissen über das maritime Leben und stellen zerstörte Unterwasserkulturen wieder her.</desc>
- </programme>
- <programme start="20261227024000 +0000" stop="20261227033500 +0000" channel="dokusat.de">
-  <title lang="de">Irischer Kompass – E03 Grüner Süden</title>
-  <desc lang="de">Der Süden Irlands kommt mit seiner mystischen, grünen Landschaft und verträumten Seen dem Klischeebild der „Grünen Insel“ am nächsten. Das macht die Region, wo mehrere bergige Halbinseln in den Atlantik ragen, zur beliebtesten Urlaubsregion des Landes. Der irische Südwesten beherbergt auch verschiedenste Tierarten wie Wild, Bienen, Schafe, Finnwale und Riesenhaie. Das Mikroklima ermöglicht auf natürliche Weise eine Art gemäßigten Regenwald von hohem ökologischem Wert.</desc>
- </programme>
- <programme start="20261227033500 +0000" stop="20261227044000 +0000" channel="dokusat.de">
-  <title lang="de">Irischer Kompass – E04 Blühender Osten</title>
-  <desc lang="de">Der östliche Teil der Insel ist ein Zentrum der Kultur, aber auch der Geschichte. Hier trifft das alte und neue Irland zusammen: zum einen die moderne Hauptstadt Dublin, eine IT- und Wirtschaftsmetropole. Daneben Newgrage und Knowth, riesigen keltischen Hügelgräbern aus prähistorischen Zeiten. Die uralte Geschichte mit ihren verschiedenen Einflüssen ist im Ostern der irischen Insel allgegenwärtig. Dort, wo das alte und das moderne Irland aufeinanderprallen, entsteht ein neuer Zeitgeist.</desc>
- </programme>
- <programme start="20261227044000 +0000" stop="20261227050000 +0000" channel="dokusat.de">
-  <title lang="de">Tiere vor der Kamera – Eiderenten auf Island</title>
-  <desc lang="de">Arendt und Schweiger erkunden die Herkunft von Eiderdaunen auf Island, wo Eiderenten ihre Brustdaunen für Nester verwenden. Isländische Bauern schützen und pflegen die Enten, um nach der Brutzeit die kostbaren Daunen zu sammeln. Der Film bietet eindrucksvolle Einblicke in Islands Natur und das Leben der Eiderenten, sowie die Arbeit von Arendt/Schweiger.</desc>
- </programme>
- <programme start="20261227050000 +0000" stop="20261227151500 +0000" channel="dokusat.de">
-  <title lang="de">Teleshopping</title>
- </programme>
- <programme start="20261227151500 +0000" stop="20261227161500 +0000" channel="dokusat.de">
-  <title lang="de">Zwei im Wilden Westen 1 – Im Sattel nach New Mexico</title>
-  <desc lang="de">Mit dem Langstreckenreiter und Überlebensexperten „Hawk“ und der Schauspielerin Marie Bäumer durchqueren wir Amerika auf unberührten Pfaden, von der mexikanischen bis zur kanadischen Grenze, von den Canyons im Südwesten über das gewaltige Gebirgsmassiv der Rocky Mountains bis hinauf zu den Great Plains im Norden. Marie und Hawk durchqueren acht Bundesstaaten und legen 6400 Kilometer zu Pferd zurück, auf der Suche nach dem „Geist des Wilden Westens“.</desc>
- </programme>
- <programme start="20261227161500 +0000" stop="20261227171500 +0000" channel="dokusat.de">
-  <title lang="de">Zwei im Wilden Westen 2 – Im Sattel durch das Monument Valley</title>
-  <desc lang="de">Mit dem Langstreckenreiter und Überlebensexperten „Hawk“ und der Schauspielerin Marie Bäumer durchqueren wir Amerika auf unberührten Pfaden, von der mexikanischen bis zur kanadischen Grenze, von den Canyons im Südwesten über das gewaltige Gebirgsmassiv der Rocky Mountains bis hinauf zu den Great Plains im Norden. Marie und Hawk durchqueren acht Bundesstaaten und legen 6400 Kilometer zu Pferd zurück, auf der Suche nach dem „Geist des Wilden Westens“.</desc>
- </programme>
- <programme start="20261227171500 +0000" stop="20261227172500 +0000" channel="dokusat.de">
-  <title lang="de">Tiere vor der Kamera – Land der Indianer-Büffel</title>
-  <desc lang="de">Ernst Arendt und Hans Schweiger begleiteten die Bisons fünf Monate lang durch die Prärie und dokumentierten ihr Leben mit einzigartigen Bildern. Von der Nahrungssuche im Winter bis zur Geburt eines jungen Bisons und seinen ersten Stunden, vom Spiel der Kälber bis zu ziehenden Herden in grandioser Landschaft - der Film zeigt die Vielfalt des Bisonlebens. Besonders beeindruckend ist die Brunft, inklusive Werbung um die Weiblichkeit und dem Showdown zweier Bullen.</desc>
- </programme>
- <programme start="20261227172500 +0000" stop="20261227175500 +0000" channel="dokusat.de">
-  <title lang="de">Münzengalerie Reppa</title>
- </programme>
- <programme start="20261227175500 +0000" stop="20261227184000 +0000" channel="dokusat.de">
-  <title lang="de">Zwei im Wilden Westen 3 – Im Sattel nach Nebraska</title>
-  <desc lang="de">Mit dem Langstreckenreiter und Überlebensexperten „Hawk“ und der Schauspielerin Marie Bäumer durchqueren wir Amerika auf unberührten Pfaden, von der mexikanischen bis zur kanadischen Grenze, von den Canyons im Südwesten über das gewaltige Gebirgsmassiv der Rocky Mountains bis hinauf zu den Great Plains im Norden. Marie und Hawk durchqueren acht Bundesstaaten und legen 6400 Kilometer zu Pferd zurück, auf der Suche nach dem „Geist des Wilden Westens“.</desc>
- </programme>
- <programme start="20261227184000 +0000" stop="20261227191500 +0000" channel="dokusat.de">
-  <title lang="de">Teleshopping</title>
- </programme>
- <programme start="20261227191500 +0000" stop="20261227194500 +0000" channel="dokusat.de">
-  <title lang="de">Münzengalerie Reppa</title>
- </programme>
- <programme start="20261227194500 +0000" stop="20261227203500 +0000" channel="dokusat.de">
-  <title lang="de">Zwei im Wilden Westen 4 – Im Sattel nach Wyoming</title>
-  <desc lang="de">Mit dem Langstreckenreiter und Überlebensexperten „Hawk“ und der Schauspielerin Marie Bäumer durchqueren wir Amerika auf unberührten Pfaden, von der mexikanischen bis zur kanadischen Grenze, von den Canyons im Südwesten über das gewaltige Gebirgsmassiv der Rocky Mountains bis hinauf zu den Great Plains im Norden. Marie und Hawk durchqueren acht Bundesstaaten und legen 6400 Kilometer zu Pferd zurück, auf der Suche nach dem „Geist des Wilden Westens“.</desc>
- </programme>
- <programme start="20261227203500 +0000" stop="20261227211000 +0000" channel="dokusat.de">
-  <title lang="de">Münzengalerie Reppa</title>
- </programme>
- <programme start="20261227211000 +0000" stop="20261227222000 +0000" channel="dokusat.de">
-  <title lang="de">Teleshopping</title>
- </programme>
- <programme start="20261227222000 +0000" stop="20261227232000 +0000" channel="dokusat.de">
-  <title lang="de">Zwei im Wilden Westen 5 – Im Sattel durch Montana</title>
-  <desc lang="de">Mit dem Langstreckenreiter und Überlebensexperten „Hawk“ und der Schauspielerin Marie Bäumer durchqueren wir Amerika auf unberührten Pfaden, von der mexikanischen bis zur kanadischen Grenze, von den Canyons im Südwesten über das gewaltige Gebirgsmassiv der Rocky Mountains bis hinauf zu den Great Plains im Norden. Marie und Hawk durchqueren acht Bundesstaaten und legen 6400 Kilometer zu Pferd zurück, auf der Suche nach dem „Geist des Wilden Westens“.</desc>
- </programme>
- <programme start="20261227232000 +0000" stop="20261227233000 +0000" channel="dokusat.de">
-  <title lang="de">Tiere vor der Kamera – Land der Indianer-Büffel</title>
-  <desc lang="de">Ernst Arendt und Hans Schweiger begleiteten die Bisons fünf Monate lang durch die Prärie und dokumentierten ihr Leben mit einzigartigen Bildern. Von der Nahrungssuche im Winter bis zur Geburt eines jungen Bisons und seinen ersten Stunden, vom Spiel der Kälber bis zu ziehenden Herden in grandioser Landschaft - der Film zeigt die Vielfalt des Bisonlebens. Besonders beeindruckend ist die Brunft, inklusive Werbung um die Weiblichkeit und dem Showdown zweier Bullen.</desc>
- </programme>
- <programme start="20261227233000 +0000" stop="20261228003000 +0000" channel="dokusat.de">
-  <title lang="de">Golfstrom – Der große Fluss im Meer</title>
-  <desc lang="de">Teil 1 beginnt an der Küste Kubas, im Golf von Mexiko, wo der Golfstrom entsteht. Der Film taucht mit einem U-Boot ein in die Geschichte der Golfstromforschung und erforscht mit Ingenieuren eine Technik, Strom aus der Strömung zu gewinnen. Mit Wracktauchern geht der Film im "Schiffsfriedhof des Atlantik" unter Wasser und er geht mit der internationalen Eispatrouille in die Luft. Der Golfstrom wird wärmer, fließt zunehmend weiter nach Norden, mit Folgen für das Klima in Europa.</desc>
- </programme>
- <programme start="20261228003000 +0000" stop="20261228013000 +0000" channel="dokusat.de">
-  <title lang="de">Golfstrom – Der große Fluss im Meer</title>
-  <desc lang="de">Teil 2 der Dokumentation führt von den vulkanischen Azoren über die Bretagne in Frankreich in den Nordwesten Irlands. Vom schottischen Orkney-Archipel folgt er dem Golfstrom über Island bis auf die Lofoten in Norwegen. Wir treffen experimentierfreudige Gärtner in Irland, hartgesottene Dorschfischer in Norwegen und Archäologen im Norden Schottlands die nachweisen, dass der Golfstrom die Siedlungsgeschichte Europas schon in der Jungsteinzeit beeinflusst hat.</desc>
- </programme>
- <programme start="20261228013000 +0000" stop="20261228014500 +0000" channel="dokusat.de">
-  <title lang="de">Tiere vor der Kamera – Der schnellste Vogel im Wilden Westen</title>
-  <desc lang="de">Roadrunner, es gibt ihn nicht nur als Comicfigur, es gibt ihn wirklich. Und rennen kann er so schnell und wendig, dass man fast vergisst, dass er als Vogel eigentlich fliegen müsste. In Südarizona, haben Arendt/Schweiger gefilmt, wie es bei Roadrunners so zugeht: Was macht er, um bei seiner Angebeteten zu landen? Wie wärmt er sich nach einer durchfrorenen Nacht auf? Vom Nestbau bis zum Ausfliegen waren Arendt/Schweiger mit ihrer Kamera dabei. Dramatischer Höhepunkt: Der Kampf mit einer Klapperschlange.</desc>
- </programme>
- <programme start="20261228014500 +0000" stop="20261228024500 +0000" channel="dokusat.de">
-  <title lang="de">Tiere vor der Kamera</title>
-  <desc lang="de">Am südwestlichsten Punkt beginnen sie ihre Tour quer durch den Kontinent: Traumhafte Strände, Blumenwiesen und Wälder mit riesigen Eukalyptusbäumen liegen an der Strecke. Neugierige Vögel inspizieren ihren Unimog. Und zum Schluss geht ein Traum in Erfüllung: Ernst Arendt und Hans Schweiger finden den winzigen, niedlichen Honigbeutler. Kommen Sie mit, erfahren Sie mit uns den Südwesten Australiens. Viel Überraschendes und Interessantes gibt es zu sehen, locker und unterhaltsam kommentiert.</desc>
- </programme>
- <programme start="20261228024500 +0000" stop="20261228034500 +0000" channel="dokusat.de">
-  <title lang="de">Tiere vor der Kamera</title>
-  <desc lang="de">In Australien muss man alles mit Kängurus teilen: das Camp, den Strand und den Highway. Truckstopps sind Oasen, nicht nur für Autofahrer. Bei der Kaffeepause finden Ernst Arendt und Hans Schweiger auch hier interessante Tiere. Zum Schluss geht es in eine Kleinstadt: Tausende Kakadus kommen in den Ort, turnen an Antennen und rutschen wie auf Skiern auf den Blechdächern. Schwungvoll und locker geht es über den Highway. Kommen Sie mit, wir bremsen wieder für Tiere!</desc>
- </programme>
- <programme start="20261228034500 +0000" stop="20261228044000 +0000" channel="dokusat.de">
-  <title lang="de">Tiere vor der Kamera</title>
-  <desc lang="de">Von den malerischen Flinders Ranges geht es entlang einer stillgelegten Bahnlinie in die roten Wüsten bis nach Alice Springs. Neben der Strecke finden sie Artesische Brunnen, riesige Warane und bunte Blumen im roten Wüstensand. Rund um Alice Springs klettern Felsenkängurus und leben Dingos - ein überraschender Regen flutet die Wüste und auch die Straßen. Kommen Sie mit auf den Highway durch Australien,&lt;br /&gt;
-Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
- </programme>
- <programme start="20261228044000 +0000" stop="20261228050000 +0000" channel="dokusat.de">
-  <title lang="de">Tiere vor der Kamera – Der schnellste Vogel im Wilden Westen</title>
-  <desc lang="de">Roadrunner, es gibt ihn nicht nur als Comicfigur, es gibt ihn wirklich. Und rennen kann er so schnell und wendig, dass man fast vergisst, dass er als Vogel eigentlich fliegen müsste. In Südarizona, haben Arendt/Schweiger gefilmt, wie es bei Roadrunners so zugeht: Was macht er, um bei seiner Angebeteten zu landen? Wie wärmt er sich nach einer durchfrorenen Nacht auf? Vom Nestbau bis zum Ausfliegen waren Arendt/Schweiger mit ihrer Kamera dabei. Dramatischer Höhepunkt: Der Kampf mit einer Klapperschlange.</desc>
- </programme>
- <programme start="20261228050000 +0000" stop="20261228151500 +0000" channel="dokusat.de">
-  <title lang="de">Teleshopping</title>
- </programme>
- <programme start="20261228151500 +0000" stop="20261228161000 +0000" channel="dokusat.de">
-  <title lang="de">Tiere vor der Kamera – Landung frei für Albatrosse</title>
-  <desc lang="de">Albatrosse sind bekannt für ihre Flugkunst, aber auch für ihre spektakulären Bruchlandungen. Auf Midway Island im Pazifik haben Laysanalbatrosse einen Marinestützpunkt übernommen und verdrängen langsam die U.S. Navy. Etwa 200 Mitarbeiter der Marine müssen sich mit einer halben Million Albatrossen arrangieren. Die Vögel beeinflussen den Lebensrhythmus, bremsen den Verkehr und brüten sogar vor Hauseingängen und auf Golfplätzen.</desc>
- </programme>
- <programme start="20261228161000 +0000" stop="20261228162500 +0000" channel="dokusat.de">
-  <title lang="de">Tiere vor der Kamera – Dohlen in Stadt und Land</title>
-  <desc lang="de">Dohlen, kleine Rabenvögel, brüten an ungewöhnlichen Orten mitten in Deutschland, sogar in Erdölpumpen. Sie sind bekannt für ihre Sozialität und Intelligenz. In Städten wärmen sie sich an Kaminen, sammeln Nistmaterial im Park und spielen um Burgzinnen. Ihre Jungen erleben aufregende Abenteuer mit Autos, Radfahrern und Enten, was für viel Spaß sorgt.</desc>
- </programme>
- <programme start="20261228162500 +0000" stop="20261228172000 +0000" channel="dokusat.de">
-  <title lang="de">Tiere vor der Kamera – Land der Indianer-Büffel</title>
-  <desc lang="de">Ernst Arendt und Hans Schweiger begleiteten die Bisons fünf Monate lang durch die Prärie und dokumentierten ihr Leben mit einzigartigen Bildern. Von der Nahrungssuche im Winter bis zur Geburt eines jungen Bisons und seinen ersten Stunden, vom Spiel der Kälber bis zu ziehenden Herden in grandioser Landschaft - der Film zeigt die Vielfalt des Bisonlebens. Besonders beeindruckend ist die Brunft, inklusive Werbung um die Weiblichkeit und dem Showdown zweier Bullen.</desc>
- </programme>
- <programme start="20261228172000 +0000" stop="20261228175000 +0000" channel="dokusat.de">
-  <title lang="de">Münzengalerie Reppa</title>
- </programme>
- <programme start="20261228175000 +0000" stop="20261228184000 +0000" channel="dokusat.de">
-  <title lang="de">Coast Guard Alaska – Reanimation nonstop</title>
-  <sub-title lang="de">Folge 22</sub-title>
-  <desc lang="de">Ein Herzinfarktpatient wird in Pelican per US-Coast-Guard-Hubschrauber evakuiert. Nach erfolgreicher Reanimation stabilisiert sich sein Zustand zunächst, doch auf dem Flug nach Sitka kollabiert der 63-Jährige erneut. Die Retter kämpfen im Helikopter um sein Leben. Parallel dazu gerät nahe den Fairweather Grounds ein Fisch-Trawler in Seenot. Bei eisiger Kälte droht auch dort Lebensgefahr für die Crew. Zwei dramatische Einsätze für die Rettungskräfte.</desc>
- </programme>
- <programme start="20261228184000 +0000" stop="20261228191500 +0000" channel="dokusat.de">
-  <title lang="de">Teleshopping</title>
- </programme>
- <programme start="20261228191500 +0000" stop="20261228194500 +0000" channel="dokusat.de">
-  <title lang="de">Münzengalerie Reppa</title>
- </programme>
- <programme start="20261228194500 +0000" stop="20261228203500 +0000" channel="dokusat.de">
-  <title lang="de">Männer und Maschinen – Power unter Tage</title>
-  <sub-title lang="de">Staffel @e, Folge 12</sub-title>
-  <desc lang="de">Die Dokumentation "Männer und Maschinen: Power unter Tage" gewährt einen faszinierenden Einblick in die Welt des Untertagebaus. Sie zeigt, wie hochmoderne Maschinen und Technologien in Minen eingesetzt werden, um Rohstoffe effizient und sicher abzubauen. Die Zuschauer erleben die Herausforderungen, die bei der Arbeit unter der Erde entstehen, und die beeindruckenden Ingenieurleistungen, die nötig sind, um diese extremen Bedingungen zu meistern.</desc>
- </programme>
- <programme start="20261228203500 +0000" stop="20261228211000 +0000" channel="dokusat.de">
-  <title lang="de">Münzengalerie Reppa</title>
- </programme>
- <programme start="20261228211000 +0000" stop="20261228222000 +0000" channel="dokusat.de">
-  <title lang="de">Teleshopping</title>
- </programme>
- <programme start="20261228222000 +0000" stop="20261228231500 +0000" channel="dokusat.de">
-  <title lang="de">Die Blockade von Leningrad – In der Falle</title>
-  <desc lang="de">Vom 8. September 1941 bis zum 27. Januar 1944 dauert die Belagerung Leningrads durch die deutsche Wehrmacht. 872 Tage bleibt die Stadt von den Deutschen eingeschlossen. Verzweiflung, Hunger und Kannibalismus sind die Folge. Erst als Hilfslieferungen über den Ladogasee die Stadt erreichen, entspannt sich im Frühjahr 1942 die Lage, doch entgegen den Beteuerungen der sowjetischen Propaganda gelingt es auch weiterhin nicht, alle Menschen in Leningrad satt zu machen.</desc>
- </programme>
- <programme start="20261228231500 +0000" stop="20261229001000 +0000" channel="dokusat.de">
-  <title lang="de">Die Blockade von Leningrad – Hunger</title>
-  <desc lang="de">Vom 8. September 1941 bis zum 27. Januar 1944 dauert die Belagerung Leningrads durch die deutsche Wehrmacht. Weit über eine Million Menschen kommen in dieser Zeit ums Leben. Es ist eine unglaubliche Geschichte von Heldenmut und menschlichem Versagen - und eines der schlimmsten deutschen Kriegsverbrechen während des Zweiten Weltkriegs. Der unbeugsame Wille und die Leidensfähigkeit der Bevölkerung der Stadt Peters des Großen sind bis heute ein Mythos.</desc>
- </programme>
- <programme start="20261229001000 +0000" stop="20261229011500 +0000" channel="dokusat.de">
-  <title lang="de">Die Blockade von Leningrad – Überleben</title>
-  <desc lang="de">Vom 8. September 1941 bis zum 27. Januar 1944 dauert die Belagerung Leningrads durch die deutsche Wehrmacht. Die britische Historikerin Anna Reid beschreibt in ihrem Buch „Blockade“ das Geschehen von 1941 und 1942 auf der Basis von NKWD-Akten und Zeitzeugenberichten umfassend und neu. Michael Kloft hat sie für diese Dokumentation ausführlich befragt. Co-Autorin Anna Sadovnikowa ist es gelungen, in ihrer Heimatstadt St.Petersburg Zeitzeugen zu finden, die sich an die dramatischen Ereignisse erinnern.</desc>
- </programme>
- <programme start="20261229011500 +0000" stop="20261229013500 +0000" channel="dokusat.de">
-  <title lang="de">Führerkult und Größenwahn – Das Parteitagsgelände in Nürnberg</title>
-  <desc lang="de">Die Ruine von Hitlers Tribüne auf dem Zeppelinfeld in Nürnberg erinnert an die pompösen Aufmärsche der nationalsozialistischen Reichsparteitage. Ein Relikt der Ära von Hitlers Lieblingsarchitekt Albert Speer. Nach nur 65 Jahren sind Teile baufällig, durch Witterung und Veranstaltungen beschädigt. Absperrungen wurden errichtet, da herabfallende Steine Touristen gefährden. Die Instandsetzung kostet 70 Millionen Euro. Ist das "braune Erbe" den Aufwand wert?</desc>
- </programme>
- <programme start="20261229013500 +0000" stop="20261229022500 +0000" channel="dokusat.de">
-  <title lang="de">Die Blockade von Leningrad – In der Falle</title>
-  <desc lang="de">Vom 8. September 1941 bis zum 27. Januar 1944 dauert die Belagerung Leningrads durch die deutsche Wehrmacht. 872 Tage bleibt die Stadt von den Deutschen eingeschlossen. Verzweiflung, Hunger und Kannibalismus sind die Folge. Erst als Hilfslieferungen über den Ladogasee die Stadt erreichen, entspannt sich im Frühjahr 1942 die Lage, doch entgegen den Beteuerungen der sowjetischen Propaganda gelingt es auch weiterhin nicht, alle Menschen in Leningrad satt zu machen.</desc>
- </programme>
- <programme start="20261229022500 +0000" stop="20261229031000 +0000" channel="dokusat.de">
-  <title lang="de">Die Blockade von Leningrad – Hunger</title>
-  <desc lang="de">Vom 8. September 1941 bis zum 27. Januar 1944 dauert die Belagerung Leningrads durch die deutsche Wehrmacht. Weit über eine Million Menschen kommen in dieser Zeit ums Leben. Es ist eine unglaubliche Geschichte von Heldenmut und menschlichem Versagen - und eines der schlimmsten deutschen Kriegsverbrechen während des Zweiten Weltkriegs. Der unbeugsame Wille und die Leidensfähigkeit der Bevölkerung der Stadt Peters des Großen sind bis heute ein Mythos.</desc>
- </programme>
- <programme start="20261229031000 +0000" stop="20261229035500 +0000" channel="dokusat.de">
-  <title lang="de">Die Blockade von Leningrad – Überleben</title>
-  <desc lang="de">Vom 8. September 1941 bis zum 27. Januar 1944 dauert die Belagerung Leningrads durch die deutsche Wehrmacht. Die britische Historikerin Anna Reid beschreibt in ihrem Buch „Blockade“ das Geschehen von 1941 und 1942 auf der Basis von NKWD-Akten und Zeitzeugenberichten umfassend und neu. Michael Kloft hat sie für diese Dokumentation ausführlich befragt. Co-Autorin Anna Sadovnikowa ist es gelungen, in ihrer Heimatstadt St.Petersburg Zeitzeugen zu finden, die sich an die dramatischen Ereignisse erinnern.</desc>
- </programme>
- <programme start="20261229035500 +0000" stop="20261229041500 +0000" channel="dokusat.de">
-  <title lang="de">Hitlers München – Nazibauten in der bayerischen Metropole</title>
-  <desc lang="de">Hitlers monumentale Bauten - Die Dokumentation zeigt die Architektur im Nationalsozialismus Gigantische Bauten, die alle herkömmlichen Dimensionen sprengen sollten: Hitlers Größenwahn spiegelt sich auch in seinen architektonischen Plänen. Schon damals zeugten die Entwürfe vom Realitätsverlust des Diktators. München war die deutsche Stadt, der er sich immer besonders verbunden fühlte. Hier begann die NS-Bewegung, hier wurden Partei, SA und SS gegründet.</desc>
- </programme>
- <programme start="20261229041500 +0000" stop="20261229050000 +0000" channel="dokusat.de">
-  <title lang="de">Windstärke 8 – Das unvergessene Abenteuer</title>
-  <desc lang="de">Es war ein historisches Abenteuer: 36 Menschen reisten 2005 auf einem historischen Dreimaster von Bremerhaven nach New York City. Während der Überfahrt herrschten Bedingungen wie im Jahre 1855: ungewohnte Mahlzeiten, kein Strom, kein fließendes Wasser.</desc>
- </programme>
- <programme start="20261229050000 +0000" stop="20261229151500 +0000" channel="dokusat.de">
-  <title lang="de">Teleshopping</title>
- </programme>
- <programme start="20261226073000 +0000" stop="20261226074500 +0000" channel="kika.de">
-  <title lang="de">Moppi und die fabelhafte Bibliothek - Eine Weihnachtsgeschichte</title>
-  <desc lang="de">Weihnachtsspecial, Deutschland 2026 In der fabelhaften Bibliothek wird es besinnlich. Moppi weiß allerdings noch nicht, wie er das finden soll. Denn warum sind an Weihnachten immer alle so wahnsinnig fröhlich? Und wo sind eigentlich die Weihnachtsplätzchen? Nilam Farooq liest eine dazu perfekt passende Erzählung vor: "Eine Weihnachtsgeschichte.</desc>
  </programme>
  <programme start="20261226074500 +0000" stop="20261226090000 +0000" channel="kika.de">
   <title lang="de">Ella Bella Bingo</title>
@@ -8940,6 +8718,41 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category lang="de">Animation</category>
   <category lang="de">Kinder</category>
  </programme>
+ <programme start="20261229105000 +0000" stop="20261229110000 +0000" channel="kika.de">
+  <title lang="de">Robin Hood - Schlitzohr von Sherwood</title>
+  <sub-title lang="de">Jagd auf Flynn</sub-title>
+  <desc lang="de">Marian nimmt Zauberunterricht bei Derke. Ralf und Rolf entdecken ihr Geheimnis, nehmen sie gefangen und wollen sie zu Prinz John bringen. Das könnte das Ende von Marian bedeuten! Alarmiert von Derke nehmen Marians Freunde die Verfolgung auf, um Marian zu befreien.</desc>
+  <category lang="de">Animation</category>
+  <category lang="de">Kinder</category>
+ </programme>
+ <programme start="20261229110000 +0000" stop="20261229111500 +0000" channel="kika.de">
+  <title lang="de">Die drei Musketiere - Eine für alle, alle für Eine</title>
+  <sub-title lang="de">Die geheime Karte</sub-title>
+  <desc lang="de">Milady verbündet sich mit dem König eines winzigen Königreichs, um endlich einen Adelstitel zu erhalten. Durch den Diebstahl einer geheimen Militärkarte will dieser König Frankreich einnehmen. Miladys Handlanger sollen Richelieu ausschalten.</desc>
+  <category lang="de">Animation</category>
+  <category lang="de">Kinder</category>
+ </programme>
+ <programme start="20261229111500 +0000" stop="20261229112500 +0000" channel="kika.de">
+  <title lang="de">Die drei Musketiere - Eine für alle, alle für Eine</title>
+  <sub-title lang="de">Ein Pferd zu viel</sub-title>
+  <desc lang="de">D'Artagnan fällt es nicht so leicht, den berüchtigten Wegschnapper zu fangen, der sein Unwesen treibt. Ihr eigensinniges Pferd Planchet macht ihr die Aufgabe leider auch nicht gerade leichter. Zum Glück hilft ihr Alex dabei.</desc>
+  <category lang="de">Animation</category>
+  <category lang="de">Abenteuer</category>
+ </programme>
+ <programme start="20261229112500 +0000" stop="20261229113500 +0000" channel="kika.de">
+  <title lang="de">Die drei Musketiere - Eine für alle, alle für Eine</title>
+  <sub-title lang="de">Ersatz für den König</sub-title>
+  <desc lang="de">Henri taucht auf und verlangt seinen Anspruch auf den Thron. Er kommt auch mit Milady in Kontakt.</desc>
+  <category lang="de">Animation</category>
+  <category lang="de">Abenteuer</category>
+ </programme>
+ <programme start="20261229113500 +0000" stop="20261229114500 +0000" channel="kika.de">
+  <title lang="de">Die drei Musketiere - Eine für alle, alle für Eine</title>
+  <sub-title lang="de">Das Kutschen-Komplott</sub-title>
+  <desc lang="de">Richelieu will dem König eine Kutsche schenken, um sich bei ihm einzuschmeicheln. Doch statt des Wagenbauers Giovanni di Gnacrusti liefert der Bösewicht Rustignac die Kutsche aus. Rustignac hat vor, den König zu beseitigen, um selbst König zu werden.</desc>
+  <category lang="de">Animation</category>
+  <category lang="de">Kinder</category>
+ </programme>
  <programme start="20261226061500 +0000" stop="20261226090000 +0000" channel="wdr.de">
   <title lang="de">O du fröhliche – Deutschland singt</title>
   <category lang="de">Weihnachtssingen</category>
@@ -9360,6 +9173,11 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title lang="de">Hofgeschichten – Ackern zwischen Alpen und Ostsee</title>
   <sub-title lang="de">Die Bisons sollen umziehen</sub-title>
   <category lang="de">Reportagereihe</category>
+ </programme>
+ <programme start="20261229105500 +0000" stop="20261229114500 +0000" channel="wdr.de">
+  <title lang="de">Elefant, Tiger &amp; Co</title>
+  <sub-title lang="de">Französin bevorzugt</sub-title>
+  <category lang="de">Zooreportage</category>
  </programme>
  <programme start="20261226065500 +0000" stop="20261226084500 +0000" channel="swrbw.de">
   <title lang="de">Panoramablick</title>
@@ -9946,9 +9764,11 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category lang="de">Dokumentation</category>
   <category lang="de">Ratgeber</category>
  </programme>
- <programme start="20261226050000 +0000" stop="20261226074500 +0000" channel="ndrfernsehenniedersachsen.de">
-  <title lang="de">O du fröhliche - Deutschland singt!</title>
-  <desc lang="de">Wenn ein ganzes Stadion singt, ist Gänsehaut garantiert. Wenn ganz Deutschland einstimmt, wird aus Millionen Stimmen ein großer Chor: Esther Sedlaczek moderiert "O du fröhliche - Deutschland singt!</desc>
+ <programme start="20261229111500 +0000" stop="20261229120000 +0000" channel="swrbw.de">
+  <title lang="de">ARD-Buffet Spezial</title>
+  <desc lang="de">Wir sehen verschiedene Rezepte für Gerichte mit Zwiebeln: Ofenkabeljau mit Pilz-Zwiebel-Omelett, Zwiebelsuppe mit Trauben, Zwiebelkuchen vom Blech, Zwiebelrostbraten mit Bratkartoffeln, Bärlauch-Pfannkuchen mit Honig-Zwiebeln - und mehr.</desc>
+  <category lang="de">Unterhaltung</category>
+  <category lang="de">Kochen</category>
  </programme>
  <programme start="20261226074500 +0000" stop="20261226091500 +0000" channel="ndrfernsehenniedersachsen.de">
   <title lang="de">Fjorde, Nordkap und Polarlicht</title>
@@ -10615,9 +10435,17 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category lang="de">Unterhaltung</category>
   <category lang="de">Magazin</category>
  </programme>
- <programme start="20261226050000 +0000" stop="20261226074500 +0000" channel="radiobrementv.de">
-  <title lang="de">O du fröhliche - Deutschland singt!</title>
-  <desc lang="de">Wenn ein ganzes Stadion singt, ist Gänsehaut garantiert. Wenn ganz Deutschland einstimmt, wird aus Millionen Stimmen ein großer Chor: Esther Sedlaczek moderiert "O du fröhliche - Deutschland singt!</desc>
+ <programme start="20261229105500 +0000" stop="20261229112500 +0000" channel="ndrfernsehenniedersachsen.de">
+  <title lang="de">Warum singen wir?</title>
+  <desc lang="de">Wenn Menschen miteinander kommunizieren wollen, sprechen sie, klar. Aber wir haben noch eine weitere Möglichkeit uns mitzuteilen - über das Singen. Gesänge gehören auf der ganzen Welt zum kulturellen Erbe der Menschheit.</desc>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261229112500 +0000" stop="20261229121000 +0000" channel="ndrfernsehenniedersachsen.de">
+  <title lang="de">In aller Freundschaft (378)</title>
+  <sub-title lang="de">Wie man sich bettet..</sub-title>
+  <desc lang="de">Elena Eichhorn hat Philipp Brentano nach Arzus Rausschmiss bei sich aufgenommen. Als sie ihren Freund Valentin auf das Thema Zusammenziehen anspricht, benutzt er Philipps Notlage als Vorwand, das Ganze zu vertagen. Elena spürt allerdings, dass Valentins Zurückhaltung mit seiner Tochter Jenny zusammenhängt. Wenig später in der Klinik kippt Dr. Eichhorn vor einer Operation mit Dr. Kaminski um. Der Verdacht auf eine Malaria Tropica bestätigt sich. Sie hat sich in Ghana infiziert.</desc>
+  <category lang="de">Drama</category>
+  <category lang="de">Wissen</category>
  </programme>
  <programme start="20261226074500 +0000" stop="20261226091500 +0000" channel="radiobrementv.de">
   <title lang="de">Fjorde, Nordkap und Polarlicht</title>
@@ -11309,6 +11137,18 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category lang="de">Unterhaltung</category>
   <category lang="de">Magazin</category>
  </programme>
+ <programme start="20261229105500 +0000" stop="20261229112500 +0000" channel="radiobrementv.de">
+  <title lang="de">Warum singen wir?</title>
+  <desc lang="de">Wenn Menschen miteinander kommunizieren wollen, sprechen sie, klar. Aber wir haben noch eine weitere Möglichkeit uns mitzuteilen - über das Singen. Gesänge gehören auf der ganzen Welt zum kulturellen Erbe der Menschheit.</desc>
+  <category lang="de">Wissen</category>
+ </programme>
+ <programme start="20261229112500 +0000" stop="20261229121000 +0000" channel="radiobrementv.de">
+  <title lang="de">In aller Freundschaft (378)</title>
+  <sub-title lang="de">Wie man sich bettet..</sub-title>
+  <desc lang="de">Elena Eichhorn hat Philipp Brentano nach Arzus Rausschmiss bei sich aufgenommen. Als sie ihren Freund Valentin auf das Thema Zusammenziehen anspricht, benutzt er Philipps Notlage als Vorwand, das Ganze zu vertagen. Elena spürt allerdings, dass Valentins Zurückhaltung mit seiner Tochter Jenny zusammenhängt. Wenig später in der Klinik kippt Dr. Eichhorn vor einer Operation mit Dr. Kaminski um. Der Verdacht auf eine Malaria Tropica bestätigt sich. Sie hat sich in Ghana infiziert.</desc>
+  <category lang="de">Drama</category>
+  <category lang="de">Wissen</category>
+ </programme>
  <programme start="20261226074000 +0000" stop="20261226091000 +0000" channel="br.de">
   <title lang="de">Franz von Assisi – Der Grenzgänger</title>
   <category lang="de">Geschichtsporträt</category>
@@ -11779,10 +11619,16 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title lang="de">Berge und Steppen</sub-title>
   <category lang="de">Naturdokumentation</category>
  </programme>
- <programme start="20261226063000 +0000" stop="20261226080000 +0000" channel="mdrsachsen.de">
-  <title lang="de">Krauses Weihnacht</title>
-  <desc lang="de">Horst Krause liest auf der Landstraße ein Mädchen auf und bringt es zurück ins Kinderhaus Sonnenschein. Damit kommt eine Reihe von Ereignissen in Gang, die in der Adventszeit ein paar große und kleine Gäste in den Landgasthof in Schönhorst spült. Bald schon freundet sich Paulas Sohn Timo mit Samuel an, der auch im Kinderheim aufwächst. Zu gerne würde Samuel in die Krause-Familie aufgenommen werden. Doch dann taucht Samuels leibliche Mutter auf und möchte, dass ihr Sohn wieder bei ihr lebt.</desc>
-  <category lang="de">Comedy</category>
+ <programme start="20261229105000 +0000" stop="20261229112000 +0000" channel="br.de">
+  <title lang="de">aktiv und gesund</title>
+  <sub-title lang="de">Grauer Star – TENS – Medikamente für Frauen</sub-title>
+  <desc lang="de">Grauer Star; TENS; Medikamente für Frauen.</desc>
+  <category lang="de">Fitnessübungen</category>
+ </programme>
+ <programme start="20261229112000 +0000" stop="20261229115000 +0000" channel="br.de">
+  <title lang="de">Schnittgut. Alles aus dem Garten</title>
+  <desc lang="de">Individuelle Vogelhäuser; Hängende Zimmerpflanzen; Kräuterdampf; Schoko-Unterricht; Roof-Water-Farm; Bergpark Wilhelmshöhe Kassel.</desc>
+  <category lang="de">Magazin</category>
  </programme>
  <programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="mdrsachsen.de">
   <title lang="de">Zur See (3/9)</title>
@@ -12363,10 +12209,10 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <desc lang="de">Gleich der erste Besuch, den Jakob Goltz seiner Mutter Jona auf dem Gutshof am anderen Seeufer abstattet, endet mit einem Schock: Jakob ertappt seine Frau Madlon beim Seitensprung mit Jonas Gutsverwalter Rudolf. In einem Krisengespräch kommen Jakob und Madlon jedoch überein, dass ihre Vernunftehe trotz allem noch zu retten ist. Dabei geht es Madlon auch um Jona: Sie will ihrer Schwiegermutter nicht den Verwalter und besten Freund wegnehmen.</desc>
   <category lang="de">Romantik</category>
  </programme>
- <programme start="20261226074000 +0000" stop="20261226080500 +0000" channel="hr.de">
-  <title lang="de">Schau in meine Welt</title>
-  <sub-title lang="de">Überleben im eisigen Alaska: Chloe und Eiley</sub-title>
-  <category lang="de">Dokureihe</category>
+ <programme start="20261229113000 +0000" stop="20261229125800 +0000" channel="mdrsachsen.de">
+  <title lang="de">Utta Danella - Das Familiengeheimnis (2)</title>
+  <desc lang="de">Gleich der erste Besuch, den Jakob Goltz seiner Mutter Jona auf dem Gutshof am anderen Seeufer abstattet, endet mit einem Schock: Jakob ertappt seine Frau Madlon beim Seitensprung mit Jonas Gutsverwalter Rudolf. In einem Krisengespräch kommen Jakob und Madlon jedoch überein, dass ihre Vernunftehe trotz allem noch zu retten ist. Dabei geht es Madlon auch um Jona: Sie will ihrer Schwiegermutter nicht den Verwalter und besten Freund wegnehmen.</desc>
+  <category lang="de">Romantik</category>
  </programme>
  <programme start="20261226080500 +0000" stop="20261226085000 +0000" channel="hr.de">
   <title lang="de">Von der Sehnsucht nach dem Licht</title>
@@ -12842,11 +12688,9 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title lang="de">Ein Ausflug</sub-title>
   <category lang="de">Kinderserie</category>
  </programme>
- <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="rbbberlin.de">
-  <title lang="de">rbb24 Abendschau</title>
-  <desc lang="de">Diverse Beiträge zeigen das Wichtigste aus Politik, Kultur, Szene sowie Kiezgeschichten.</desc>
-  <category lang="de">Nachrichten</category>
-  <category lang="de">Magazin</category>
+ <programme start="20261229105500 +0000" stop="20261229123500 +0000" channel="hr.de">
+  <title lang="de">Ostwind – Rückkehr nach Kaltenbach</title>
+  <category lang="de">Mädchenabenteuer</category>
  </programme>
  <programme start="20261226080000 +0000" stop="20261226093000 +0000" channel="rbbberlin.de">
   <title lang="de">Krauses Weihnacht</title>
@@ -13435,6 +13279,13 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <desc lang="de">Die Seebären im Frankfurter Zoo lieben das Wasser. Was ihnen aber in ihrem großen Becken fehlt, ist eine Schwimminsel. Darum kümmert sich Wilfried Brzinsky, der seit Wochen leidenschaftlich an der Kunststoff-Plattform arbeitet. Heute wird die neue Insel zu Wasser gelassen. Im Kronberger Opel-Zoo sollen die giftigen Krustenechsen gewogen werden. Diese gefährliche Aufgabe übernehmen die Tierpfleger Peter Schramm und Tine Hofmann.</desc>
   <category lang="de">Natur und Tiere</category>
   <category lang="de">Dokusoap</category>
+ </programme>
+ <programme start="20261229110500 +0000" stop="20261229115500 +0000" channel="rbbberlin.de">
+  <title lang="de">Hubert ohne Staller (187)</title>
+  <sub-title lang="de">Ein kleines Stück vom Paradies</sub-title>
+  <desc lang="de">Hubert und Girwidz sollen nur dafür sorgen, dass ein Bauarbeiter die Mittagsruhe einhält und den Presslufthammer zur Seite legt. Dabei aber stolpert Girwidz über einen einbetonierten Finger. Der Bauarbeiter versichert, nichts damit zu tun zu haben.</desc>
+  <category lang="de">Comedy</category>
+  <category lang="de">Krimi</category>
  </programme>
  <programme start="20261226065500 +0000" stop="20261226084500 +0000" channel="srfernsehen.de">
   <title lang="de">Panoramablick - das Wetter im Südwesten</title>
@@ -14090,12 +13941,11 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category lang="de">Dokumentation</category>
   <category lang="de">Ratgeber</category>
  </programme>
- <programme start="20261226055700 +0000" stop="20261226074300 +0000" channel="filmgold.de">
-  <title>Ein Schloss am Wörthersee - Sommerkapriolen</title>
-  <desc>Elke Berger hat die Wiedereröffnung des Schlosshotels auf das kommende Jahr verschoben - sehr zum Leidwesen ihrer Hausdiener Josip und Malec. Die zwei strotzen zwar nicht vor Arbeitswillen, verzichten aber nur ungern auf ihr Einkommen. Um sich diese Geldquelle zu erschließen, nehmen sie den Betrieb auf eigene Faust auf. Während die Neo-Hoteliers mit den Tücken ihres Berufs kämpfen, macht sich Komponist Axel auf den Weg nach Velden.</desc>
-  <category>Movie</category>
-  <category>Feature Film</category>
-  <category>Comedy</category>
+ <programme start="20261229111500 +0000" stop="20261229120000 +0000" channel="srfernsehen.de">
+  <title lang="de">ARD-Buffet Spezial</title>
+  <desc lang="de">Wir sehen verschiedene Rezepte für Gerichte mit Zwiebeln: Ofenkabeljau mit Pilz-Zwiebel-Omelett, Zwiebelsuppe mit Trauben, Zwiebelkuchen vom Blech, Zwiebelrostbraten mit Bratkartoffeln, Bärlauch-Pfannkuchen mit Honig-Zwiebeln - und mehr.</desc>
+  <category lang="de">Unterhaltung</category>
+  <category lang="de">Kochen</category>
  </programme>
  <programme start="20261226074300 +0000" stop="20261226092700 +0000" channel="filmgold.de">
   <title>Der Bestseller - Mord auf Italienisch</title>
@@ -14312,23 +14162,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category>Feature Film</category>
   <category>Romance</category>
   <category>Comedy</category>
- </programme>
- <programme start="20261226065400 +0000" stop="20261226075000 +0000" channel="topscifi.de">
-  <title>Farscape - Verschollen im All</title>
-  <desc>In der Nähe der Moya taucht ein Wurmloch auf. John nutzt seine Chance und kehrt zur Erde zurück. Doch der Empfang fällt nicht gerade freundlich aus. Mit der Zeit bemerkt John immer mehr seltsame Dinge, auf die er sich anfangs keinen Reim machen kann.</desc>
-  <category>Episode</category>
-  <category>Series</category>
-  <category>Science fiction</category>
-  <category>Adventure</category>
- </programme>
- <programme start="20261226075000 +0000" stop="20261226082100 +0000" channel="topscifi.de">
-  <title>The Tribe - Eine Welt ohne Erwachsene</title>
-  <desc>Immer mehr Lebensmittel verschwinden und die Leute beginnen es zu bemerken. Sasha wird immer mehr zum Liebling der Mall Rats, einschließlich Amber, aber Bray ist nicht annähernd so begeistert von Sashas Anwesenheit wie die anderen.</desc>
-  <category>Episode</category>
-  <category>Series</category>
-  <category>Children</category>
-  <category>Drama</category>
-  <category>Community</category>
  </programme>
  <programme start="20261226082100 +0000" stop="20261226085200 +0000" channel="topscifi.de">
   <title>The Tribe - Eine Welt ohne Erwachsene</title>
@@ -14684,20 +14517,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category>Anthology</category>
   <category>Science fiction</category>
   <category>Drama</category>
- </programme>
- <programme start="20261226073300 +0000" stop="20261226075700 +0000" channel="topserien.de">
-  <title>Sonic X</title>
-  <desc>Sonic ist der Ehrengast bei einem Wohltätigkeitsball des Präsidenten, doch ist er unauffindbar.</desc>
-  <category>Animation</category>
-  <category>Kinder</category>
-  <category>Abenteuer</category>
- </programme>
- <programme start="20261226075700 +0000" stop="20261226082200 +0000" channel="topserien.de">
-  <title>Sonic X</title>
-  <desc>Sonic und Tails suchen weiter nach den Chaos Emeralds, nachdem sie Chaoserfahrungen ausgetauscht haben. Darüber hinaus hat Knuckles äußerst seltsame Visionen. Er träumt von einem Ameisenigel, der eigentlich vor 4.000 Jahren gelebt hat.</desc>
-  <category>Animation</category>
-  <category>Kinder</category>
-  <category>Abenteuer</category>
  </programme>
  <programme start="20261226082200 +0000" stop="20261226084600 +0000" channel="topserien.de">
   <title>Sonic X</title>
@@ -15440,12 +15259,19 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category>Drama</category>
   <category>Gesellschaft</category>
  </programme>
- <programme start="20261226065600 +0000" stop="20261226074800 +0000" channel="n24doku.de">
-  <title lang="de">Border Patrol USA - Einsatz an Mexikos Grenze: Folge 16</title>
-  <sub-title lang="de">Dubiose Fingerabdrücke</sub-title>
-  <desc lang="de">Eine Familie aus Honduras sucht an der US-Grenze Schutz vor einer MS-13-Gang, die sie bedroht. Da die Familie Angst hat zu sterben, wollen sie sich über die Grenze schleichen, doch werden die Beamten bei der Lkw-Durchsuchung fündig.</desc>
-  <category lang="de">Dokumentation</category>
-  <category lang="de">Krimi</category>
+ <programme start="20261229105500 +0000" stop="20261229112600 +0000" channel="topserien.de">
+  <title>The Tribe - Eine Welt ohne Erwachsene</title>
+  <desc>Jack wurde im Käfig zwischen Ratten und geheimnisvollen Schatten eingesperrt. Hier besucht ihn Lex, der ihm verspricht, ihn in der Verhandlung freizubekommen. Jack droht, den anderen zu erzählen, dass Lex Wasserrationen stiehlt.</desc>
+  <category>Kinder</category>
+  <category>Drama</category>
+  <category>Gesellschaft</category>
+ </programme>
+ <programme start="20261229112600 +0000" stop="20261229115600 +0000" channel="topserien.de">
+  <title>The Tribe - Eine Welt ohne Erwachsene</title>
+  <desc>Der Stamm ist alarmiert von den unheimlichen Geräuschen, die aus der Kanalisation dringen. Lex, Ryan, Jack und Dal marschieren in Richtung Kanalisation. Der großmäulige Lex schickt die anderen voran. Nur Bray scheint in keiner Weise besorgt.</desc>
+  <category>Kinder</category>
+  <category>Drama</category>
+  <category>Gesellschaft</category>
  </programme>
  <programme start="20261226074800 +0000" stop="20261226084700 +0000" channel="n24doku.de">
   <title lang="de">Die Snackgiganten - Hinter den Kulissen der Süßwarenhersteller</title>
@@ -16052,12 +15878,12 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <category lang="de">Dokumentation</category>
   <category lang="de">Wissen</category>
  </programme>
- <programme start="20261226065700 +0000" stop="20261226075600 +0000" channel="terramaterwild.de">
-  <title>Babys der Wildnis</title>
-  <desc>Tierbabys stehen früh auf eigenen Beinen und meistern instinktiv die Herausforderungen der Wildnis.</desc>
-  <category>Episode</category>
-  <category>Series</category>
-  <category>Animals</category>
+ <programme start="20261229111500 +0000" stop="20261229121000 +0000" channel="n24doku.de">
+  <title lang="de">Mayday</title>
+  <sub-title lang="de">Kobe Bryants letzter Flug</sub-title>
+  <desc lang="de">Der ehemalige NBA-Profi Kobe Bryant, seine 13 Jahre alte Tochter und sieben weitere Insassen kommen im Januar 2020 beim Absturz eines Hubschraubers nahe Los Angeles ums Leben. Die Ermittler suchen nach Hinweisen, wie es zu dem Unglück kommen konnte.</desc>
+  <category lang="de">Dokumentation</category>
+  <category lang="de">Wissen</category>
  </programme>
  <programme start="20261226075600 +0000" stop="20261226085400 +0000" channel="terramaterwild.de">
   <title>Babys der Wildnis</title>
@@ -16414,14 +16240,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title>BBC News</title>
   <desc>The latest news from the BBC. [S] [HD]</desc>
  </programme>
- <programme start="20261226073000 +0000" stop="20261226075500 +0000" channel="bbctwo.uk">
-  <title>Winx Club - The Magic Is Back</title>
-  <desc>Mission to Omega. After the Onyx Stone explodes, the Winx find a portal to the Omega Dimension. Determined to save Saladin and Griffin, they prepare to enter - but the mission is risky! [S,AD] [HD]</desc>
- </programme>
- <programme start="20261226075500 +0000" stop="20261226082000 +0000" channel="bbctwo.uk">
-  <title>Stage Stars</title>
-  <desc>Cast Announced. The Anything Goes cast list is out - but who will land the lead roles? Meanwhile, singer Max dreams of becoming a pop star. [S,AD] [HD]</desc>
- </programme>
  <programme start="20261226082000 +0000" stop="20261226100000 +0000" channel="bbctwo.uk">
   <title>Nativity Rocks!</title>
   <desc>The staff and students of St Bernadette's Primary School audition for a place in a rock musical competition. [2018] [S] [HD]</desc>
@@ -16574,14 +16392,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title>Harry Potter and the Chamber of Secrets</title>
   <desc>Fantasy film sequel starring Daniel Radcliffe, 2002. Harry Potter begins his second year at Hogwarts School of Wizardry, but danger is predicted to await him there... [S,AD,HD]</desc>
  </programme>
- <programme start="20261226073500 +0000" stop="20261226080000 +0000" channel="channel4.uk">
-  <title>The Simpsons</title>
-  <desc>Who Shot Mr. Burns? (Part 1/2): Mr Burns is shot - and everyone in Springfield has a motive. But which of his many enemies is the culprit? (S6 Ep25/25) [AD,S]</desc>
- </programme>
- <programme start="20261226080000 +0000" stop="20261226083000 +0000" channel="channel4.uk">
-  <title>The Simpsons</title>
-  <desc>Who Shot Mr. Burns? (Part 2/2): Mr Burns's mystery attacker is finally revealed. There's a shock confession, and Homer has a clear motive - but could the truth be even weirder? (S7 Ep1/25) [AD,S]</desc>
- </programme>
  <programme start="20261226083000 +0000" stop="20261226090000 +0000" channel="channel4.uk">
   <title>The Tiger Who Came to Tea</title>
   <desc>Animated, fun-filled adventure based on the classic story by Judith Kerr. Sophie and her mummy are having tea when a tiger arrives at their door and eats them out of house and home. [AD,S]</desc>
@@ -16709,10 +16519,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
  <programme start="20261227053000 +0000" stop="20261227185800 +0000" channel="bbcfour.uk">
   <title>This is BBC Four</title>
   <desc>Daily from 7.00pm. [HD]</desc>
- </programme>
- <programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="itv2.uk">
-  <title>Celebrity Supermarket Sweep</title>
-  <desc>Rylan Clark invites Scarlett Moffatt and Jacqueline Jossa, John Barnes and David Seaman, and Linda Robson and Lesley Joseph to try to win 10,000 pounds for charity. [S,AD] S2 Ep1</desc>
  </programme>
  <programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="itv2.uk">
   <title>I'm a Celebrity... Get Me Out of Here!</title>
@@ -16902,10 +16708,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title>Carry on Laughing</title>
   <desc>Prisoner of Spenda: A hilarious series of 13 original half-hour comedies told in the Carry On style. [S] S1 Ep1</desc>
  </programme>
- <programme start="20261226072000 +0000" stop="20261226082500 +0000" channel="itv4.uk">
-  <title>The Adventures of Sherlock Holmes</title>
-  <desc>The Red Headed League: An act that seems to be a harmless prank played on a man with red hair is revealed to be an ingenious scheme planned by the sinister Professor Moriarty. [S,AD] S1 Ep12</desc>
- </programme>
  <programme start="20261226082500 +0000" stop="20261226093000 +0000" channel="itv4.uk">
   <title>The Big Match Revisited</title>
   <desc>Brian Moore introduces highlights from December 1972 as West Ham United took on Newcastle United, Norwich City faced Manchester United and Sheffield Wednesday played Millwall. [S] S11 Ep13</desc>
@@ -17013,13 +16815,9 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title>Breaking Dawn</sub-title>
   <desc>The Cullens gather together other vampire clans in order to protect Renesmee from a false allegation.</desc>
  </programme>
- <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="great!romance.uk">
-  <title>Teleshopping</title>
-  <desc>Teleshopping.</desc>
- </programme>
- <programme start="20261226080000 +0000" stop="20261226081500 +0000" channel="great!romance.uk">
-  <title>Good News on GREAT! Extra</title>
-  <desc>Heartwarming good news stories from the UK and beyond.</desc>
+ <programme start="20261226164500 +0000" stop="20261226190140 +0000" channel="moviesphere.uk">
+  <title>Twilight</title>
+  <desc>When Bella Swan moves to a small town, she falls in love with Edward Cullen, a 108-year-old vampire.</desc>
  </programme>
  <programme start="20261226081500 +0000" stop="20261226091000 +0000" channel="great!romance.uk">
   <title>The Christmas Pageant</title>
@@ -17141,11 +16939,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title>Teleshopping</title>
   <desc>Teleshopping.</desc>
  </programme>
- <programme start="20261226100050 +0000" stop="20261226105250 +0000" channel="soreal.uk">
-  <title>Undercover Boss (Canada)</title>
-  <sub-title>S1 E07</sub-title>
-  <desc>Stacey Mowbray, CEO of Canada's largest specialty coffee company goes undercover and gets into the grind.</desc>
- </programme>
  <programme start="20261226105250 +0000" stop="20261226114522 +0000" channel="soreal.uk">
   <title>Undercover Boss (Canada)</title>
   <sub-title>S1 E08</sub-title>
@@ -17181,10 +16974,10 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title>S2 E04</sub-title>
   <desc>Cooke Aquaculture is the Canadian leader in salmon farming. CEO Glenn Cooke joins his workers, undercover.</desc>
  </programme>
- <programme start="20261226093924 +0000" stop="20261226104747 +0000" channel="homesunderthehammer.uk">
-  <title>Homes Under the Hammer</title>
-  <sub-title>S21 E16</sub-title>
-  <desc>A detached house in Chesterton, former police office in Netherton and a Berkhamsted Victorian house are sold.</desc>
+ <programme start="20261226165929 +0000" stop="20261226175201 +0000" channel="soreal.uk">
+  <title>Undercover Boss (Canada)</title>
+  <sub-title>S2 E05</sub-title>
+  <desc>Judith Shamian wants to go underover to save The Victorian Order of Nurses, the Canadian institution she runs.</desc>
  </programme>
  <programme start="20261226104747 +0000" stop="20261226115544 +0000" channel="homesunderthehammer.uk">
   <title>Homes Under the Hammer</title>
@@ -17211,9 +17004,10 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title>S21 E21</sub-title>
   <desc>Three properties in Haslington, Maryport and Derby are sold at auction.</desc>
  </programme>
- <programme start="20261226095629 +0000" stop="20261226105715 +0000" channel="autentictravel.de">
-  <title>South Sweden</title>
-  <desc>The garden of Sweden is located in the southernmost part of the country: Scania (S1 E05)</desc>
+ <programme start="20261226162822 +0000" stop="20261226173645 +0000" channel="homesunderthehammer.uk">
+  <title>Homes Under the Hammer</title>
+  <sub-title>S21 E22</sub-title>
+  <desc>A London house sells for more than 1M, while properties in Birkenhead and Birmingham sell for less.</desc>
  </programme>
  <programme start="20261226105715 +0000" stop="20261226114709 +0000" channel="autentictravel.de">
   <title>The Kung Fu Nuns of Kathmandu</title>
@@ -17248,526 +17042,10 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title>Sri Lanka: Precious Isle</title>
   <desc>A journey to the most beautiful regions of Sri Lanka, in the company of a group who inhabit this land.</desc>
  </programme>
- <programme start="20261226100500 +0000" stop="20261226111900 +0000" channel="topgear.uk">
-  <title>Top Gear</title>
-  <sub-title>UK</sub-title>
-  <desc>Jeremy and James visit Greenham Common airbase to see if the Communists ever made a good car  Jeremy conducts a road test on the Ford Fiesta  London mayor Boris Johnson.</desc>
- </programme>
- <programme start="20261226111900 +0000" stop="20261226122900 +0000" channel="topgear.uk">
-  <title>Top Gear</title>
-  <sub-title>UK</sub-title>
-  <desc>James exhibits a high level of daring.</desc>
- </programme>
- <programme start="20261226122900 +0000" stop="20261226134000 +0000" channel="topgear.uk">
-  <title>Top Gear</title>
-  <sub-title>UK</sub-title>
-  <desc>Reasonably-priced small cars  stunt-driving legend Ken Block.</desc>
- </programme>
- <programme start="20261226134000 +0000" stop="20261226144000 +0000" channel="topgear.uk">
-  <title>Top Gear</title>
-  <sub-title>UK</sub-title>
-  <desc>Vauxhall Signum  General Motors' revolutionary Hy-wire concept car  actor Patrick Stewart  Volkswagen Phaeton.</desc>
- </programme>
- <programme start="20261226144000 +0000" stop="20261226155100 +0000" channel="topgear.uk">
-  <title>Top Gear</title>
-  <sub-title>UK: The One with the Caterhams</sub-title>
-  <desc>Jeremy celebrates the return of Alfa Romeo 8C in Italy  Richard drives a Mercedes-Benz G63 in Abu Dhabi  Jack Whitehall in the "Reasonably Priced Car."</desc>
- </programme>
- <programme start="20261226155100 +0000" stop="20261226170300 +0000" channel="topgear.uk">
-  <title>Top Gear</title>
-  <sub-title>UK</sub-title>
-  <desc>The boys build cool and interesting motor homes before setting off for a holiday weekend in the West country.</desc>
- </programme>
- <programme start="20261226031650 -0400" stop="20261226040125 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 20 Ep 12 with Will Smith</sub-title>
-  <desc lang="uk">Guests include Will Smith, Helen Mirren, Naomie Harris, Martin Freeman and Katie Melua.</desc>
- </programme>
- <programme start="20261226040126 -0400" stop="20261226044316 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 22 Ep 12 with Will Smith</sub-title>
-  <desc lang="uk">With Will Smith, Jenna Coleman, Jamie Oliver and Tom Chaplin.</desc>
- </programme>
- <programme start="20261226044317 -0400" stop="20261226052545 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 24 Ep 12 with Emily Blunt</sub-title>
-  <desc lang="uk">With Emily Blunt, Lin-Manuel Miranda, Ben Whishaw and Emily Mortimer.</desc>
- </programme>
- <programme start="20261226052546 -0400" stop="20261226060839 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 20 Ep 3 with Amy Adams</sub-title>
-  <desc lang="uk">Guests include Niall Horan, Amy Adams, Jeremy Renner and Chris O'Dowd.</desc>
- </programme>
- <programme start="20261226060840 -0400" stop="20261226065046 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 15 Ep 6 with Jean Paul Gaultier</sub-title>
-  <desc lang="uk">STEPHEN MANGAN, JEAN PAUL GAULTIER and BARRY MANILOW.</desc>
- </programme>
- <programme start="20261226065047 -0400" stop="20261226072543 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 14 Ep 11 with Sylvester Stallone</sub-title>
-  <desc lang="uk">With Sylvester Stallone, Robert De Niro, Carey Mulligan, Jonah Hill and Jake Bugg.</desc>
- </programme>
- <programme start="20261226072544 -0400" stop="20261226080912 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 16 Ep 8 with Jennifer Aniston</sub-title>
-  <desc lang="uk">Graham talks to Jennifer Aniston, Jason Bateman, Judi Dench and Olly Murs.</desc>
- </programme>
- <programme start="20261226080913 -0400" stop="20261226085356 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 21 Ep 5 with Diane Keaton</sub-title>
-  <desc lang="uk">Guests include Diane Keaton, Jessica Chastain, Kevin Bacon and Michael Fassbender.</desc>
- </programme>
- <programme start="20261226085357 -0400" stop="20261226093936 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 20 Ep 19 with Sir Patrick Stewart</sub-title>
-  <desc lang="uk">Guests include Hugh Jackman, Sir Patrick Stewart, Sir Ian McKellen and James Blunt.</desc>
- </programme>
- <programme start="20261226093937 -0400" stop="20261226102850 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 25 Ep 6 with Will Smith</sub-title>
-  <desc lang="uk">With Will Smith, Naomi Scott, Kevin Hart and Octavia Spencer.</desc>
- </programme>
- <programme start="20261226102851 -0400" stop="20261226111619 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 24 Ep 4 with Sally Field</sub-title>
-  <desc lang="uk">With Sir Michael Caine, Chris Pine, Rami Malek, Sally Field and Christine and the Queens.</desc>
- </programme>
- <programme start="20261226111620 -0400" stop="20261226120013 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 21 Ep 4 with Goldie Hawn</sub-title>
-  <desc lang="uk">Graham's guests are Goldie Hawn, Amy Schumer, Orlando Bloom, and John Boyega.</desc>
- </programme>
- <programme start="20261226120014 -0400" stop="20261226124447 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 20 Ep 12 with Will Smith</sub-title>
-  <desc lang="uk">Guests include Will Smith, Helen Mirren, Naomie Harris, Martin Freeman and Katie Melua.</desc>
- </programme>
- <programme start="20261226124448 -0400" stop="20261226134018 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: New Years Eve Specials</title>
-  <sub-title lang="uk">New Year's Eve (2013) with Will Ferrell</sub-title>
-  <desc lang="uk">With Monty Python, the Collins sisters and the stars of Anchorman 2.</desc>
- </programme>
- <programme start="20261226134019 -0400" stop="20261226143141 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: New Years Eve Specials</title>
-  <sub-title lang="uk">New Years Eve (2014) with Liam Neeson</sub-title>
-  <desc lang="uk">A special New Year's edition of the Bafta award-winning talk show.</desc>
- </programme>
- <programme start="20261226143142 -0400" stop="20261226151304 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: New Years Eve Specials</title>
-  <sub-title lang="uk">New Year's Eve (2015) with Jennifer Lawrence</sub-title>
-  <desc lang="uk">BAFTA winning talk show featuring the biggest celebrities on television.</desc>
- </programme>
- <programme start="20261226151305 -0400" stop="20261226160603 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: New Years Eve Specials</title>
-  <sub-title lang="uk">New Year's Eve (2016) with Michael Fassbender</sub-title>
-  <desc lang="uk">Guests include Michael Fassbender, Marion Cotillard, James McAvoy, Frank Skinner.</desc>
- </programme>
- <programme start="20261226160604 -0400" stop="20261226165149 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 22 Ep 9 with Sir Elton John</sub-title>
-  <desc lang="uk">With Sir Elton John, Stephen Fry, Carey Mulligan, Robbie Williams and Pink.</desc>
- </programme>
- <programme start="20261226165150 -0400" stop="20261226173145 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 22 Ep 2 with Kate Winslet</sub-title>
-  <desc lang="uk">With Kate Winslet, Idris Elba, Chris Rock and music from Liam Gallagher.</desc>
- </programme>
- <programme start="20261226173146 -0400" stop="20261226181426 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 24 Ep 2 with Jamie Lee Curtis</sub-title>
-  <desc lang="uk">With Rowan Atkinson, Jamie Lee Curtis, Gary Barlow, Jeff Goldblum and Imelda May.</desc>
- </programme>
- <programme start="20261226181427 -0400" stop="20261226185545 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 23 Ep 12 with Cher</sub-title>
-  <desc lang="uk">With Cher, Christine Baranski, Rupert Everett, Natalie Dormer and Tom Odell.</desc>
- </programme>
- <programme start="20261226185546 -0400" stop="20261226193421 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 20 Ep 4 with Tom Cruise</sub-title>
-  <desc lang="uk">Guests include Tom Cruise, Cobie Smulders, Jude Law and Catherine Tate.</desc>
- </programme>
- <programme start="20261226193422 -0400" stop="20261226201625 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 20 Ep 8 with Tom Hanks</sub-title>
-  <desc lang="uk">Guests include Tom Hanks, Gemma Arterton, Joseph Gordon-Levitt, Mo Farah and Olly Murs.</desc>
- </programme>
- <programme start="20261226201626 -0400" stop="20261226205711 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 21 Ep 9 with Tom Cruise</sub-title>
-  <desc lang="uk">Graham is joined in the studio by Tom Cruise, Annabelle Wallis, Zac Efron and Beth Ditto.</desc>
- </programme>
- <programme start="20261226205712 -0400" stop="20261226213948 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 20 Ep 9 with Jennifer Lawrence</sub-title>
-  <desc lang="uk">Guests include Jennifer Lawrence, Chris Pratt, Jamie Oliver, Will.i.Am and Emeli Sande.</desc>
- </programme>
- <programme start="20261226213949 -0400" stop="20261226222138 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 22 Ep 12 with Will Smith</sub-title>
-  <desc lang="uk">With Will Smith, Jenna Coleman, Jamie Oliver and Tom Chaplin.</desc>
- </programme>
- <programme start="20261226222139 -0400" stop="20261226230408 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 24 Ep 12 with Emily Blunt</sub-title>
-  <desc lang="uk">With Emily Blunt, Lin-Manuel Miranda, Ben Whishaw and Emily Mortimer.</desc>
- </programme>
- <programme start="20261226230409 -0400" stop="20261226235004 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 24 Ep 14 with Timothée Chalamet</sub-title>
-  <desc lang="uk">With Laura Linney, Saoirse Ronan, Timothee Chalame, Stephen Mangan and The 1975.</desc>
- </programme>
- <programme start="20261226235005 -0400" stop="20261227003153 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 22 Ep 11 with Mark Hamill</sub-title>
-  <desc lang="uk">With Daisy Ridley, John Boyega, Gwendoline Christie, Mark Hamill and Sam Smith.</desc>
- </programme>
- <programme start="20261227003154 -0400" stop="20261227011754 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 24 Ep 5 with Emma Stone</sub-title>
-  <desc lang="uk">With Eddie Redmayne, Jude Law, Melissa McCarthy, Emma Stone and Rick Astley.</desc>
- </programme>
- <programme start="20261227011755 -0400" stop="20261227020221 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 22 Ep 13 with Tom Hanks</sub-title>
-  <desc lang="uk">With Tom Hanks, Anthony Joshua, Maisie Williams and music from First Aid Kit.</desc>
- </programme>
- <programme start="20261227020222 -0400" stop="20261227024814 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 21 Ep 10 with Rachel Weisz</sub-title>
-  <desc lang="uk">Anthony Joshua, Rachel Weisz, Greg Davies, Martin Freeman and Shawn Mendes join Graham.</desc>
- </programme>
- <programme start="20261227024815 -0400" stop="20261227033125 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 22 Ep 10 with Rebel Wilson</sub-title>
-  <desc lang="uk">With Jessica Chastain, Dawn French, Rebel Wilson, Dwayne Johnson and Noel Gallagher.</desc>
- </programme>
- <programme start="20261227033126 -0400" stop="20261227041901 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 22 Ep 3 with Nicole Kidman</sub-title>
-  <desc lang="uk">With Jane Fonda, Nicole Kidman, Colin Farrell, Bryan Cranston, Matt Lucas and Niall Horan.</desc>
- </programme>
- <programme start="20261227041902 -0400" stop="20261227050601 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 20 Ep 14 with Matthew McConaughey</sub-title>
-  <desc lang="uk">Guests include Matthew McConaughey, Christina Ricci, Josh Widdicombe and Ed Sheeran.</desc>
- </programme>
- <programme start="20261227050602 -0400" stop="20261227054559 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 24 Ep 1 with Lady Gaga</sub-title>
-  <desc lang="uk">With Bradley Cooper, Lady Gaga, Jodie Whittaker, Ryan Gosling and Rod Stewart.</desc>
- </programme>
- <programme start="20261227054600 -0400" stop="20261227062655 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 23 Ep 2 with Dwayne Johnson</sub-title>
-  <desc lang="uk">With Dwayne 'The Rock' Johnson, Naomie Harris, Martin Freeman and Roger Daltrey.</desc>
- </programme>
- <programme start="20261227062656 -0400" stop="20261227071000 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 25 Ep 10 with Andrew Scott</sub-title>
-  <desc lang="uk">With Andrew Scott, Stephen Fry, Paloma Faith, Lee Mack and music from Bastille.</desc>
- </programme>
- <programme start="20261227071001 -0400" stop="20261227075514 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 25 Ep 12 with Tom Hanks</sub-title>
-  <desc lang="uk">With Tom Hanks, Gwyneth Paltrow, Tom Holland, Jake Gyllenhaal and music from Stormzy.</desc>
- </programme>
- <programme start="20261227075515 -0400" stop="20261227084022 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 25 Ep 2 with Paul Rudd</sub-title>
-  <desc lang="uk">With Chris Hemsworth and Paul Rudd, Julianne Moore, Gloria Bell and Kit Harington.</desc>
- </programme>
- <programme start="20261227084023 -0400" stop="20261227092624 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 20 Ep 16 with Andrew Garfield</sub-title>
-  <desc lang="uk">Guests include Annette Bening, Andrew Garfield, Harriet Harman and Asa Butterfield.</desc>
- </programme>
- <programme start="20261227092625 -0400" stop="20261227100319 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show</title>
-  <sub-title lang="uk">Series 14 Ep 16 with Matt Damon</sub-title>
-  <desc lang="uk">Graham meets Matt Damon, Bill Murray, Hugh Bonneville, and Paloma Faith.</desc>
- </programme>
- <programme start="20261227100320 -0400" stop="20261227105430 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 20 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from the current series featuring a host of star guests.</desc>
- </programme>
- <programme start="20261227105431 -0400" stop="20261227114410 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 25 Compilation Episode</sub-title>
-  <desc lang="uk">Compilation of the best moments from the series.</desc>
- </programme>
- <programme start="20261227114411 -0400" stop="20261227123002 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 17 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from the chat show.</desc>
- </programme>
- <programme start="20261227123003 -0400" stop="20261227131601 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 22 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from the series as a host of celebrities join Graham on the sofa.</desc>
- </programme>
- <programme start="20261227131602 -0400" stop="20261227140826 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: New Years Eve Specials</title>
-  <sub-title lang="uk">New Year's Eve (2017) with Hugh Jackman</sub-title>
-  <desc lang="uk">With Hugh Jackman, Zac Efron, Zendaya, Suranne Jones, Gary Oldman and The Leading Ladies.</desc>
- </programme>
- <programme start="20261227140827 -0400" stop="20261227145604 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: New Years Eve Specials</title>
-  <sub-title lang="uk">New Year's Eve (2018) with Keira Knightley</sub-title>
-  <desc lang="uk">With Olivia Colman and Nicholas Hoult, Keira Knightley, Guy Pearce and Catherine Tate.</desc>
- </programme>
- <programme start="20261227145605 -0400" stop="20261227155135 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: New Years Eve Specials</title>
-  <sub-title lang="uk">New Year's Eve (2013) with Will Ferrell</sub-title>
-  <desc lang="uk">With Monty Python, the Collins sisters and the stars of Anchorman 2.</desc>
- </programme>
- <programme start="20261227155136 -0400" stop="20261227164258 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: New Years Eve Specials</title>
-  <sub-title lang="uk">New Years Eve (2014) with Liam Neeson</sub-title>
-  <desc lang="uk">A special New Year's edition of the Bafta award-winning talk show.</desc>
- </programme>
- <programme start="20261227164259 -0400" stop="20261227172959 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 18 Compilation Episode</sub-title>
-  <desc lang="uk">Graham presents a selection of highlights from this series.</desc>
- </programme>
- <programme start="20261227173000 -0400" stop="20261227180356 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 14 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from series 14 of the talk show. We recall Graham's best moments with a host of stars.</desc>
- </programme>
- <programme start="20261227180357 -0400" stop="20261227185103 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 19 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from Series 19, featuring a range of guests from this series.</desc>
- </programme>
- <programme start="20261227185104 -0400" stop="20261227193131 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 16 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from series 16 of the BAFTA-award-winning talk show.</desc>
- </programme>
- <programme start="20261227193132 -0400" stop="20261227202237 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 23 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from the current series.</desc>
- </programme>
- <programme start="20261227202238 -0400" stop="20261227211215 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 24 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from the current series.</desc>
- </programme>
- <programme start="20261227211216 -0400" stop="20261227220556 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 21 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from the 21st series of The Graham Norton Show.</desc>
- </programme>
- <programme start="20261227220557 -0400" stop="20261227225706 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 20 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from the current series featuring a host of star guests.</desc>
- </programme>
- <programme start="20261227225707 -0400" stop="20261227234647 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 25 Compilation Episode</sub-title>
-  <desc lang="uk">Compilation of the best moments from the series.</desc>
- </programme>
- <programme start="20261227234648 -0400" stop="20261228003239 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 17 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from the chat show.</desc>
- </programme>
- <programme start="20261228003240 -0400" stop="20261228011839 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 22 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from the series as a host of celebrities join Graham on the sofa.</desc>
- </programme>
- <programme start="20261228011840 -0400" stop="20261228015827 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 15 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights of the talk show with guests including TOM CRUISE, CAMERON DIAZ, GARY OLDMAN and many more.</desc>
- </programme>
- <programme start="20261228015828 -0400" stop="20261228024528 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 18 Compilation Episode</sub-title>
-  <desc lang="uk">Graham presents a selection of highlights from this series.</desc>
- </programme>
- <programme start="20261228024529 -0400" stop="20261228031925 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 14 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from series 14 of the talk show. We recall Graham's best moments with a host of stars.</desc>
- </programme>
- <programme start="20261228031926 -0400" stop="20261228040632 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 19 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from Series 19, featuring a range of guests from this series.</desc>
- </programme>
- <programme start="20261228040633 -0400" stop="20261228044700 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 16 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from series 16 of the BAFTA-award-winning talk show.</desc>
- </programme>
- <programme start="20261228044701 -0400" stop="20261228053806 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 23 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from the current series.</desc>
- </programme>
- <programme start="20261228053807 -0400" stop="20261228062744 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 24 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from the current series.</desc>
- </programme>
- <programme start="20261228062745 -0400" stop="20261228072125 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 21 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from the 21st series of The Graham Norton Show.</desc>
- </programme>
- <programme start="20261228072126 -0400" stop="20261228081235 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 20 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from the current series featuring a host of star guests.</desc>
- </programme>
- <programme start="20261228081236 -0400" stop="20261228090216 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 25 Compilation Episode</sub-title>
-  <desc lang="uk">Compilation of the best moments from the series.</desc>
- </programme>
- <programme start="20261228090217 -0400" stop="20261228094808 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 17 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from the chat show.</desc>
- </programme>
- <programme start="20261228094809 -0400" stop="20261228103408 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 22 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from the series as a host of celebrities join Graham on the sofa.</desc>
- </programme>
- <programme start="20261228103409 -0400" stop="20261228111356 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 15 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights of the talk show with guests including TOM CRUISE, CAMERON DIAZ, GARY OLDMAN and many more.</desc>
- </programme>
- <programme start="20261228111357 -0400" stop="20261228120057 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 18 Compilation Episode</sub-title>
-  <desc lang="uk">Graham presents a selection of highlights from this series.</desc>
- </programme>
- <programme start="20261228120058 -0400" stop="20261228123452 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 14 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from series 14 of the talk show. We recall Graham's best moments with a host of stars.</desc>
- </programme>
- <programme start="20261228123453 -0400" stop="20261228132613 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: New Years Eve Specials</title>
-  <sub-title lang="uk">New Years Eve (2014) with Liam Neeson</sub-title>
-  <desc lang="uk">A special New Year's edition of the Bafta award-winning talk show.</desc>
- </programme>
- <programme start="20261228132614 -0400" stop="20261228141734 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: New Years Eve Specials</title>
-  <sub-title lang="uk">New Years Eve (2014) with Liam Neeson</sub-title>
-  <desc lang="uk">A special New Year's edition of the Bafta award-winning talk show.</desc>
- </programme>
- <programme start="20261228141735 -0400" stop="20261228150959 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: New Years Eve Specials</title>
-  <sub-title lang="uk">New Year's Eve (2017) with Hugh Jackman</sub-title>
-  <desc lang="uk">With Hugh Jackman, Zac Efron, Zendaya, Suranne Jones, Gary Oldman and The Leading Ladies.</desc>
- </programme>
- <programme start="20261228151000 -0400" stop="20261228155739 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: New Years Eve Specials</title>
-  <sub-title lang="uk">New Year's Eve (2018) with Keira Knightley</sub-title>
-  <desc lang="uk">With Olivia Colman and Nicholas Hoult, Keira Knightley, Guy Pearce and Catherine Tate.</desc>
- </programme>
- <programme start="20261228155740 -0400" stop="20261228163808 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 16 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from series 16 of the BAFTA-award-winning talk show.</desc>
- </programme>
- <programme start="20261228163809 -0400" stop="20261228172913 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 23 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from the current series.</desc>
- </programme>
- <programme start="20261228172914 -0400" stop="20261228181852 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 24 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from the current series.</desc>
- </programme>
- <programme start="20261228181853 -0400" stop="20261228191233 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 21 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from the 21st series of The Graham Norton Show.</desc>
- </programme>
- <programme start="20261228191234 -0400" stop="20261228200343 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 20 Compilation Episode</sub-title>
-  <desc lang="uk">A compilation of highlights from the current series featuring a host of star guests.</desc>
- </programme>
- <programme start="20261228200344 -0400" stop="20261228205324 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 25 Compilation Episode</sub-title>
-  <desc lang="uk">Compilation of the best moments from the series.</desc>
- </programme>
- <programme start="20261228205325 -0400" stop="20261228213915 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 17 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from the chat show.</desc>
- </programme>
- <programme start="20261228213916 -0400" stop="20261228222516 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 22 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from the series as a host of celebrities join Graham on the sofa.</desc>
- </programme>
- <programme start="20261228222517 -0400" stop="20261228230503 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 15 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights of the talk show with guests including TOM CRUISE, CAMERON DIAZ, GARY OLDMAN and many more.</desc>
- </programme>
- <programme start="20261228230504 -0400" stop="20261228235205 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 18 Compilation Episode</sub-title>
-  <desc lang="uk">Graham presents a selection of highlights from this series.</desc>
- </programme>
- <programme start="20261228235206 -0400" stop="20261229002602 -0400" channel="thegrahamnortonshow.uk">
-  <title lang="uk">The Graham Norton Show: Compilations</title>
-  <sub-title lang="uk">Series 14 Compilation Episode</sub-title>
-  <desc lang="uk">Highlights from series 14 of the talk show. We recall Graham's best moments with a host of stars.</desc>
- </programme>
- <programme start="20261226070000 +0000" stop="20261226130000 +0000" channel="pbsamerica.uk">
-  <title>Programmes return at 1pm</title>
-  <desc>Programmes return at 1pm</desc>
- </programme>
- <programme start="20261226130000 +0000" stop="20261226141000 +0000" channel="pbsamerica.uk">
-  <title>The Anti-Soviet Fighters</title>
-  <desc>The resistance of a handful of Lithuanian, Latvian and Estonian partisans against the Soviet Union's stranglehold on their territory at the end of WWII. (S)</desc>
- </programme>
- <programme start="20261226141000 +0000" stop="20261226163000 +0000" channel="pbsamerica.uk">
-  <title>Country Music</title>
-  <desc>Rub (Beginnings - 1933): After centuries percolating in America's immigrant and racial mix, particularly in the South, so-called hillbilly music begins to reach more people. (Part 1 of 8)</desc>
- </programme>
- <programme start="20261226163000 +0000" stop="20261226185500 +0000" channel="pbsamerica.uk">
-  <title>Country Music</title>
-  <desc>Hard Times (1933-1945): During the Depression and WWII, country music thrives. Gene Autry starts a singing cowboy craze and Bob Wills adapts jazz's big band sound to create Texas Swing. (Part 2 of 8)</desc>
- </programme>
- <programme start="20261226185500 +0000" stop="20261226211500 +0000" channel="pbsamerica.uk">
-  <title>Country Music</title>
-  <desc>Hillbilly Shakespeare (1945-1953): Country music adapts to the cultural changes of post-war society. New sounds emerge, such as bluegrass and honky tonk. (Part 3 of 8)</desc>
- </programme>
- <programme start="20261226211500 +0000" stop="20261227000000 +0000" channel="pbsamerica.uk">
-  <title>Country Music</title>
-  <desc>I Can't Stop Loving You (1953-1963): In Memphis, blues and hillbilly music merge at Sun Studios, giving birth to rockabilly, the precursor of rock 'n' roll. (Part 4 of 8)</desc>
- </programme>
- <programme start="20261227000000 +0000" stop="20261227060000 +0000" channel="pbsamerica.uk">
-  <title>Programmes return at 1pm</title>
-  <desc>Programmes return at 1pm</desc>
- </programme>
- <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="pbsamerica.uk">
-  <title>Programmes return at 1pm</title>
-  <desc>Programmes return at 1pm</desc>
- </programme>
- <programme start="20261226030155 -0400" stop="20261226035038 -0400" channel="historyhit.uk">
-  <title lang="uk">Princess Catherine: A New Kind of Queen</title>
-  <desc lang="uk">Princess of Wales, and Prince William are revolutionizing the royal family by raising their modern family.</desc>
+ <programme start="20261226165055 +0000" stop="20261226174041 +0000" channel="autentictravel.de">
+  <title>Ireland</title>
+  <sub-title>the Emerald Isle Rediscovered - S1 E01</sub-title>
+  <desc>In the rocky north-west of Ireland in particular, life mostly takes place on the coast.</desc>
  </programme>
  <programme start="20261226035039 -0400" stop="20261226044318 -0400" channel="historyhit.uk">
   <title lang="uk">Catherine: 21st Century Princess</title>
@@ -18133,596 +17411,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title lang="uk">Warriors of Tokugawa</sub-title>
   <desc lang="uk">Peter Lee reflects on Seoul's change and the restoration of Korea's royal heritage.</desc>
  </programme>
- <programme start="20261226070000 +0000" stop="20261226110000 +0000" channel="curiositynow.uk">
-  <title lang="en">Curiosity NOW</title>
- </programme>
- <programme start="20261226110000 +0000" stop="20261226150000 +0000" channel="curiositynow.uk">
-  <title lang="en">Curiosity NOW</title>
- </programme>
- <programme start="20261226150000 +0000" stop="20261226190000 +0000" channel="curiositynow.uk">
-  <title lang="en">Curiosity NOW</title>
- </programme>
- <programme start="20261226190000 +0000" stop="20261226230000 +0000" channel="curiositynow.uk">
-  <title lang="en">Curiosity NOW</title>
- </programme>
- <programme start="20261226230000 +0000" stop="20261227030000 +0000" channel="curiositynow.uk">
-  <title lang="en">Curiosity NOW</title>
- </programme>
- <programme start="20261227030000 +0000" stop="20261227110000 +0000" channel="curiositynow.uk">
-  <title lang="en">Curiosity NOW</title>
- </programme>
- <programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="curiositynow.uk">
-  <title lang="en">Titans: The Rise of Hollywood</title>
-  <sub-title lang="en">Battling the Trust</sub-title>
-  <desc lang="en">At the dawn of the 20th Century, immigrant entrepreneur Carl Laemmle looks to cash in on America's growing fascination with moving pictures; but as he starts to build an industry, he comes up against a powerful cartel headed by Thomas Edison.</desc>
-  <category lang="en">Docudrama</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="curiositynow.uk">
-  <title lang="en">Titans: The Rise of Hollywood</title>
-  <sub-title lang="en">Escape From New York</sub-title>
-  <desc lang="en">Edison's stranglehold on the moving picture industry forces Laemmle and his band of renegade filmmakers to flee to Cuba, but not before he signs a promising young actress named Mary Pickford.</desc>
-  <category lang="en">Docudrama</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261227130000 +0000" stop="20261227140000 +0000" channel="curiositynow.uk">
-  <title lang="en">Titans: The Rise of Hollywood</title>
-  <sub-title lang="en">Rise of the Studios</sub-title>
-  <desc lang="en">To outdo his rivals, Laemmle builds a massive film factory in Hollywood called Universal City.</desc>
-  <category lang="en">Docudrama</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="curiositynow.uk">
-  <title lang="en">Titans: The Rise of Hollywood</title>
-  <sub-title lang="en">Sin City</sub-title>
-  <desc lang="en">As Hollywood goes from a dusty farm town to a bustling metropolis, the balance of power shifts in favor of the stars; titans like Paramount's Zukor are now forced to pay huge contracts to top actors to keep them happy.</desc>
-  <category lang="en">Docudrama</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="curiositynow.uk">
-  <title lang="en">Titans: The Rise of Hollywood</title>
-  <sub-title lang="en">The Talkies</sub-title>
-  <desc lang="en">By 1925, Zukor's Paramount Pictures, Laemmle's Universal Pictures, and Mayer's MGM are some of the most profitable businesses in the country.</desc>
-  <category lang="en">Docudrama</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="curiositynow.uk">
-  <title lang="en">Titans: The Rise of Hollywood</title>
-  <sub-title lang="en">Fall of the Moguls</sub-title>
-  <desc lang="en">The Warners' film "The Jazz Singer" proves to the world that "talkies" are here to stay.</desc>
-  <category lang="en">Docudrama</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="curiositynow.uk">
-  <title lang="en">Titans: The Rise of Hollywood</title>
-  <sub-title lang="en">Battling the Trust</sub-title>
-  <desc lang="en">At the dawn of the 20th Century, immigrant entrepreneur Carl Laemmle looks to cash in on America's growing fascination with moving pictures; but as he starts to build an industry, he comes up against a powerful cartel headed by Thomas Edison.</desc>
-  <category lang="en">Docudrama</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="curiositynow.uk">
-  <title lang="en">Titans: The Rise of Hollywood</title>
-  <sub-title lang="en">Escape From New York</sub-title>
-  <desc lang="en">Edison's stranglehold on the moving picture industry forces Laemmle and his band of renegade filmmakers to flee to Cuba, but not before he signs a promising young actress named Mary Pickford.</desc>
-  <category lang="en">Docudrama</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="curiositynow.uk">
-  <title lang="en">Titans: The Rise of Hollywood</title>
-  <sub-title lang="en">Rise of the Studios</sub-title>
-  <desc lang="en">To outdo his rivals, Laemmle builds a massive film factory in Hollywood called Universal City.</desc>
-  <category lang="en">Docudrama</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="curiositynow.uk">
-  <title lang="en">Titans: The Rise of Hollywood</title>
-  <sub-title lang="en">Sin City</sub-title>
-  <desc lang="en">As Hollywood goes from a dusty farm town to a bustling metropolis, the balance of power shifts in favor of the stars; titans like Paramount's Zukor are now forced to pay huge contracts to top actors to keep them happy.</desc>
-  <category lang="en">Docudrama</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="curiositynow.uk">
-  <title lang="en">Titans: The Rise of Hollywood</title>
-  <sub-title lang="en">The Talkies</sub-title>
-  <desc lang="en">By 1925, Zukor's Paramount Pictures, Laemmle's Universal Pictures, and Mayer's MGM are some of the most profitable businesses in the country.</desc>
-  <category lang="en">Docudrama</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="curiositynow.uk">
-  <title lang="en">Titans: The Rise of Hollywood</title>
-  <sub-title lang="en">Fall of the Moguls</sub-title>
-  <desc lang="en">The Warners' film "The Jazz Singer" proves to the world that "talkies" are here to stay.</desc>
-  <category lang="en">Docudrama</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261227230000 +0000" stop="20261228000100 +0000" channel="curiositynow.uk">
-  <title lang="en">History: The Interesting Bits</title>
-  <sub-title lang="en">How to Be President</sub-title>
-  <desc lang="en">A look at the men and women who've run and, in some cases, won the Oval Office.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">History</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228000100 +0000" stop="20261228010200 +0000" channel="curiositynow.uk">
-  <title lang="en">History: The Interesting Bits</title>
-  <sub-title lang="en">How to Get Away with It</sub-title>
-  <desc lang="en">A look at some of history's criminals, con artists, frauds and fakes, from Adam Worth, the 19th-century inspiration for Professor Moriarty, to a jewel thief named Diamond Doris and a count who sold the Eiffel Tower to gullible buyers twice.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">History</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228010200 +0000" stop="20261228020300 +0000" channel="curiositynow.uk">
-  <title lang="en">History: The Interesting Bits</title>
-  <sub-title lang="en">How to Keep a Secret</sub-title>
-  <desc lang="en">A look at espionage; meeting spies from Delilah to Roald Dahl and along the way revealing the real model for James Bond.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">History</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228020300 +0000" stop="20261228030400 +0000" channel="curiositynow.uk">
-  <title lang="en">History: The Interesting Bits</title>
-  <sub-title lang="en">How to Start a War</sub-title>
-  <desc lang="en">A look at wars that lasted for centuries and others that were over in minutes, as well as the difficulty of ending a war; the possibility of starting a war over almost anything, from an unprovoked invasion to a lost ear, a pastry or a stolen bucket.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">History</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228030400 +0000" stop="20261228040500 +0000" channel="curiositynow.uk">
-  <title lang="en">History: The Interesting Bits</title>
-  <sub-title lang="en">How To Make A Fortune</sub-title>
-  <desc lang="en">Throughout history, men and women have dedicated themselves to raking in wealth in the form of old money, new money and blood money; a look at how they got it, spent it and how it affected their happiness, from Robber Barons to Mansa Musa of Mali.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">History</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228040500 +0000" stop="20261228050700 +0000" channel="curiositynow.uk">
-  <title lang="en">History: The Interesting Bits</title>
-  <sub-title lang="en">How To Fall In Love</sub-title>
-  <desc lang="en">Exploring why, from Liz Taylor to Attila the Hun, pain doesn't stop people from looking for love; how love is a driver of history, costing royalty their heads, generals their victories, and many people their sanity.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">History</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228050700 +0000" stop="20261228060800 +0000" channel="curiositynow.uk">
-  <title lang="en">History: The Interesting Bits</title>
-  <sub-title lang="en">How to Be President</sub-title>
-  <desc lang="en">A look at the men and women who've run and, in some cases, won the Oval Office.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">History</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228060800 +0000" stop="20261228070900 +0000" channel="curiositynow.uk">
-  <title lang="en">History: The Interesting Bits</title>
-  <sub-title lang="en">How to Get Away with It</sub-title>
-  <desc lang="en">A look at some of history's criminals, con artists, frauds and fakes, from Adam Worth, the 19th-century inspiration for Professor Moriarty, to a jewel thief named Diamond Doris and a count who sold the Eiffel Tower to gullible buyers twice.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">History</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228070900 +0000" stop="20261228081000 +0000" channel="curiositynow.uk">
-  <title lang="en">History: The Interesting Bits</title>
-  <sub-title lang="en">How to Keep a Secret</sub-title>
-  <desc lang="en">A look at espionage; meeting spies from Delilah to Roald Dahl and along the way revealing the real model for James Bond.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">History</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228081000 +0000" stop="20261228091100 +0000" channel="curiositynow.uk">
-  <title lang="en">History: The Interesting Bits</title>
-  <sub-title lang="en">How to Start a War</sub-title>
-  <desc lang="en">A look at wars that lasted for centuries and others that were over in minutes, as well as the difficulty of ending a war; the possibility of starting a war over almost anything, from an unprovoked invasion to a lost ear, a pastry or a stolen bucket.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">History</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228091100 +0000" stop="20261228110000 +0000" channel="curiositynow.uk">
-  <title lang="en">History: The Interesting Bits</title>
-  <sub-title lang="en">How To Make A Fortune</sub-title>
-  <desc lang="en">Throughout history, men and women have dedicated themselves to raking in wealth in the form of old money, new money and blood money; a look at how they got it, spent it and how it affected their happiness, from Robber Barons to Mansa Musa of Mali.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">History</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="curiositynow.uk">
-  <title lang="en">Age of Big Cats</title>
-  <sub-title lang="en">Origins</sub-title>
-  <desc lang="en">Saber-tooths rule the Pleistocene Era but the arrival of the new cats, early snow leopards, cheetahs and jaguars, mark a turning point in the evolutionary track.</desc>
-  <category lang="en">Nature</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228120000 +0000" stop="20261228130100 +0000" channel="curiositynow.uk">
-  <title lang="en">Age of Big Cats</title>
-  <sub-title lang="en">World Domination</sub-title>
-  <desc lang="en">The era of the sabretooth is over and the biggest big cats ever, the lion and the tiger, become the kings of their respective habitats.</desc>
-  <category lang="en">Nature</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228130100 +0000" stop="20261228140100 +0000" channel="curiositynow.uk">
-  <title lang="en">Age of Big Cats</title>
-  <sub-title lang="en">Survivors</sub-title>
-  <desc lang="en">Changes the planet has undergone affects big cats, from the almost complete disappearance of American wildlife to the rise of man; threats to big cats' survival.</desc>
-  <category lang="en">Nature</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228140100 +0000" stop="20261228143100 +0000" channel="curiositynow.uk">
-  <title lang="en">Sea Hunters</title>
-  <sub-title lang="en">Humpback Gang</sub-title>
-  <desc lang="en">Every spring in Norway, the whales use a clever hunting technique called "bubble feeding" to catch quantities of herring; when they spot a shoal of herrings, they begin to encircle the herring.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228143100 +0000" stop="20261228150100 +0000" channel="curiositynow.uk">
-  <title lang="en">Sea Hunters</title>
-  <sub-title lang="en">Orcas vs. Humpback</sub-title>
-  <desc lang="en">Marine biologists Eve Jourdain and Richard Kaoliussen have spent two years studying the orcas in Norway, where they have adapted the carousel technique to their habitat.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228150100 +0000" stop="20261228153100 +0000" channel="curiositynow.uk">
-  <title lang="en">Sea Hunters</title>
-  <sub-title lang="en">Sea Lions vs. Orcas</sub-title>
-  <desc lang="en">In the depths of the ocean, swift and agile sea lions perform incredible underwater maneuvers to outwit their enemies; on the beaches of Patagonia, as a sea lion pup learns to swim, predators are preparing an attack on him that will be fatal.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228153100 +0000" stop="20261228160100 +0000" channel="curiositynow.uk">
-  <title lang="en">Sea Hunters</title>
-  <sub-title lang="en">Dolphins and Gannets</sub-title>
-  <desc lang="en">Cape Gannets are tough hunters flying over the coasts for their favorite prey: shoals of sardines.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228160100 +0000" stop="20261228163100 +0000" channel="curiositynow.uk">
-  <title lang="en">Sea Hunters</title>
-  <sub-title lang="en">Seals vs. Hyenas</sub-title>
-  <desc lang="en">Under the burning sun of Cape Cross, large colonies of seals gather on Namibia's Skeleton Coast; the males patrol the territory to protect their females and young; new predators are coming from the land, forcing them to learn new defense behaviors.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228163100 +0000" stop="20261228170100 +0000" channel="curiositynow.uk">
-  <title lang="en">Sea Hunters</title>
-  <sub-title lang="en">Whales vs. Gulls</sub-title>
-  <desc lang="en">In the heart of the Valdez Peninsula in Patagonia, whales are regularly hunted by a predator whose diminutive size hides its gruesome intentions; the seagull forces whales to dive deep into the depths, away from essential oxygen and light.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228170100 +0000" stop="20261228180200 +0000" channel="curiositynow.uk">
-  <title lang="en">Age of Big Cats</title>
-  <sub-title lang="en">Origins</sub-title>
-  <desc lang="en">Saber-tooths rule the Pleistocene Era but the arrival of the new cats, early snow leopards, cheetahs and jaguars, mark a turning point in the evolutionary track.</desc>
-  <category lang="en">Nature</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228180200 +0000" stop="20261228190200 +0000" channel="curiositynow.uk">
-  <title lang="en">Age of Big Cats</title>
-  <sub-title lang="en">World Domination</sub-title>
-  <desc lang="en">The era of the sabretooth is over and the biggest big cats ever, the lion and the tiger, become the kings of their respective habitats.</desc>
-  <category lang="en">Nature</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228190200 +0000" stop="20261228200300 +0000" channel="curiositynow.uk">
-  <title lang="en">Age of Big Cats</title>
-  <sub-title lang="en">Survivors</sub-title>
-  <desc lang="en">Changes the planet has undergone affects big cats, from the almost complete disappearance of American wildlife to the rise of man; threats to big cats' survival.</desc>
-  <category lang="en">Nature</category>
-  <category lang="en">Documentary</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228200300 +0000" stop="20261228203300 +0000" channel="curiositynow.uk">
-  <title lang="en">Sea Hunters</title>
-  <sub-title lang="en">Humpback Gang</sub-title>
-  <desc lang="en">Every spring in Norway, the whales use a clever hunting technique called "bubble feeding" to catch quantities of herring; when they spot a shoal of herrings, they begin to encircle the herring.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228203300 +0000" stop="20261228210300 +0000" channel="curiositynow.uk">
-  <title lang="en">Sea Hunters</title>
-  <sub-title lang="en">Orcas vs. Humpback</sub-title>
-  <desc lang="en">Marine biologists Eve Jourdain and Richard Kaoliussen have spent two years studying the orcas in Norway, where they have adapted the carousel technique to their habitat.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228210300 +0000" stop="20261228213300 +0000" channel="curiositynow.uk">
-  <title lang="en">Sea Hunters</title>
-  <sub-title lang="en">Sea Lions vs. Orcas</sub-title>
-  <desc lang="en">In the depths of the ocean, swift and agile sea lions perform incredible underwater maneuvers to outwit their enemies; on the beaches of Patagonia, as a sea lion pup learns to swim, predators are preparing an attack on him that will be fatal.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228213300 +0000" stop="20261228220300 +0000" channel="curiositynow.uk">
-  <title lang="en">Sea Hunters</title>
-  <sub-title lang="en">Dolphins and Gannets</sub-title>
-  <desc lang="en">Cape Gannets are tough hunters flying over the coasts for their favorite prey: shoals of sardines.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228220300 +0000" stop="20261228223300 +0000" channel="curiositynow.uk">
-  <title lang="en">Sea Hunters</title>
-  <sub-title lang="en">Seals vs. Hyenas</sub-title>
-  <desc lang="en">Under the burning sun of Cape Cross, large colonies of seals gather on Namibia's Skeleton Coast; the males patrol the territory to protect their females and young; new predators are coming from the land, forcing them to learn new defense behaviors.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228223300 +0000" stop="20261228230000 +0000" channel="curiositynow.uk">
-  <title lang="en">Sea Hunters</title>
-  <sub-title lang="en">Whales vs. Gulls</sub-title>
-  <desc lang="en">In the heart of the Valdez Peninsula in Patagonia, whales are regularly hunted by a predator whose diminutive size hides its gruesome intentions; the seagull forces whales to dive deep into the depths, away from essential oxygen and light.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228230000 +0000" stop="20261228233400 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">The Dogs of Hurricane Dorian</sub-title>
-  <desc lang="en">Using an infrared camera strapped onto his drone, Doug Thron travels to the heart of disaster zones to locate and rescue the animals who have been left behind.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261228233400 +0000" stop="20261229000600 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Lost Dogs of Louisiana</sub-title>
-  <desc lang="en">In the wake of Hurricane Laura, Doug heads to Louisiana to help a local firefighter find his lost dog and begin rescue operations in the hard-hit city of Lake Charles.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229000600 +0000" stop="20261229004200 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">13 Days After Hurricane Laura</sub-title>
-  <desc lang="en">With the help of expert animal rescuer Aja Estro, Doug continues his tireless search and rescue missions across the city of Lake Charles following Hurricane Laura.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229004200 +0000" stop="20261229011600 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Oregon Fire Cats</sub-title>
-  <desc lang="en">Doug ventures into the charred neighborhoods of Talent, Ore., with old friend Shannon Jay to save any of the unlucky felines left behind in the wildfire evacuations.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229011600 +0000" stop="20261229015100 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Puerto Rico Rescue Pups</sub-title>
-  <desc lang="en">Doug is called to Puerto Rico to help old friend and rescue partner Aja Estro with the massive stray dog population and hoarding cases across the island.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229015100 +0000" stop="20261229022600 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Chasing Ghost</sub-title>
-  <desc lang="en">Doug checks in on some of the dogs he's rescued before turning his attention to the high desert outside Los Angeles and a boxer who's spent 15 months fending for itself in the wild.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229022600 +0000" stop="20261229025600 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Island Dogs</sub-title>
-  <desc lang="en">Doug takes his drone to the Dominican Republic after a call for help from a local rescuer.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229025600 +0000" stop="20261229032600 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Urban Hyenas</sub-title>
-  <desc lang="en">Doug travels to Malawi, in Central Africa, to work with hyena researchers.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229032600 +0000" stop="20261229035700 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Bats of Malawi</sub-title>
-  <desc lang="en">In addition to rescue, Doug Thron is committed to conserving wild habitats for biodiversity.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229035700 +0000" stop="20261229042700 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Dixie Fire Foxes</sub-title>
-  <desc lang="en">After the Dixie Fire devastates the tiny CA town of Greenville, Doug heads in with his old friend Shannon Jay to rescue the lost cats that have been left behind in the burn zone.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229042700 +0000" stop="20261229045700 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Tornado Town</sub-title>
-  <desc lang="en">Doug takes his drone to Kentucky where an unprecedented winter tornado has just ripped through.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229045700 +0000" stop="20261229053000 +0000" channel="curiositynow.uk">
-  <title lang="en">My Wild Backyard</title>
-  <sub-title lang="en">Manyoni Reserve</sub-title>
-  <desc lang="en">Ecologist Karen Odendaal conducts a tour of the Manyoni Private Game Reserve in the heart of Zululand, South Africa, to meet iconic types of wildlife and see how their future is being protected.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Nature</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229053000 +0000" stop="20261229060400 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">The Dogs of Hurricane Dorian</sub-title>
-  <desc lang="en">Using an infrared camera strapped onto his drone, Doug Thron travels to the heart of disaster zones to locate and rescue the animals who have been left behind.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229060400 +0000" stop="20261229063700 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Lost Dogs of Louisiana</sub-title>
-  <desc lang="en">In the wake of Hurricane Laura, Doug heads to Louisiana to help a local firefighter find his lost dog and begin rescue operations in the hard-hit city of Lake Charles.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229063700 +0000" stop="20261229071200 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">13 Days After Hurricane Laura</sub-title>
-  <desc lang="en">With the help of expert animal rescuer Aja Estro, Doug continues his tireless search and rescue missions across the city of Lake Charles following Hurricane Laura.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229071200 +0000" stop="20261229074700 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Oregon Fire Cats</sub-title>
-  <desc lang="en">Doug ventures into the charred neighborhoods of Talent, Ore., with old friend Shannon Jay to save any of the unlucky felines left behind in the wildfire evacuations.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229074700 +0000" stop="20261229082100 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Puerto Rico Rescue Pups</sub-title>
-  <desc lang="en">Doug is called to Puerto Rico to help old friend and rescue partner Aja Estro with the massive stray dog population and hoarding cases across the island.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229082100 +0000" stop="20261229085600 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Chasing Ghost</sub-title>
-  <desc lang="en">Doug checks in on some of the dogs he's rescued before turning his attention to the high desert outside Los Angeles and a boxer who's spent 15 months fending for itself in the wild.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229085600 +0000" stop="20261229092600 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Island Dogs</sub-title>
-  <desc lang="en">Doug takes his drone to the Dominican Republic after a call for help from a local rescuer.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229092600 +0000" stop="20261229095700 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Urban Hyenas</sub-title>
-  <desc lang="en">Doug travels to Malawi, in Central Africa, to work with hyena researchers.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229095700 +0000" stop="20261229102700 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Bats of Malawi</sub-title>
-  <desc lang="en">In addition to rescue, Doug Thron is committed to conserving wild habitats for biodiversity.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261229102700 +0000" stop="20261229110000 +0000" channel="curiositynow.uk">
-  <title lang="en">Doug to the Rescue</title>
-  <sub-title lang="en">Dixie Fire Foxes</sub-title>
-  <desc lang="en">After the Dixie Fire devastates the tiny CA town of Greenville, Doug heads in with his old friend Shannon Jay to rescue the lost cats that have been left behind in the burn zone.</desc>
-  <category lang="en">Documentary</category>
-  <category lang="en">Animals</category>
-  <category lang="en">Bingeworthy</category>
-  <category lang="en">Explore</category>
- </programme>
- <programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="getfactual.us">
-  <title lang="en">The Industry of War</title>
-  <desc lang="en">Adolf Hitler is determined to rebuild Germany’s military strength after its humiliating defeat in the First World War by stealing raw materials from abroad.</desc>
-  <category lang="en">Explore</category>
- </programme>
  <programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="getfactual.us">
   <title lang="en">A Culture of Control</title>
   <desc lang="en">Adolf Hitler is determined to change the way German people think and feel by creating a new, Nazi form of art and culture. He takes control of all forms of media to spread Nazi propaganda.</desc>
@@ -19078,10 +17766,9 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <desc lang="en">Discover a darkly humorous British ploy that helped the 1943 landing in Sicily.</desc>
   <category lang="en">Explore</category>
  </programme>
- <programme start="20261226065100 +0000" stop="20261226075500 +0000" channel="wonder.uk">
-  <title lang="en">Engineering The Future</title>
-  <sub-title lang="en">The Race to Space</sub-title>
-  <desc lang="en">Tiny satellites, big impact dive into the wild world of satellite swarms!</desc>
+ <programme start="20261229104500 +0000" stop="20261229114500 +0000" channel="getfactual.us">
+  <title lang="en">The Spy who Saved the World</title>
+  <desc lang="en">Discover how a Soviet Intelligence officer avoided WWIII.</desc>
   <category lang="en">Explore</category>
  </programme>
  <programme start="20261226075500 +0000" stop="20261226085600 +0000" channel="wonder.uk">
@@ -19565,9 +18252,11 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <desc lang="en">NASA's SOFIA, a modified 747, serves as a flying observatory to explore the universe.</desc>
   <category lang="en">Explore</category>
  </programme>
- <programme start="20261226100800 +0000" stop="20261226105830 +0000" channel="autentichistory.de">
-  <title>Berlin</title>
-  <desc>Survival, that is what drives the Germans in the first post-war years. Life is marked by destruction, hunger.</desc>
+ <programme start="20261229110800 +0000" stop="20261229120100 +0000" channel="wonder.uk">
+  <title lang="en">Mighty Ships</title>
+  <sub-title lang="en">USS Gravely</sub-title>
+  <desc lang="en">Norwegian Epic loads in Miami for 7-day Caribbean cruise aboard the latest modern luxury ship.</desc>
+  <category lang="en">Explore</category>
  </programme>
  <programme start="20261226105830 +0000" stop="20261226114738 +0000" channel="autentichistory.de">
   <title>Hamburg</title>
@@ -19603,9 +18292,10 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title>The Executed of Occupied Paris</sub-title>
   <desc>Franz Stock, chaplain in Nazi-occupied Paris, gave dignity to condemned prisoners, recording 863 deaths.</desc>
  </programme>
- <programme start="20261226083853 +0000" stop="20261226102913 +0000" channel="adventureearth.de">
-  <title>Project Antarctica</title>
-  <desc>Why don't you do something sensible? - Tim, Michael and Dennis have heard this sentence more than once since their school days when they professed their dream jobs: Artist, photographer, filmmaker. And they went on to say that some dreams had to remain dreams, that work didn't have to be fun, but above all that it had to pay enough and be safe. A few years later, the three are working on their joint feature film. They put all their eggs in one basket and are determined to invest two years of working time to achieve their goal. Unpaid. It's not just any goal: the three want to travel to Antarctica. They want to find out whether it is possible to reach even the most distant destinations if you only want to. With ten boxes full of equipment, they set off on the 14,000 km journey to Antarctica. And thus on the journey of a lifetime...</desc>
+ <programme start="20261226171310 +0000" stop="20261226181415 +0000" channel="autentichistory.de">
+  <title>Kalanag</title>
+  <sub-title>Hitler's Magician</sub-title>
+  <desc>The film tells the story of Kalanag, for whom deception, disguise and trickery were his life's principles.</desc>
  </programme>
  <programme start="20261226102913 +0000" stop="20261226113000 +0000" channel="adventureearth.de">
   <title>The marvellous World of French Rivers</title>
@@ -19640,10 +18330,10 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <title>Model And The Bushmen, The</title>
   <desc>This is the story of an incredible adventure: a young woman from Norway moves into the wild and joins the last Bushmen hunters in Namibia. Every morning, the women set out to forage and the men sneak into the bush to hunt, carrying little else but homemade bows and arrows as they walk through the wilderness.</desc>
  </programme>
- <programme start="20261226030750 -0400" stop="20261226040814 -0400" channel="realwild.uk">
-  <title lang="uk">Mountains</title>
-  <sub-title lang="uk">Into The Wild: Horses &amp; Dingos</sub-title>
-  <desc lang="uk">Snowy Mountains wild horses adapt to predators, neighbors, and harsh but nourishing conditions.</desc>
+ <programme start="20261226165334 +0000" stop="20261226174441 +0000" channel="adventureearth.de">
+  <title>The Secret world of Herbs</title>
+  <sub-title>S1 E02</sub-title>
+  <desc>In India, herbs play an everyday role hardly equalled anywhere in the world. From the tropical green south to the mountains of the northern Himalayas, herbs lend fragrance to joss sticks and soaps, and flavor to the cuisine. And, above all, herbs heal. Six thousand varieties of plants are used in India, and most are harvested in the wild – where they are becoming depleted. The ever rising need for herbal medicine for the subcontinent's 1.3 billion inhabitants comes on top of the demand of its growing middle class for herbal-based cosmetics. As a result, certain herbs have become scarce, while others have already vanished entirely. Most of the herbs in India are harvested in the wild. The progress of first cultivation attempts is slow. In India, the rural population, especially, needs affordable, well-tolerated medicine – medicine based on herbs. In Kerala, the film shows a family operation that hand-produces botanical medicine for the local market. High up in the Himalayas, we observe a village healer at work. The science of Ayurvedic medicine is five thousand years old. Today, interest in the ancient healing art is surging, not only in India. In Delhi's Old Town, the film visits a</desc>
  </programme>
  <programme start="20261226040815 -0400" stop="20261226050622 -0400" channel="realwild.uk">
   <title lang="uk">Desserts</title>
@@ -19938,10 +18628,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title lang="uk">Animal Armoury</sub-title>
   <desc lang="uk">Take a look at various animals fighting styles such as elks, gorillas, Kangaroos and shrimp.</desc>
  </programme>
- <programme start="20261226100322 +0000" stop="20261226105953 +0000" channel="wildplanet.uk">
-  <title>Lions Rule</title>
-  <desc>On the African plains lions rule. They're not the biggest or fastest animals around, but stealth, teamwork and the strength of the pride means they almost always come out on top.</desc>
- </programme>
  <programme start="20261226105953 +0000" stop="20261226115559 +0000" channel="wildplanet.uk">
   <title>Masked Bandits</title>
   <desc>The masked bandits come with a reputation for trouble and mischief, and while they're certainly cunning and creative, they're also social, loyal and cuddly! From red pandas and badgers to coatis and, of course, raccoons – we'll cast any animal with a stripe across their eyes as pesky troublemakers. Take a moment to look past their robber masks and you'll find a remarkable set of creatures with stories you'll find nowhere else in the animal kingdom. It's time to lift the veil on the masked bandits!</desc>
@@ -19969,272 +18655,9 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
   <sub-title>Africa's Super Power</sub-title>
   <desc>The endless plains of East Africa is a paradise for lions. The most social of all cats, lions form prides that are unlike any other animals. Together, they'll hunt, raise their young and defend their territory. With such a close family and plentiful home, the pride welcomes new babies every year. But new children introduces new dangers. The cubs will have to trust their instincts, their mother and the power of the pride if they are to make it to adulthood and take their place on the African plains.</desc>
  </programme>
- <programme start="20261226095745 +0000" stop="20261226105745 +0000" channel="waterbear.ch">
-  <title>On the Trails of the Glaciers</title>
-  <desc>Glaciers are found in Alaska at low altitudes, passing through the long valleys before they arrive at the sea.</desc>
- </programme>
- <programme start="20261226105745 +0000" stop="20261226112442 +0000" channel="waterbear.ch">
-  <title>Across the Pacific with Te Radar</title>
-  <desc>Radar risks life and limb when he rides on South Seas cowboy, Tino Lecren's, training mechanical bull</desc>
- </programme>
- <programme start="20261226112442 +0000" stop="20261226115113 +0000" channel="waterbear.ch">
-  <title>Across the Pacific with Te Radar</title>
-  <desc>Radar gets terrified when he climbs one of the world's only accessible live volcanoes</desc>
- </programme>
- <programme start="20261226115113 +0000" stop="20261226121840 +0000" channel="waterbear.ch">
-  <title>Across the Pacific with Te Radar</title>
-  <desc>Radar explores the rich Polynesian culture of Hawaii including the ancient martial art of Lua</desc>
- </programme>
- <programme start="20261226121840 +0000" stop="20261226124540 +0000" channel="waterbear.ch">
-  <title>Across the Pacific with Te Radar</title>
-  <desc>Radar gets uncomfortably close to a school of sharks in one of the world's largest lagoons</desc>
- </programme>
- <programme start="20261226124540 +0000" stop="20261226131216 +0000" channel="waterbear.ch">
-  <title>Across the Pacific with Te Radar</title>
-  <desc>Radar gets uncomfortably close to a school of sharks in one of the world's largest lagoons</desc>
- </programme>
- <programme start="20261226131216 +0000" stop="20261226140552 +0000" channel="waterbear.ch">
-  <title>Across the Pacific with Te Radar</title>
-  <desc>Radar discovers how descendants of the Bounty mutineers colonized this Pacific island</desc>
- </programme>
- <programme start="20261226140552 +0000" stop="20261226141117 +0000" channel="waterbear.ch">
-  <title>The Balls in our Court</title>
-  <desc>Rainforests are one of the most complex ecosystems in the world. The indigenous communities that have been living in harmony with nature for thousands of years are now threatened.</desc>
- </programme>
- <programme start="20261226141117 +0000" stop="20261226141705 +0000" channel="waterbear.ch">
-  <title>KUNAMA</title>
-  <desc>We pay respects to the traditional owners of the Ngarigo Country, elders past, present and future.</desc>
- </programme>
- <programme start="20261226141705 +0000" stop="20261226142255 +0000" channel="waterbear.ch">
-  <title>The Leap Beneath</title>
-  <desc>A lighthearted film about the epic quest of a globular springtail navigating through the soil to find food.</desc>
- </programme>
- <programme start="20261226142255 +0000" stop="20261226142854 +0000" channel="waterbear.ch">
-  <title>YARROW: The Virtues of Monochrome</title>
-  <desc>Fine art photographer David Yarrow steps ashore the mind-blowing wildlife scenes of South Georgia.</desc>
- </programme>
- <programme start="20261226142854 +0000" stop="20261226143338 +0000" channel="waterbear.ch">
-  <title>It's Not All Black And White</title>
-  <desc>When it comes to fighting against poaching, it's not always the most obvious approaches that have the biggest impact.</desc>
- </programme>
- <programme start="20261226143338 +0000" stop="20261226143955 +0000" channel="waterbear.ch">
-  <title>Europe's Secret Eden: Polesia</title>
-  <desc>Olya Kaskevich is dedicated to saving Polesia , Europe's largest wetland wilderness</desc>
- </programme>
- <programme start="20261226143955 +0000" stop="20261226144621 +0000" channel="waterbear.ch">
-  <title>Guardianes De La Selva</title>
-  <desc>Short Description</desc>
- </programme>
- <programme start="20261226144621 +0000" stop="20261226145259 +0000" channel="waterbear.ch">
-  <title>Penguins in Rehab</title>
-  <desc>On South Africa's Western Cape, some of the remaining populations of Africa's only penguin try to adapt to increasing environmental pressure.</desc>
- </programme>
- <programme start="20261226145259 +0000" stop="20261226152539 +0000" channel="waterbear.ch">
-  <title>Frontier Town</title>
-  <desc>By 2054, Fairbourne will be decommissioned due to rising tides. This is a film about the people labelled “the UK's first climate refugees”.</desc>
- </programme>
- <programme start="20261226152539 +0000" stop="20261226153251 +0000" channel="waterbear.ch">
-  <title>Underwater Underdogs</title>
-  <desc>Stories of human communities on the front line of climate change are increasingly common but what about wildlife?</desc>
- </programme>
- <programme start="20261226153251 +0000" stop="20261226160537 +0000" channel="waterbear.ch">
-  <title>Muga</title>
-  <desc>A river's journey to reclaim life.</desc>
- </programme>
- <programme start="20261226160537 +0000" stop="20261226161135 +0000" channel="waterbear.ch">
-  <title>A Forest Worth Fighting For</title>
-  <desc>Tucked away on the border of Poland and Belarus lies an old-growth forest with a unique diversity of fungi, invertebrates and a cradle of the rebirth of European bison.</desc>
- </programme>
- <programme start="20261226161135 +0000" stop="20261226164522 +0000" channel="waterbear.ch">
-  <title>Passion People</title>
-  <desc>Mariana Blanco, a Mexican chef, questions how we view our food by telling us about her past and how her life project, a restaurant in Mexico City called Los Loosers, was born.</desc>
- </programme>
- <programme start="20261226054500 +0000" stop="20261226090000 +0000" channel="truecrime.uk">
-  <title>Teleshopping</title>
-  <desc>Innovative, value-for-money products brought directly to you at home. Shop 'til you drop whilst avoiding the hustle and bustle of the High Street.</desc>
- </programme>
- <programme start="20261226090000 +0000" stop="20261226092500 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A man sues his daughter's ex-boyfriend for the balance on a truck; her ex insists it was not sold to him but given as a gift. S19 Ep96</desc>
- </programme>
- <programme start="20261226092500 +0000" stop="20261226095000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A woman sues her brother for locking her out of her house; he says as soon as she returns property she allegedly stole from their father, she can come home. S19 Ep97</desc>
- </programme>
- <programme start="20261226095000 +0000" stop="20261226101500 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A married couple sue their neighbours for damages from three false restraining orders after truck repair payback falls through. S19 Ep98</desc>
- </programme>
- <programme start="20261226101500 +0000" stop="20261226104000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A man's story changes when he is asked about who is responsible for impound fees and damages to a car. S19 Ep99</desc>
- </programme>
- <programme start="20261226104000 +0000" stop="20261226110500 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>The Judge reads a mother the riot act when daughter's disability checks, an apartment lease and a baby on the way come into play. S19 Ep100</desc>
- </programme>
- <programme start="20261226110500 +0000" stop="20261226113000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>After children deny involvement in vandalising a neighbour's car, Judge Judy imparts an invaluable lesson. S24 Ep19</desc>
- </programme>
- <programme start="20261226113000 +0000" stop="20261226120000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A woman accused of stealing thousands from her cousin tries to clear her name by passing a polygraph test. S24 Ep20</desc>
- </programme>
- <programme start="20261226120000 +0000" stop="20261226123000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A man claims his friend attacked him during a drunken exchange and cut him for no reason; his friend says the injury occurred accidentally during a fight. S17 Ep229</desc>
- </programme>
- <programme start="20261226123000 +0000" stop="20261226130000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>Seven broken ribs, a dispute over liability, and alleged drinking and driving come into play after an auto accident. S17 Ep230</desc>
- </programme>
- <programme start="20261226130000 +0000" stop="20261226133000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>Ex-lovers both claim ownership of an Alaskan Husky; the dog is let off his leash in the courtroom to play with his former owner. S17 Ep231</desc>
- </programme>
- <programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>After a man dies in a motorcycle accident, his daughter is sued by his fiancé for money loaned for funeral expenses. S17 Ep232</desc>
- </programme>
- <programme start="20261226140000 +0000" stop="20261226143000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A woman enlists a police sergeant to help her retrieve her security deposit from a landlord-to-be who countersues for harassment. S17 Ep233</desc>
- </programme>
- <programme start="20261226143000 +0000" stop="20261226150000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A woman sues her former roommate for rent, utilities and the loss of her security deposit due to a false restraining order. S17 Ep234</desc>
- </programme>
- <programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>Flying fish tanks, a cinder block thrown through a car window, and a homeless shelter visit come into play when ex-lovers get into a fight. S17 Ep235</desc>
- </programme>
- <programme start="20261226153000 +0000" stop="20261226155500 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A teenager sues her ex-roommate for an illegal eviction, damage to her property and an assault; she is countersued for a false arrest. S17 Ep236</desc>
- </programme>
- <programme start="20261226155500 +0000" stop="20261226162000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A woman sues her former friend for loans for school clothes, rent, and car insurance; her ex-friend said she was supposedly helping her out. S17 Ep237</desc>
- </programme>
- <programme start="20261226162000 +0000" stop="20261226164500 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A man sues his grandfather's father for the cost of a saxophone he gave him as a gift; her father denies negligently leaving it outside. S17 Ep238</desc>
- </programme>
- <programme start="20261226164500 +0000" stop="20261226171000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A man is accused of lying to his landlord about his dog being a service animal; she says his pet destroyed her property. S24 Ep23</desc>
- </programme>
- <programme start="20261226171000 +0000" stop="20261226173500 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>The parents of a teenager are told that his ex-lover gave birth; she sends them pictures of a live newborn but then says she miscarried at nine months. S24 Ep21</desc>
- </programme>
- <programme start="20261226173500 +0000" stop="20261226180000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A woman has the nerve to sue for a false arrest after trading a car which she still owed over 10K on; the new owners claim they were never told. S24 Ep22</desc>
- </programme>
- <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A woman hires her housekeeper to clean her entire house in exchange for furniture in her storage unit, but claims she took the wrong items. S24 Ep24</desc>
- </programme>
- <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="truecrime.uk">
-  <title>Judge Judy</title>
-  <desc>A woman claims her friend loves to donate money to help care for dogs in distress, so she owes her nothing. S24 Ep25</desc>
- </programme>
- <programme start="20261226190000 +0000" stop="20261226200000 +0000" channel="truecrime.uk">
-  <title>Murder UK</title>
-  <desc>When Bennylyn Burke and her young daughter, Jellica, vanish after visiting a man she met online, police uncover a disturbing crime with international roots. S2 Ep1</desc>
- </programme>
- <programme start="20261226200000 +0000" stop="20261226210000 +0000" channel="truecrime.uk">
-  <title>Murder UK</title>
-  <desc>Mark Martin boasted he wanted to become Nottingham's first serial killer - and he succeeded. After childhood, Martin spiralled into drug abuse and violent fantasies. S2 Ep2</desc>
- </programme>
- <programme start="20261226210000 +0000" stop="20261226220000 +0000" channel="truecrime.uk">
-  <title>Murder UK</title>
-  <desc>Tai O'Donnell was a gifted 19-year-old with a bright future. But, when he entered a volatile relationship with Kamila Ahmad, things took a dark turn. S2 Ep3</desc>
- </programme>
- <programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="truecrime.uk">
-  <title>Murder UK</title>
-  <desc>Claire Morris was a young nurse with everything to live for when she died in a car crash. At first, it seemed like a tragic accident. S2 Ep4</desc>
- </programme>
- <programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="truecrime.uk">
-  <title>Murder UK</title>
-  <desc>Jayden Parkinson was just 17 when she vanished shortly before Christmas. What follows is the unravelling of a toxic, coercive relationship with Ben Blakeley. S2 Ep5</desc>
- </programme>
- <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="truecrime.uk">
-  <title>Murder UK</title>
-  <desc>In the quiet town of Hyde, Greater Manchester, patients of respected GP Harold Shipman begin dying in unusually high numbers. S2 Ep6</desc>
- </programme>
- <programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="truecrime.uk">
-  <title>Murder UK</title>
-  <desc>Vera Hudson was a well-known, well-loved member of her Hull community. So when she had stopped answering her door, neighbours grew worried. S2 Ep7</desc>
- </programme>
- <programme start="20261227020000 +0000" stop="20261227030000 +0000" channel="truecrime.uk">
-  <title>Murder UK</title>
-  <desc>Gary Cunningham was trying to make a relationship work. But behind closed doors, he was being abused. S2 Ep8</desc>
- </programme>
- <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="truecrime.uk">
-  <title>Murder UK</title>
-  <desc>Shane Gilmer and Laura Sugden were planning a quiet night out when a horrific ambush shattered their lives. S2 Ep9</desc>
- </programme>
- <programme start="20261227040000 +0000" stop="20261227045000 +0000" channel="truecrime.uk">
-  <title>Murder UK</title>
-  <desc>In June 2010, taxi driver Derrick Bird went on one of the worst killing sprees in British history. He shot dead twelve people and injured many more. S2 Ep10</desc>
- </programme>
- <programme start="20261227045000 +0000" stop="20261227051500 +0000" channel="truecrime.uk">
-  <title>Close Calls: On Camera</title>
-  <desc>A veteran saloon car race driver is involved in an horrific crash on the finish line. S5 Ep6</desc>
- </programme>
- <programme start="20261227051500 +0000" stop="20261227054500 +0000" channel="truecrime.uk">
-  <title>Close Calls: On Camera</title>
-  <desc>A family is trapped 50 metres up on a tourist attraction on the South Coast. S5 Ep7</desc>
- </programme>
- <programme start="20261227054500 +0000" stop="20261227090000 +0000" channel="truecrime.uk">
-  <title>Teleshopping</title>
-  <desc>Innovative, value-for-money products brought directly to you at home. Shop 'til you drop whilst avoiding the hustle and bustle of the High Street.</desc>
- </programme>
- <programme start="20261226100320 +0000" stop="20261226105427 +0000" channel="modernmarvels.uk">
-  <title>Modern Marvels</title>
-  <sub-title>S14 E32</sub-title>
-  <desc>Explore thoroughbred racing and celebrate horses in Lexington, Kentucky.</desc>
- </programme>
- <programme start="20261226105427 +0000" stop="20261226114631 +0000" channel="modernmarvels.uk">
-  <title>Modern Marvels</title>
-  <sub-title>S9 E41</sub-title>
-  <desc>FBI uses its $150m new Crime Lab at Quantico to fight 21st century crime.</desc>
- </programme>
- <programme start="20261226114631 +0000" stop="20261226124051 +0000" channel="modernmarvels.uk">
-  <title>Firefighting!: Containing the Demon</title>
-  <desc>Fire! A review on efforts to control it, its impact on U.S. city planning.</desc>
- </programme>
- <programme start="20261226124051 +0000" stop="20261226133330 +0000" channel="modernmarvels.uk">
-  <title>Modern Marvels</title>
-  <sub-title>S10 E48</sub-title>
-  <desc>Gas' impact: from natural gas to neon lights</desc>
- </programme>
- <programme start="20261226133330 +0000" stop="20261226142516 +0000" channel="modernmarvels.uk">
-  <title>Modern Marvels</title>
-  <sub-title>S21 E12</sub-title>
-  <desc>Discover Chrome's Marvels: motorcycles, sculptures &amp; more!</desc>
- </programme>
- <programme start="20261226142516 +0000" stop="20261226151531 +0000" channel="modernmarvels.uk">
-  <title>Modern Marvels</title>
-  <sub-title>S15 E28</sub-title>
-  <desc>Man's best friend--fearless and faithful. Dogs: brave hunters and protectors.</desc>
- </programme>
- <programme start="20261226151531 +0000" stop="20261226160955 +0000" channel="modernmarvels.uk">
-  <title>Modern Marvels</title>
-  <sub-title>S2 E29</sub-title>
-  <desc>Designers have competed to build them faster, taller, and steeper.</desc>
- </programme>
- <programme start="20261226160955 +0000" stop="20261226170000 +0000" channel="modernmarvels.uk">
-  <title>Modern Marvels</title>
-  <sub-title>S20 E01</sub-title>
-  <desc>Adam's working hard to find out how some toys become valuable collectibles.</desc>
- </programme>
- <programme start="20261226065800 +0000" stop="20261226075500 +0000" channel="worldwartv.uk">
-  <title>The Last Hunt For Nazi Gold</title>
-  <desc>Historian Guy Walters begins his 4,000-kilometre European odyssey in Germany, tracing the first chapter of one of history’s most enduring legends. Alongside Justine, he leaves behind the archives to uncover the truth about hidden Nazi plunder.</desc>
+ <programme start="20261226162610 +0000" stop="20261226172242 +0000" channel="wildplanet.uk">
+  <title>Lions Rule</title>
+  <desc>On the African plains lions rule. They're not the biggest or fastest animals around, but stealth, teamwork and the strength of the pride means they almost always come out on top.</desc>
  </programme>
  <programme start="20261226075500 +0000" stop="20261226085200 +0000" channel="worldwartv.uk">
   <title>The Last Hunt For Nazi Gold</title>
@@ -20327,14 +18750,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
  <programme start="20261227045700 +0000" stop="20261227065500 +0000" channel="worldwartv.uk">
   <title>The Last Hunt For Nazi Gold</title>
   <desc>At the Fischerhütte restaurant, owner Albrecht Syen shares tales of past discoveries. On the lake itself, torrential rain and a comical attempt to use a GoPro as an underwater drone highlight the chaotic reality of treasure hunting.</desc>
- </programme>
- <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="bbcnewschannel.uk">
-  <title>The President's Path</title>
-  <desc>Sumi, Caitriona and Bernd look back on the first half of 2026, with the capture of Nicolás Maduro, the war with Iran and protests on the streets of Minneapolis over ICE raids. [S]</desc>
- </programme>
- <programme start="20261226080000 +0000" stop="20261226083000 +0000" channel="bbcnewschannel.uk">
-  <title>BBC News</title>
-  <desc>The latest news from the BBC. [S]</desc>
  </programme>
  <programme start="20261226083000 +0000" stop="20261226090000 +0000" channel="bbcnewschannel.uk">
   <title>Review 2026: The Royal Year</title>
@@ -20543,14 +18958,6 @@ Ernst Arendt und Hans Schweiger haben wieder Tiere vor der Kamera!</desc>
  <programme start="20261227060000 +0000" stop="20261227110000 +0000" channel="gbnews.uk">
   <title>New: Christmas Breakfast</title>
   <desc>Wake up with GB News this Christmas with all the festive news.</desc>
- </programme>
- <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="cnbc.uk">
-  <title>CNBC Meets</title>
-  <desc>Paris Hilton: Paris Hilton, often called the "original influencer," takes Tania Bryer to a New York hotel steeped in family history and shares how she turned pain into purpose.</desc>
- </programme>
- <programme start="20261226080000 +0000" stop="20261226083000 +0000" channel="cnbc.uk">
-  <title>Answers with Bayless Conley</title>
-  <desc>Three Things That Pull People Away from God: Religious programming. (Ep52)</desc>
  </programme>
  <programme start="20261226083000 +0000" stop="20261226090000 +0000" channel="cnbc.uk">
   <title>Leaders Playbook</title>
