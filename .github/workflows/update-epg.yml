@@ -2,8 +2,8 @@ name: JensTV EPG aktualisieren
 
 on:
   schedule:
-    # FAST guides only cover a few hours: update every 3 hours (UTC).
-    - cron: '17 */3 * * *'
+    # FAST-EPGs reichen nur wenige Stunden: stuendlich, Minute 17 (UTC).
+    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -26,21 +26,26 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p /tmp/jenstv-epg
-          curl --fail --location --retry 2 --max-time 120 https://iptv-epg.org/files/epg-de.xml.gz -o /tmp/jenstv-epg/primary-de.gz
-          curl --fail --location --retry 2 --max-time 120 https://iptv-epg.org/files/epg-gb.xml.gz -o /tmp/jenstv-epg/primary-gb.gz
           optional() {
-            if ! curl --fail --location --retry 1 --max-time 60 "$1" -o "$2.tmp"; then
+            if ! curl --fail --location --retry 1 --connect-timeout 10 --max-time 60 "$1" -o "$2.tmp" || ! gzip -t "$2.tmp"; then
               rm -f "$2.tmp"
               echo "::warning::Optionale EPG-Quelle nicht erreichbar: $1"
             else
               mv "$2.tmp" "$2"
             fi
           }
-          optional https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz /tmp/jenstv-epg/share-de.gz
-          optional https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz /tmp/jenstv-epg/share-rakuten1.gz
-          optional https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz /tmp/jenstv-epg/share-plex1.gz
-          optional https://i.mjh.nz/SamsungTVPlus/gb.xml.gz /tmp/jenstv-epg/samsung-gb.gz
-          optional https://i.mjh.nz/SamsungTVPlus/us.xml.gz /tmp/jenstv-epg/samsung-us.gz
+          optional https://iptv-epg.org/files/epg-de.xml.gz /tmp/jenstv-epg/primary-de.gz &
+          optional https://iptv-epg.org/files/epg-gb.xml.gz /tmp/jenstv-epg/primary-gb.gz &
+          optional https://www.open-epg.com/files/germany.xml.gz /tmp/jenstv-epg/open-de.gz &
+          optional https://www.open-epg.com/files/unitedkingdom.xml.gz /tmp/jenstv-epg/open-gb.gz &
+          optional https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz /tmp/jenstv-epg/share-de.gz &
+          optional https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz /tmp/jenstv-epg/share-rakuten1.gz &
+          optional https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz /tmp/jenstv-epg/share-plex1.gz &
+          optional https://i.mjh.nz/SamsungTVPlus/gb.xml.gz /tmp/jenstv-epg/samsung-gb.gz &
+          optional https://i.mjh.nz/SamsungTVPlus/us.xml.gz /tmp/jenstv-epg/samsung-us.gz &
+          optional https://i.mjh.nz/Plex/gb.xml.gz /tmp/jenstv-epg/plex-gb.gz &
+          optional https://i.mjh.nz/Plex/us.xml.gz /tmp/jenstv-epg/plex-us.gz &
+          wait
 
       - name: EPG zusammenstellen und pruefen
         run: |
@@ -112,14 +117,33 @@ jobs:
           rows = {}
           origin = {}
           # Existing exact channel IDs have priority. Never mix overlapping platforms.
-          for source in ('primary-de', 'primary-gb'):
-              for cid, entries in collect(folder / (source + '.gz'), lookup).items():
+          # Isolate all downloads and parsers, including the primary guides.
+          def load_source(source, mapping):
+              path = folder / (source + '.gz')
+              if not path.exists():
+                  print(f'WARN: Quelle fehlt: {source}')
+                  return {}
+              try:
+                  return collect(path, mapping)
+              except (OSError, EOFError, ET.ParseError, ValueError) as exc:
+                  print(f'WARN: Quelle ungueltig: {source}: {exc}')
+                  return {}
+
+          for source in ('primary-de', 'primary-gb', 'open-de', 'open-gb'):
+              mapping = dict(lookup)
+              if source == 'open-gb':
+                  # Same linear channel, including seasonal Great! Christmas rename.
+                  mapping['greatromance.uk'] = 'great!romance.uk'
+                  mapping['bbcnews.uk'] = 'bbcnewschannel.uk'
+              if source == 'open-de':
+                  mapping = {k:v for k,v in mapping.items() if v.endswith('.de')}
+              if source == 'open-gb':
+                  mapping = {k:v for k,v in mapping.items() if v.endswith('.uk')}
+              for cid, entries in load_source(source, mapping).items():
                   if valid(entries) and cid not in rows:
                       rows[cid], origin[cid] = entries, source
 
           required = {'daserste.de', 'zdf.de', 'bbconelondon.uk', 'bbctwo.uk', 'itv1london.uk'}
-          assert required <= set(rows), f'Hauptsender fehlen: {required-set(rows)}'
-          assert len(rows) >= 25, f'Zu wenige Hauptquellen-Sender: {len(rows)}'
           # Explicit ID mapping, no fuzzy matching. Platform-specific listings first.
           # Where an identical platform is unavailable, the named channel scheduling
           # may differ; provisional IDs are marked in log and should be checked on TV.
@@ -155,37 +179,50 @@ jobs:
                   'plex.tv.Modern.Marvels.by.History.plex':'modernmarvels.uk',
                   'plex.tv.The.Graham.Norton.Show.plex':'thegrahamnortonshow.uk',
               }),
+              ('plex-gb', {
+                  '64305451fc3be5947773c339-68dcbb869beaa3a402966dba':'thegrahamnortonshow.uk',
+                  '64305451fc3be5947773c339-5f74cf83ffbe690040689f50':'historyhit.uk',
+                  '64305451fc3be5947773c339-5f74cf83ffbe690040689f4d':'wonder.uk',
+                  '64305451fc3be5947773c339-6a1609442476ab8600b1841c':'realwild.uk',
+                  '64305451fc3be5947773c339-6a3000fa1864992bf479f3f4':'modernmarvels.uk',
+              }),
+              ('plex-us', {
+                  '6a1610bebdf296985fd95603-64831c8be3541c909e96d240':'curiositynow.uk',
+                  '6a1610bebdf296985fd95603-6699937717c9985deeb74e39':'getfactual.us',
+              }),
               ('samsung-us', {'USBC2400027NG':'topgear.uk'}),
           ]
           provisional = {'topscifi.de','terramaterwild.de','homesunderthehammer.uk','autentichistory.de','adventureearth.de','autentictravel.de', 'wonder.uk','getfactual.us','curiositynow.uk','topgear.uk'}
           for source, mapping in extras:
-              path = folder / (source + '.gz')
-              if not path.exists():
-                  print(f'WARN: optionale Quelle fehlt: {source}')
-                  continue
-              try:
-                  supplemental = collect(path, {key.casefold():value for key,value in mapping.items()})
-              except (OSError, EOFError, ET.ParseError, ValueError) as exc:
-                  print(f'WARN: optionale Quelle ungueltig: {source}: {exc}')
-                  continue
+              supplemental = load_source(source, {key.casefold():value for key,value in mapping.items()})
               for cid, entries in supplemental.items():
                   if cid not in rows and valid(entries):
                       rows[cid], origin[cid] = entries, source
 
+          fresh_count = len(rows)
+          assert fresh_count, 'Keine Quelle liefert gueltige Daten; bisherige Datei bleibt unveraendert'
+
           # Retain still-current programmes from the previous guide if an optional
           # source failed. Expired data never qualifies. Removed channels stay removed.
           if target.exists():
-              old = collect(target, lookup, compressed=False)
+              try:
+                  old = collect(target, lookup, compressed=False)
+              except (OSError, EOFError, ET.ParseError, ValueError) as exc:
+                  print(f'WARN: Bisheriges EPG ungueltig: {exc}')
+                  old = {}
               for cid, entries in old.items():
                   if cid not in rows and valid(entries):
                       rows[cid], origin[cid] = entries, 'vorheriger EPG'
 
           active = set(rows)
-          assert required <= active
-          # Keep the original guard against publishing a drastically reduced guide.
-          if target.exists():
-              old_channels = {c.get('id') for c in ET.parse(target).getroot().findall('channel')} & set(names)
-              assert len(active) >= max(25, int(len(old_channels)*0.8)), f'Zu wenige Sender: {len(active)}'
+          missing_required = required - active
+          if missing_required:
+              print(f'::warning::Hauptsender ohne aktuelle Daten: {sorted(missing_required)}')
+          # Publish useful partial updates; do not let an expired source block all others.
+          # If every source fails, keep the old file and fail the workflow visibly.
+          assert active, 'Keine gueltigen Programmdaten; bisherige Datei bleibt unveraendert'
+          if len(active) < len(names) * 0.8:
+              print(f'::warning::Reduzierte EPG-Abdeckung: {len(active)}/{len(names)}')
 
           def write_guide(horizon):
               tv = ET.Element('tv', {'generator-info-name':'JensTV'})
@@ -207,13 +244,16 @@ jobs:
           if path.stat().st_size >= 5_000_000:
               path, programme_count = write_guide(dt.timedelta(days=2))
           assert path.stat().st_size < 5_000_000, 'EPG zu gross'
-          assert programme_count > 500, 'Zu wenige Sendungen'
+          assert programme_count > 0, 'Keine Sendungen'
+          if programme_count < 500:
+              print(f'::warning::Nur {programme_count} Sendungen verfuegbar')
           ET.parse(path)
           path.replace(target)
           print(f'{len(active)}/{len(names)} Sender, {programme_count} Sendungen, {target.stat().st_size} Bytes')
           for cid in names:
               status = origin.get(cid, 'KEIN EPG')
-              print(f'{names[cid]}: {status}' + (' (Sendezeiten am TV pruefen)' if cid in provisional and cid in active else ''))
+              verify = cid in provisional or status in ('plex-gb', 'plex-us') or (status == 'open-gb' and cid == 'great!romance.uk')
+              print(f'{names[cid]}: {status}' + (' (Sendezeiten am TV pruefen)' if verify and cid in active else ''))
           PY
 
       - name: EPG speichern
